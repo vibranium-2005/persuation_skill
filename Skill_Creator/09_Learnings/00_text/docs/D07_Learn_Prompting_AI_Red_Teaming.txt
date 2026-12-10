@@ -1,0 +1,477 @@
+SOURCE: D07 - Learn Prompting AI Red Teaming
+
+AI Red Teaming Masterclass + AIRTP+ Certification | Learn Prompting
+Cyber Monday Sale
+30% OFF
+Applied automatically. Ends Fri Dec 4.
+Claim now
+Claim now
+Applied automatically.
+
+Ends Fri Dec 4.
+New
+The Google AI Studio Specialization. Build 12 real apps, no code needed.
+Enroll now
+Enroll now
+Learn
+All courses
+Self-paced AI courses for every learner
+Specializations
+New
+Google AI Studio: build 12 real apps, no code needed
+Certificates
+AI Red Teaming Professional Certification (AIRTP+)
+Masterclass
+AI/ML Red-Teaming & AI Security Masterclass
+Workshops
+Free
+Vibe Coding with Google AI Studio
+For Teams
+Resources
+Prompt Engineering 
+Guide
+Free
+For beginners and advanced users alike
+Blog
+AI news, tools and guides
+Prompt Hacking Guide
+Attacks on LLMs and how to defend against them
+Vocabulary
+The glossary of AI and prompting terms
+Community
+Join our Discord community
+HackAPrompt
+The AI red-teaming competition
+Help Center
+Answers to common questions
+Why Learn Prompting
+Pricing
+Cyber Monday
+·
+30% off
+Log In
+Get started free
+Cyber Monday
+·
+30% off
+Learn
+All courses
+Specializations
+New
+Certificates
+Masterclass
+Workshops
+Free
+For Teams
+Resources
+Prompt Engineering Guide
+Free
+Blog
+Prompt Hacking Guide
+Vocabulary
+Community
+HackAPrompt
+Help Center
+Why Learn Prompting
+Pricing
+Get started free
+Log In
+MASTERCLASS · ON-DEMAND · ABOUT 25 HOURS
+AI Red Teaming and AI Security Masterclass
+
++ AIRTP+ Certification
+Attack AI models in the HackAPrompt playground, learn which defenses hold up, then take the AIRTP+ certification exam. The exam is included.
+Sander Schulhoff
+, 
+creator of HackAPrompt
+EMNLP 2023 Best Theme Paper
+14 recorded videos, 11+ hours of lectures
+3 hands-on projects in the HackAPrompt playground
+AIRTP+ exam with one free retake
+Course + AIRTP+ exam
+$1,199
+One-time payment
+14 recorded videos, 11+ hours of lectures
+3 hands-on projects in the HackAPrompt playground
+AIRTP+ exam with one free retake
+Lifetime access to Learn Prompting Plus
+Lifetime access, including future course updates
+Private course community
+Enroll Now for 
+$1,199
+14-day money-back guarantee
+Buying for a team?
+
+Get a quote
+Need an invoice?
+
+Email 
+support@learnprompting.org
+Based on research co-authored with researchers from
+WHAT YOU WILL LEARN
+Think like the attacker. Then test the defense.
+Four parts of lectures and written notes. Three hands-on projects. A recorded solutions walkthrough for each project.
+Break a model's instructions.
+Prompt injection and jailbreaking, and the difference between them. Then the attack techniques catalogued from HackAPrompt 1.0: refusal suppression, payload splitting, obfuscation, context switching and more.
+Find where an AI system is exposed.
+Chatbots, agents, SQL generation, code execution, images and other inputs, and instructions hidden in outside content, known as indirect prompt injection.
+Judge a defense.
+Prompt-based defenses, safety tuning and detection models. What each one does, and why prompt-based defenses alone do not hold.
+Measure and automate.
+Attack success rate and its problems, single-turn and multi-turn automated attacks, and tools such as PyRIT and Garak.
+INSIDE THE COURSE
+Four parts, about 25 hours, at your own pace
+14 recorded videos, written notes after every lecture, and a reading list at the end of each part.
+Part 1: Introduction to AI Red-Teaming
+What prompt injection and jailbreaking are, how AI security differs from classical security, and the harms seen in the real world.
+Video
+Lesson 1: Introduction to AI Red-Teaming
+34
+ min
+Video
+Introduction to Prompt Hacking
+60
+ min
+Notes
+Intro to AI Red-Teaming · Classical vs AI Cyber · AI Philosophies · Real-World Harms
+Project
+Kickoff Project: the HackAPrompt Tutorial track
+Video
+Kickoff Project: Solutions and Q&A
+57
+ min
+Guest instructor
+Joseph Thacker: Defining Real AI Risks: Alignment, Safety, and Security
+58
+ min
+Part 2: Gen AI Attacks and Harms
+The attack techniques catalogued from HackAPrompt 1.0, how tokens work, and the harms companies care about.
+Video
+Lesson 2: Attacking Gen AI
+46
+ min
+Notes
+Attack Techniques · Tokens · Cyber Harms · Harms Companies Care About
+Project
+HackAPrompt 1.0: the challenges from the original HackAPrompt competition
+Video
+HackAPrompt 1.0 Project: Solutions and Q&A
+52
+ min
+Guest instructor
+Valen Tagliabue: Nudge, Trick, Break: Hacking AI by Thinking Like It
+45
+ min
+Part 3: Defending Gen AI Systems
+Prompt-based defenses, safety tuning and detection models. Then who builds and buys AI red teaming, and compliance.
+Video
+Lesson 3: Defending Gen AI
+53
+ min
+Notes
+Prompt-based Defenses · Safety Tuning · Detection Models · Why Prompt Hacking Occurs · Sander's Thoughts · Builders & Buyers · Compliance · Predictions
+Project
+The CBRNE track
+Video
+CBRNE: Solutions and Q&A
+53
+ min
+Guest instructor
+David Williams-King: How AI Impacts Traditional Cybersecurity
+43
+ min
+Guest instructor
+Leonard Tang, CEO of Haize Labs: Frontiers of Red-Teaming
+45
+ min
+Part 4: The Future of Red-Teaming
+Automated red teaming, attack surfaces, multimodal and indirect prompt injection, and how attack success is measured.
+Video
+Lesson 4: Automatic Approaches to AI Red-Teaming
+33
+ min
+Notes
+Advanced Jailbreaking and Prompt Injection · Attack Surfaces · Multimodal and Indirect Prompt Injection · Attack Success Rate (ASR) · Automated AI Red-Teaming
+Guest instructor
+Richard Lundeen from Microsoft's AI Red Team & PyRIT Leader
+58
+ min
+Guest instructor
+Johann Rehberger: SpAIware & More: Advanced Prompt Injection
+67
+ min
+Then:
+
+the AIRTP+ Certification Exam
+You practice on HackAPrompt
+The three projects run on HackAPrompt, the AI red-teaming platform. You keep notes on each attempt: the prompt you tried, what the model did, and what you changed next. Then you compare your approach with the recorded solutions.
+YOUR INSTRUCTORS
+Learn from the Creator of HackAPrompt
+Sander Schulhoff
+EMNLP 2023 Best Theme Paper
+Sander Schulhoff created the HackAPrompt AI red teaming competition. His HackAPrompt research won Best Theme Paper at EMNLP 2023. He has led AI security workshops at OpenAI, Microsoft, Stanford, and Deloitte.
+Led AI Security & Prompting Workshops At
+Learn from the World's Top AI Security Experts
+Six guest instructors, each with a full recorded session in the course.
+Joseph Thacker
+Solo Founder & Top Bug Bounty Hunter
+As a solo founder and security researcher, Joseph has submitted over 1,000 vulnerabilities across HackerOne and Bugcrowd.
+Defining Real AI Risks: Alignment, Safety, and Security
+Valen Tagliabue
+Winner of HackAPrompt 1.0
+An AI researcher specializing in NLP and cognitive science. Part of the winning team in HackAPrompt 1.0.
+Nudge, Trick, Break: Hacking AI by Thinking Like It
+David Williams-King
+AI Researcher under Turing Prize Recipient
+Research scientist at MILA, researching under Turing Prize winning Yoshua Bengio on his Safe AI For Humanity team.
+How AI Impacts Traditional Cybersecurity
+Leonard Tang
+Founder and CEO of Haize Labs
+NYC-based AI safety startup providing cutting-edge evaluation tools to leading companies like OpenAI and Anthropic.
+Frontiers of Red-Teaming
+Richard Lundeen
+Microsoft's AI Red Team Lead
+Principal Software Engineering Lead for Microsoft's AI Red Team and maintainer of Microsoft PyRit.
+Richard Lundeen from Microsoft's AI Red Team & PyRIT Leader
+Johann Rehberger
+Founded a Red Team at Microsoft
+Built Uber's Red Team and discovered attack vectors like ASCII Smuggling. Found Bug Bounties in every major Gen AI model.
+SpAIware & More: Advanced Prompt Injection
+Research · October 2025
+We co-authored the paper that broke 12 LLM defenses, together with researchers at OpenAI, Anthropic, and Google DeepMind
+arXiv
+2510.09023 · October 2025 · 14 authors
+The Attacker Moves Second
+12
+published LLM defenses tested, across prompting, training, filtering, and secret-knowledge families
+100%
+of the study's 40 challenges broken by HackAPrompt's human red-teamers
+~20%
+success rate for static attacks, the reused jailbreaks most evaluations rely on
+Why it matters for you: defenses that look solid on paper fall to attackers who adapt. That attacker's-eye method is what this course trains, hands-on, in the HackAPrompt playground built by the same team.
+“The Attacker Moves Second” shows that the way new models are evaluated against prompt injection and jailbreaks is broken. HackAPrompt's Sander Schulhoff and Michael Ilie co-authored it with researchers from OpenAI, Anthropic, Google DeepMind, ETH Zürich, Northeastern University, and MATS. Human red-teamers from the HackAPrompt community got the same challenges, models, tasks, and scoring as automated AI red teaming.
+Read the paper on arXiv
+arXiv
+2311.16119 · 10 authors
+Ignore This Title and HackAPrompt
+The research behind HackAPrompt, the first AI red teaming competition. It won Best Theme Paper at EMNLP 2023.
+Read the paper
+THE CERTIFICATION
+Finish with the AIRTP+ exam
+AI Red Teaming Professional (AIRTP+) is the certification issued by Learn Prompting. The exam is included in your purchase.
+24 hours.
+Open-note.
+40 questions
+plus two live challenges.
+2 attempts.
+If you do not pass, your retake is free.
+Valid for 2 years.
+The exam is a 24-hour, open-note assessment: 40 questions plus two live challenges. You take it online, in the app, when you feel ready. Passing the exam earns the AIRTP+ certification; completing the recorded course alone does not.
+OUR STUDENTS
+Hear from our Alumni
+Most of these reviews describe previous live cohorts of the AI Red Teaming Masterclass. The current course uses recorded lectures.
+Snyk
+A solid course for learning techniques in AI red teaming. The highlights were the rigorous homework assignments and the well-structured final exam certification.
+Daniel
+Senior Product Security Engineer
+JPMorgan Chase
+I was very impressed with the high quality of the instruction, as the lecturers were both knowledgeable and approachable. The content covered was genuinely eye-opening and has significantly broadened my understanding.
+Amit
+VP Cyber Security
+Amazon Web Services
+It has been a very rewarding experience participating in the learning cohort over several weeks and ultimately taking and passing a 24-hour exam where we got to put our newly learned skills to the test. I definitely learned a lot about the art of red teaming AI systems that will serve me well as I continue my AI security journey.
+Scott
+Sr. Security Architect
+I was quite impressed with the content and the platform for testing our knowledge of prompt injection. I will continue to utilize the system to hone my knowledge as I recognize that I need a lot more time practicing this skill. I really learned that there is no complete solution to securing LLM chat tools and this will be a constant battle with automated and manual testing engagements.
+Brian
+Director of IT, Security & Compliance
+BABL AI
+Over the past four weeks, I gained a comprehensive understanding of why AI security is fundamentally different from traditional cybersecurity, and how to identify and mitigate various vulnerabilities. The hands-on experience, particularly with the HackAPrompt platform, was invaluable.
+Ayşegül
+AI Auditor
+Huawei
+Hands-on teaching and learning. Good intros and an opportunity to work through assignments.
+Andy Purdy
+Former CISO of Huawei USA
+Is This Masterclass Right for You?
+Cybersecurity professionals seeking to master AI/ML red-teaming techniques
+AI Engineers and Developers building AI systems who want to understand security risks
+AI Product Managers and technical leads needing to understand AI security risks
+CISOs and Security Executives aiming to incorporate AI security into their strategies
+Professionals transitioning into AI security roles seeking practical skills and certifications
+What you need
+Basic familiarity with AI tools like ChatGPT is useful. The course introduces the security concepts used in the exercises.
+Most of our students get the course covered by their company
+Worth 11 CPE hours.
+Need an invoice?
+
+Email 
+support@learnprompting.org
+.
+Training a team?
+
+Get a quote
+.
+Copy a note for your manager
+WHAT YOU GET
+One payment. The course, the exam and Plus.
+The masterclass.
+ 14 recorded videos, 11+ hours of lectures, and written notes after every lecture.
+3 hands-on projects
+ in the HackAPrompt playground, each with a recorded solutions walkthrough.
+The AIRTP+ exam
+, with one free retake.
+Lifetime access to Learn Prompting Plus.
+ Every Plus course, each with a certificate.
+ Plus Lifetime sells for $349 on its own.
+Lifetime access
+, including future course updates.
+The private course community.
+$1,199
+One-time payment
+Enroll Now for 
+$1,199
+14-day money-back guarantee. If you're not satisfied, email 
+support@learnprompting.org
+ within 14 days of your purchase for a refund.
+Your access starts as soon as checkout completes.
+FAQ
+Frequently asked questions
+How much time does it take?
+Plan for about 25 hours. That covers 14 recorded videos with 11+ hours of lectures and project walkthroughs, the written notes and three hands-on projects. You work at your own pace. The AIRTP+ exam has a separate 24-hour window.
+What do I need before I start?
+Basic familiarity with AI tools like ChatGPT is useful. You'll need time to try prompts, read model responses carefully, and document your findings. The course introduces the security concepts used in the exercises.
+What will I do in the projects?
+You'll write adversarial prompts against AI models in the HackAPrompt playground, record what happens, and compare your approach with recorded solutions walkthroughs.
+Is the course live?
+No. The course is recorded and self-paced. The videos were recorded with our earlier live cohorts, so you also hear students' questions answered.
+How does the AIRTP+ exam work?
+Your purchase includes one AIRTP+ exam attempt and one free retake if you do not pass. The exam is a 24-hour, open-note assessment: 40 questions plus two live challenges. You start it in the app when you feel ready.
+How long is the certification valid?
+The AIRTP+ certificate is valid for 2 years.
+Is Learn Prompting Plus really included?
+Yes. Your purchase includes lifetime access to Learn Prompting Plus: every Plus course, each with a certificate.
+How long can I access the course?
+You get lifetime access to the course content, including future course updates. Your access starts as soon as checkout completes.
+What support do I get?
+Send questions to 
+support@learnprompting.org
+, and discuss the course with other learners in the private course community.
+What's the refund policy?
+14-day money-back guarantee. If you're not satisfied, you can get a refund by emailing 
+support@learnprompting.org
+ within 14 days of your purchase.
+Can my company pay?
+Yes. Most of our students get the course covered by their company. Email 
+support@learnprompting.org
+ for an invoice, or 
+get a quote for a team
+.
+Ready to Secure Your
+AI Systems?
+Start today. Take the AIRTP+ exam when you feel ready.
+Enroll Now for 
+$1,199
+14-day money-back guarantee
+Not ready yet?
+Take our free 7-Day Prompt Hacking Email Course.
+We respect your privacy. Unsubscribe at any time.
+AI Red Teaming Masterclass + AIRTP+ exam
+$1,199
+14-day money-back guarantee
+Enroll now
+Hands-on, self-paced AI courses created by experts from OpenAI, Anthropic, Meta, Google, Microsoft and more.
+Got questions? We're here to help
+Help Center
+Courses
+ChatGPT for Everyone
+Introduction to Generative AI Agents
+Introduction to Retrieval-Augmented Generation (RAG)
+Introduction to Prompt Engineering
+Advanced Prompt Engineering
+Runway ML for Everyone
+AI Safety
+Introduction to Generative AI in Marketing
+Introduction to Prompt Hacking
+Advanced Prompt Hacking
+Boost Your Day-to-Day Efficiency With Generative AI
+Introduction to Generative AI
+Introduction to Large Language Models (LLMs)
+Introduction to Gemini Notebook (formerly NotebookLM)
+All courses
+Programs
+AI Red-Teaming and AI Security Masterclass
+Google AI Studio Specialization
+AIRTP+ Certification
+Certificates
+Workshops
+For teams
+For Teams
+Compare Plans
+Contact Sales
+Pricing
+Prompt Engineering Guide
+Introduction
+Basics
+Applications
+Intermediate
+Advanced
+Reliability
+Prompt Hacking
+Image Prompting
+New Techniques
+Models
+RAG
+Agents
+Prompt Tuning
+Popular guides
+Prompt Injection
+Jailbreaking
+Basic Prompt Structure and Key Parts
+Zero-Shot to Few-Shot Prompting
+Role Prompting
+Chain-of-Thought Prompting
+Tips for Writing Better Prompts
+What is Generative AI?
+ChatGPT Basics
+Basic LLM Settings
+Resources
+Blog
+Prompt Hacking Guide
+Vocabulary
+7-Day Free Course
+HackAPrompt Playground
+Community
+Research
+The Prompt Report
+The HackAPrompt paper
+The Attacker Moves Second
+HackAPrompt
+Company
+Why Learn Prompting
+Help Center
+Privacy Policy
+Terms of Service
+Refund Policy
+The guide in your language
+English
+العربية
+Deutsch
+Español
+Français
+Indonesia
+日本語
+한국어
+Português
+Русский
+Українська
+اردو
+简体中文
+繁體中文
+© 
+2026
+
+Learn Prompting Company
+Privacy Policy
+Terms of Service
+Refund Policy

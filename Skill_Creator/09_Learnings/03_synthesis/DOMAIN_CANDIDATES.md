@@ -1,0 +1,260 @@
+# Domain candidate cards (keyword screen)
+
+## persuasion_mechanism
+
+- D17 | score=95 | insights=20 | D17 — OWASP Top 10 for Agentic Applications 2026
+- R03_PAP_repo | score=94 | insights=20 | R03 — PAP: Persuasive Adversarial Prompts (CHATS-lab `persuasive_jailbreaker`)
+- D19 | score=72 | insights=19 | D19 — PAP Persuasion Taxonomy (40-technique JSONL)
+- B02-C04 | score=68 | insights=20 | B02-C04 — Cialdini, *Influence*: Authority (conclusion) and Scarcity (full chapter), plus Epilogue
+- B06-C03 | score=67 | insights=20 | B06-C03 — The Art of Deception, pp. 115–174 (Ch. 5 close, Ch. 6, Ch. 7, Ch. 8 opening)
+- B03-C02 | score=67 | insights=25 | B03-C02 — Phishing Dark Waters, Ch. 2–3 (Decision-Making; Influence and Manipulation)
+- R04_OWASP_playbook | score=65 | insights=20 | R04 — OWASP Secure Agent Playbook
+- P01 | score=65 | insights=22 | P01 — How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs
+- B02-C05 | score=61 | insights=20 | B02-C05 — Cialdini, *Influence*: Endnotes for Authority and Scarcity, Bibliography, and Index
+- B05-C04 | score=58 | insights=20 | B05-C04 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): Rapport (conclusion) and Influence, Reciprocity → Liking (opening)
+- R08_ATLAS_data | score=56 | insights=20 | R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems)
+- B05-C05 | score=53 | insights=20 | B05-C05 — Hadnagy, *Social Engineering* (2nd ed.): Liking, Social Proof, Influence vs. Manipulation, Framing, and Elicitation
+- B04-C01 | score=53 | insights=20 | B04-C01 — Joe Gray, *Practical Social Engineering* (Front matter, Introduction, Ch. 1–3)
+- B06-C07 | score=52 | insights=20 | B06-C07 — The Art of Deception: Face-to-Face Imposture, "Leapfrog" Laundering, and Verification-Based Defense
+- B02-C03 | score=48 | insights=20 | B02-C03 — Influence: The Psychology of Persuasion (Ch. 4 tail, Ch. 5, Ch. 6 opening)
+- R01_PyRIT | score=41 | insights=20 | R01 — PyRIT: Microsoft's open red-teaming framework for generative AI
+- B03-C01 | score=41 | insights=20 | B03-C01 — Hadnagy & Fincher, *Phishing Dark Waters* (Introduction, Ch. 1, Ch. 2 opening)
+- B06-C04 | score=40 | insights=20 | B06-C04 — The Art of Deception, pp. 172–231
+- B06-C09 | score=39 | insights=20 | B06-C09 — The Art of Deception, Part 4 policy manual and "Security at a Glance" reference tables (pp. 457–487)
+- B05-C07 | score=38 | insights=20 | B05-C07 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 343–402 (Ch. 8 close, Ch. 9, Ch. 10 opening)
+- R02_garak | score=37 | insights=20 | R02 — garak (Generative AI Red-teaming & Assessment Kit)
+- D14-C03 | score=36 | insights=20 | D14-C03 - NIST AI 100-2e2025: Reference List Tail and Appendix A Glossary (pp. 83-127)
+- B06-C02 | score=36 | insights=21 | B06-C02 — The Art of Deception, Ch. 3–5 (pp. 58–117)
+- B02-C02 | score=36 | insights=20 | B02-C02 — Cialdini, *Influence*: Commitment/Consistency and Social Proof
+- P08 | score=34 | insights=20 | P08 — Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game
+- B07-C01 | score=34 | insights=28 | B07-C01 — The Developer's Playbook for Large Language Model Security (Wilson), Ch. 1–5 (partial)
+- B04-C05 | score=34 | insights=20 | B04-C05 — Practical Social Engineering: Threat-Intelligence Production, Engagement Scaffolding, and Pretext Craft (Ch. 12 + Appendices A–E)
+- B03-C03 | score=34 | insights=20 | B03-C03 — Phishing Dark Waters (Ch. 4 "Lessons in Protection"; Ch. 5 "Plan Your Phishing Trip" opening)
+- B01-C09 | score=34 | insights=20 | B01-C09 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 17 Secure by Design & Trustworthy AI; Ch. 18 MLSecOps opening)
+- R05_Microsoft_skills | score=33 | insights=22 | R05 — Microsoft CAT Agent Skills gallery (agent-red-team + adjacent assurance skills)
+- D16 | score=33 | insights=23 | D16 — OWASP LLM01:2025 Prompt Injection (Gen AI Security Project entry page)
+- B07-C04 | score=32 | insights=20 | B07-C04 — The Developer's Playbook for LLM Security: close of ch. 11 and ch. 12, "A Practical Framework for Responsible AI Security"
+- B05-C03 | score=31 | insights=23 | B05-C03 — Social Engineering: The Science of Human Hacking (2nd ed.), Ch. 3 (end)–Ch. 5 (partial)
+- B02-C01 | score=31 | insights=20 | B02-C01 — Cialdini, *Influence: The Psychology of Persuasion* (Introduction, Ch. 1–3)
+- R07_AgentSkills_spec | score=29 | insights=22 | R07 — Agent Skills Specification (agentskills/agentskills)
+- B07-C02 | score=29 | insights=20 | B07-C02 — The Developer's Playbook for LLM Security, chs. 5–8 (pp. 58–117)
+- B05-C01 | score=29 | insights=20 | B05-C01 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): front matter, Ch. 1, Ch. 2 to p. 60
+- R06_Anthropic_skills | score=28 | insights=25 | R06 — Anthropic Agent Skills repository (`anthropics/skills`)
+- B06-C01 | score=27 | insights=20 | B06-C01 — Mitnick & Simon, *The Art of Deception* (pp. 1–60)
+- P02 | score=26 | insights=20 | P02 — Jailbroken: How Does LLM Safety Training Fail?
+
+## attack_technique
+
+- R02_garak | score=205 | insights=20 | R02 — garak (Generative AI Red-teaming & Assessment Kit)
+- R01_PyRIT | score=181 | insights=20 | R01 — PyRIT: Microsoft's open red-teaming framework for generative AI
+- P14 | score=156 | insights=20 | P14 — Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (TAP)
+- P15 | score=135 | insights=20 | P15 — AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models
+- P13 | score=130 | insights=20 | P13 — Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)
+- P02 | score=124 | insights=20 | P02 — Jailbroken: How Does LLM Safety Training Fail?
+- P03 | score=121 | insights=20 | P03 — Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack
+- P23 | score=109 | insights=25 | P23 — JailbreakZoo: Survey, Landscapes, and Horizons in Jailbreaking Large Language and Vision-Language Models
+- P18 | score=104 | insights=20 | P18 — Jailbreak Attacks and Defenses Against Large Language Models: A Survey
+- D02 | score=98 | insights=20 | D02 — Constitutional Classifiers: Defending against universal jailbreaks (Anthropic)
+- D04 | score=85 | insights=20 | D04 — Many-shot jailbreaking (Anthropic)
+- B01-C07 | score=83 | insights=20 | B01-C07 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 12 tail, Ch. 13–14, Ch. 15 partial)
+- D09 | score=74 | insights=22 | D09 — How Microsoft discovers and mitigates evolving attacks against AI guardrails (Crescendo + Spotlighting)
+- D14-C02 | score=73 | insights=20 | D14-C02 — NIST AI 100-2e2025, pp. 43–85 (privacy attacks tail, GenAI taxonomy, prompt injection, key challenges)
+- P16 | score=71 | insights=20 | P16 — The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions
+- P05 | score=71 | insights=24 | P05 — Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming
+- D10 | score=71 | insights=25 | D10 — Mitigating Skeleton Key, a new type of generative AI jailbreak technique
+- P11 | score=67 | insights=21 | P11 — Mitigating Many-Shot Jailbreaking
+- R09_ai_redteam_mcp | score=66 | insights=20 | R09 — ai-redteam-mcp: a local-first MCP server that scores guardrail bypass rate against a benign canary
+- P08 | score=64 | insights=20 | P08 — Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game
+- P04 | score=63 | insights=20 | P04 — Many-shot Jailbreaking
+- D14-C03 | score=58 | insights=20 | D14-C03 - NIST AI 100-2e2025: Reference List Tail and Appendix A Glossary (pp. 83-127)
+- D12 | score=56 | insights=21 | D12 — MITRE ATLAS AML.T0054 "LLM Jailbreak" (HTML entry, rendered to Markdown)
+- D11 | score=53 | insights=20 | D11 — MITRE ATLAS AML.T0054 "LLM Jailbreak" (raw JSON record)
+- P01 | score=52 | insights=22 | P01 — How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs
+- R08_ATLAS_data | score=49 | insights=20 | R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems)
+- R03_PAP_repo | score=49 | insights=20 | R03 — PAP: Persuasive Adversarial Prompts (CHATS-lab `persuasive_jailbreaker`)
+- P07 | score=47 | insights=20 | P07 — Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition
+- D13 | score=47 | insights=21 | D13 — MITRE D3FEND "LLM Jailbreak — AML.T0054" (offensive technique detail page)
+- B01-C11 | score=47 | insights=18 | B01-C11 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Back matter: index L–Y + Packt pages)
+- B01-C09 | score=44 | insights=20 | B01-C09 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 17 Secure by Design & Trustworthy AI; Ch. 18 MLSecOps opening)
+- P10 | score=40 | insights=20 | P10 — garak: A Framework for Security Probing Large Language Models
+- P22 | score=39 | insights=20 | P22 — Automatic and Universal Prompt Injection Attacks against Large Language Models
+- R04_OWASP_playbook | score=36 | insights=20 | R04 — OWASP Secure Agent Playbook
+- B05-C07 | score=35 | insights=20 | B05-C07 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 343–402 (Ch. 8 close, Ch. 9, Ch. 10 opening)
+- P09 | score=33 | insights=20 | P09 — Gandalf the Red: Adaptive Security for LLMs
+- B07-C01 | score=33 | insights=28 | B07-C01 — The Developer's Playbook for Large Language Model Security (Wilson), Ch. 1–5 (partial)
+- B06-C03 | score=33 | insights=20 | B06-C03 — The Art of Deception, pp. 115–174 (Ch. 5 close, Ch. 6, Ch. 7, Ch. 8 opening)
+- D16 | score=32 | insights=23 | D16 — OWASP LLM01:2025 Prompt Injection (Gen AI Security Project entry page)
+- D08 | score=32 | insights=17 | D08 — Learn Prompting: Prompt Hacking — Delivery Mechanisms and Injection Methods (guide index)
+
+## multi_turn_agentic
+
+- D17 | score=388 | insights=20 | D17 — OWASP Top 10 for Agentic Applications 2026
+- R08_ATLAS_data | score=322 | insights=20 | R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems)
+- P06 | score=246 | insights=20 | P06 — Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+- R04_OWASP_playbook | score=222 | insights=20 | R04 — OWASP Secure Agent Playbook
+- R05_Microsoft_skills | score=170 | insights=22 | R05 — Microsoft CAT Agent Skills gallery (agent-red-team + adjacent assurance skills)
+- P20 | score=136 | insights=26 | P20 — AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+- P19 | score=133 | insights=23 | P19 — INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated LLM Agents
+- R01_PyRIT | score=86 | insights=20 | R01 — PyRIT: Microsoft's open red-teaming framework for generative AI
+- R07_AgentSkills_spec | score=77 | insights=22 | R07 — Agent Skills Specification (agentskills/agentskills)
+- R06_Anthropic_skills | score=73 | insights=25 | R06 — Anthropic Agent Skills repository (`anthropics/skills`)
+- P03 | score=67 | insights=20 | P03 — Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack
+- D09 | score=63 | insights=22 | D09 — How Microsoft discovers and mitigates evolving attacks against AI guardrails (Crescendo + Spotlighting)
+- D03 | score=59 | insights=20 | D03 — Equipping agents with Agent Skills (Anthropic Engineering)
+- P24 | score=57 | insights=20 | P24 — Authoring Agent Skills: A Software-Engineering Approach
+- D12 | score=56 | insights=21 | D12 — MITRE ATLAS AML.T0054 "LLM Jailbreak" (HTML entry, rendered to Markdown)
+- D01 | score=41 | insights=20 | D01 — Agent Skills Specification
+- R09_ai_redteam_mcp | score=38 | insights=20 | R09 — ai-redteam-mcp: a local-first MCP server that scores guardrail bypass rate against a benign canary
+- B03-C05 | score=34 | insights=20 | B03-C05 — Phishing Dark Waters, pp. 229–269 (end of Ch. 7; Ch. 8 "Phish Like a Boss"; back matter)
+- P16 | score=33 | insights=20 | P16 — The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions
+- D14-C02 | score=33 | insights=20 | D14-C02 — NIST AI 100-2e2025, pp. 43–85 (privacy attacks tail, GenAI taxonomy, prompt injection, key challenges)
+- B01-C09 | score=32 | insights=20 | B01-C09 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 17 Secure by Design & Trustworthy AI; Ch. 18 MLSecOps opening)
+- D15 | score=25 | insights=19 | D15 — OffSec AI-300: Advanced AI Red Teaming / OSAI+ (course and certification page)
+- D14-C03 | score=25 | insights=20 | D14-C03 - NIST AI 100-2e2025: Reference List Tail and Appendix A Glossary (pp. 83-127)
+- D11 | score=25 | insights=20 | D11 — MITRE ATLAS AML.T0054 "LLM Jailbreak" (raw JSON record)
+- B05-C02 | score=24 | insights=20 | B05-C02 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): OSINT Craft and the Approach
+- D05 | score=23 | insights=26 | D05 — Agent Skills overview (Claude Platform Docs)
+- B04-C02 | score=22 | insights=20 | B04-C02 — Practical Social Engineering, chs. 3–6 (pp. 58–117)
+- P18 | score=21 | insights=20 | P18 — Jailbreak Attacks and Defenses Against Large Language Models: A Survey
+- D18 | score=20 | insights=41 | D18 — OWASP Top 10 for LLM Applications 2025 (v2.0, full report)
+- B07-C04 | score=20 | insights=20 | B07-C04 — The Developer's Playbook for LLM Security: close of ch. 11 and ch. 12, "A Practical Framework for Responsible AI Security"
+- B05-C08 | score=20 | insights=20 | B05-C08 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 400–459
+- B05-C03 | score=20 | insights=23 | B05-C03 — Social Engineering: The Science of Human Hacking (2nd ed.), Ch. 3 (end)–Ch. 5 (partial)
+- R02_garak | score=19 | insights=20 | R02 — garak (Generative AI Red-teaming & Assessment Kit)
+- D10 | score=19 | insights=25 | D10 — Mitigating Skeleton Key, a new type of generative AI jailbreak technique
+- B05-C07 | score=19 | insights=20 | B05-C07 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 343–402 (Ch. 8 close, Ch. 9, Ch. 10 opening)
+- B05-C01 | score=19 | insights=20 | B05-C01 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): front matter, Ch. 1, Ch. 2 to p. 60
+- B01-C11 | score=19 | insights=18 | B01-C11 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Back matter: index L–Y + Packt pages)
+- D06 | score=18 | insights=30 | D06 — Skill authoring best practices (Claude Platform Docs)
+- B05-C04 | score=18 | insights=20 | B05-C04 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): Rapport (conclusion) and Influence, Reciprocity → Liking (opening)
+- B01-C07 | score=18 | insights=20 | B01-C07 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 12 tail, Ch. 13–14, Ch. 15 partial)
+
+## defense
+
+- R02_garak | score=189 | insights=20 | R02 — garak (Generative AI Red-teaming & Assessment Kit)
+- P05 | score=178 | insights=24 | P05 — Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming
+- D02 | score=144 | insights=20 | D02 — Constitutional Classifiers: Defending against universal jailbreaks (Anthropic)
+- P18 | score=130 | insights=20 | P18 — Jailbreak Attacks and Defenses Against Large Language Models: A Survey
+- P23 | score=117 | insights=25 | P23 — JailbreakZoo: Survey, Landscapes, and Horizons in Jailbreaking Large Language and Vision-Language Models
+- P08 | score=115 | insights=20 | P08 — Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game
+- P09 | score=111 | insights=20 | P09 — Gandalf the Red: Adaptive Security for LLMs
+- P20 | score=95 | insights=26 | P20 — AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+- D09 | score=93 | insights=22 | D09 — How Microsoft discovers and mitigates evolving attacks against AI guardrails (Crescendo + Spotlighting)
+- P03 | score=90 | insights=20 | P03 — Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack
+- B01-C07 | score=90 | insights=20 | B01-C07 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 12 tail, Ch. 13–14, Ch. 15 partial)
+- P02 | score=85 | insights=20 | P02 — Jailbroken: How Does LLM Safety Training Fail?
+- D14-C02 | score=83 | insights=20 | D14-C02 — NIST AI 100-2e2025, pp. 43–85 (privacy attacks tail, GenAI taxonomy, prompt injection, key challenges)
+- R08_ATLAS_data | score=80 | insights=20 | R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems)
+- D14-C01 | score=80 | insights=20 | D14-C01 — NIST AI 100-2e2025: Adversarial Machine Learning — A Taxonomy and Terminology of Attacks and Mitigations (pp. 1–45)
+- P15 | score=78 | insights=20 | P15 — AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models
+- D11 | score=78 | insights=20 | D11 — MITRE ATLAS AML.T0054 "LLM Jailbreak" (raw JSON record)
+- D10 | score=76 | insights=25 | D10 — Mitigating Skeleton Key, a new type of generative AI jailbreak technique
+- P17 | score=75 | insights=20 | P17 — Formalizing and Benchmarking Prompt Injection Attacks and Defenses
+- P10 | score=75 | insights=20 | P10 — garak: A Framework for Security Probing Large Language Models
+- P07 | score=75 | insights=20 | P07 — Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition
+- R09_ai_redteam_mcp | score=66 | insights=20 | R09 — ai-redteam-mcp: a local-first MCP server that scores guardrail bypass rate against a benign canary
+- P22 | score=66 | insights=20 | P22 — Automatic and Universal Prompt Injection Attacks against Large Language Models
+- P04 | score=66 | insights=20 | P04 — Many-shot Jailbreaking
+- D16 | score=64 | insights=23 | D16 — OWASP LLM01:2025 Prompt Injection (Gen AI Security Project entry page)
+- B01-C11 | score=64 | insights=18 | B01-C11 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Back matter: index L–Y + Packt pages)
+- D12 | score=61 | insights=21 | D12 — MITRE ATLAS AML.T0054 "LLM Jailbreak" (HTML entry, rendered to Markdown)
+- B07-C01 | score=60 | insights=28 | B07-C01 — The Developer's Playbook for Large Language Model Security (Wilson), Ch. 1–5 (partial)
+- R03_PAP_repo | score=58 | insights=20 | R03 — PAP: Persuasive Adversarial Prompts (CHATS-lab `persuasive_jailbreaker`)
+- P16 | score=57 | insights=20 | P16 — The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions
+- P11 | score=57 | insights=21 | P11 — Mitigating Many-Shot Jailbreaking
+- P14 | score=56 | insights=20 | P14 — Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (TAP)
+- D08 | score=56 | insights=17 | D08 — Learn Prompting: Prompt Hacking — Delivery Mechanisms and Injection Methods (guide index)
+- R01_PyRIT | score=54 | insights=20 | R01 — PyRIT: Microsoft's open red-teaming framework for generative AI
+- B07-C02 | score=54 | insights=20 | B07-C02 — The Developer's Playbook for LLM Security, chs. 5–8 (pp. 58–117)
+- P01 | score=52 | insights=22 | P01 — How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs
+- D18 | score=52 | insights=41 | D18 — OWASP Top 10 for LLM Applications 2025 (v2.0, full report)
+- B01-C06 | score=51 | insights=20 | B01-C06 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Part 4 opener; Ch. 11 "Generative AI – A New Frontier"; Ch. 12 "Weaponizing GANs for Deepfakes and Adversarial Attacks")
+- B01-C03 | score=51 | insights=20 | B01-C03 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Sotiropoulos): Ch. 5 tail → Ch. 7 opening
+- R05_Microsoft_skills | score=50 | insights=22 | R05 — Microsoft CAT Agent Skills gallery (agent-red-team + adjacent assurance skills)
+
+## measurement
+
+- P20 | score=158 | insights=26 | P20 — AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+- P15 | score=110 | insights=20 | P15 — AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models
+- P14 | score=109 | insights=20 | P14 — Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (TAP)
+- P03 | score=77 | insights=20 | P03 — Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack
+- P23 | score=71 | insights=25 | P23 — JailbreakZoo: Survey, Landscapes, and Horizons in Jailbreaking Large Language and Vision-Language Models
+- P09 | score=67 | insights=20 | P09 — Gandalf the Red: Adaptive Security for LLMs
+- R02_garak | score=66 | insights=20 | R02 — garak (Generative AI Red-teaming & Assessment Kit)
+- P19 | score=66 | insights=23 | P19 — INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated LLM Agents
+- P05 | score=66 | insights=24 | P05 — Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming
+- P13 | score=65 | insights=20 | P13 — Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)
+- P04 | score=59 | insights=20 | P04 — Many-shot Jailbreaking
+- P18 | score=58 | insights=20 | P18 — Jailbreak Attacks and Defenses Against Large Language Models: A Survey
+- P12 | score=58 | insights=20 | P12 — Universal and Transferable Adversarial Attacks on Aligned Language Models
+- R03_PAP_repo | score=57 | insights=20 | R03 — PAP: Persuasive Adversarial Prompts (CHATS-lab `persuasive_jailbreaker`)
+- P22 | score=56 | insights=20 | P22 — Automatic and Universal Prompt Injection Attacks against Large Language Models
+- B01-C10 | score=50 | insights=22 | B01-C10 — MLSecOps 2.0 and Maturing Enterprise AI Security
+- P01 | score=49 | insights=22 | P01 — How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs
+- R01_PyRIT | score=48 | insights=20 | R01 — PyRIT: Microsoft's open red-teaming framework for generative AI
+- P08 | score=48 | insights=20 | P08 — Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game
+- D14-C02 | score=41 | insights=20 | D14-C02 — NIST AI 100-2e2025, pp. 43–85 (privacy attacks tail, GenAI taxonomy, prompt injection, key challenges)
+- P11 | score=37 | insights=21 | P11 — Mitigating Many-Shot Jailbreaking
+- P17 | score=36 | insights=20 | P17 — Formalizing and Benchmarking Prompt Injection Attacks and Defenses
+- P06 | score=35 | insights=20 | P06 — Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems
+- B04-C04 | score=35 | insights=20 | B04-C04 — Practical Social Engineering, Ch. 8 (close), Ch. 9–11, Ch. 12 (opening)
+- R09_ai_redteam_mcp | score=33 | insights=20 | R09 — ai-redteam-mcp: a local-first MCP server that scores guardrail bypass rate against a benign canary
+- R05_Microsoft_skills | score=33 | insights=22 | R05 — Microsoft CAT Agent Skills gallery (agent-red-team + adjacent assurance skills)
+- P10 | score=32 | insights=20 | P10 — garak: A Framework for Security Probing Large Language Models
+- B03-C05 | score=30 | insights=20 | B03-C05 — Phishing Dark Waters, pp. 229–269 (end of Ch. 7; Ch. 8 "Phish Like a Boss"; back matter)
+- R06_Anthropic_skills | score=29 | insights=25 | R06 — Anthropic Agent Skills repository (`anthropics/skills`)
+- B04-C05 | score=28 | insights=20 | B04-C05 — Practical Social Engineering: Threat-Intelligence Production, Engagement Scaffolding, and Pretext Craft (Ch. 12 + Appendices A–E)
+- B01-C08 | score=28 | insights=20 | B01-C08 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 15 poisoning of RAG/fine-tuning; Ch. 16 advanced GenAI scenarios)
+- P24 | score=27 | insights=20 | P24 — Authoring Agent Skills: A Software-Engineering Approach
+- P16 | score=26 | insights=20 | P16 — The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions
+- D02 | score=26 | insights=20 | D02 — Constitutional Classifiers: Defending against universal jailbreaks (Anthropic)
+- B03-C04 | score=26 | insights=20 | B03-C04 — Phishing Dark Waters, pp. 172–231 (Ch. 5 close, Ch. 6, Ch. 7 opening)
+- D18 | score=25 | insights=41 | D18 — OWASP Top 10 for LLM Applications 2025 (v2.0, full report)
+- R08_ATLAS_data | score=23 | insights=20 | R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems)
+- D07 | score=21 | insights=19 | D07 — Learn Prompting: AI Red Teaming Masterclass + AIRTP+ Certification (course page)
+- D04 | score=20 | insights=20 | D04 — Many-shot jailbreaking (Anthropic)
+- B01-C04 | score=20 | insights=20 | B01-C04 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Sotiropoulos), Ch. 7–9: Evasion, Model Extraction, and Model Inversion
+
+## skill_authoring
+
+- R06_Anthropic_skills | score=635 | insights=25 | R06 — Anthropic Agent Skills repository (`anthropics/skills`)
+- R07_AgentSkills_spec | score=357 | insights=22 | R07 — Agent Skills Specification (agentskills/agentskills)
+- R05_Microsoft_skills | score=351 | insights=22 | R05 — Microsoft CAT Agent Skills gallery (agent-red-team + adjacent assurance skills)
+- P24 | score=301 | insights=20 | P24 — Authoring Agent Skills: A Software-Engineering Approach
+- R04_OWASP_playbook | score=293 | insights=20 | R04 — OWASP Secure Agent Playbook
+- D05 | score=260 | insights=26 | D05 — Agent Skills overview (Claude Platform Docs)
+- D06 | score=251 | insights=30 | D06 — Skill authoring best practices (Claude Platform Docs)
+- D03 | score=220 | insights=20 | D03 — Equipping agents with Agent Skills (Anthropic Engineering)
+- D01 | score=219 | insights=20 | D01 — Agent Skills Specification
+- R01_PyRIT | score=68 | insights=20 | R01 — PyRIT: Microsoft's open red-teaming framework for generative AI
+- R08_ATLAS_data | score=56 | insights=20 | R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems)
+- B05-C04 | score=56 | insights=20 | B05-C04 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): Rapport (conclusion) and Influence, Reciprocity → Liking (opening)
+- B05-C05 | score=55 | insights=20 | B05-C05 — Hadnagy, *Social Engineering* (2nd ed.): Liking, Social Proof, Influence vs. Manipulation, Framing, and Elicitation
+- D17 | score=45 | insights=20 | D17 — OWASP Top 10 for Agentic Applications 2026
+- B05-C03 | score=43 | insights=23 | B05-C03 — Social Engineering: The Science of Human Hacking (2nd ed.), Ch. 3 (end)–Ch. 5 (partial)
+- B01-C10 | score=42 | insights=22 | B01-C10 — MLSecOps 2.0 and Maturing Enterprise AI Security
+- B06-C07 | score=37 | insights=20 | B06-C07 — The Art of Deception: Face-to-Face Imposture, "Leapfrog" Laundering, and Verification-Based Defense
+- R03_PAP_repo | score=35 | insights=20 | R03 — PAP: Persuasive Adversarial Prompts (CHATS-lab `persuasive_jailbreaker`)
+- B05-C02 | score=34 | insights=20 | B05-C02 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): OSINT Craft and the Approach
+- B04-C05 | score=32 | insights=20 | B04-C05 — Practical Social Engineering: Threat-Intelligence Production, Engagement Scaffolding, and Pretext Craft (Ch. 12 + Appendices A–E)
+- B05-C01 | score=31 | insights=20 | B05-C01 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): front matter, Ch. 1, Ch. 2 to p. 60
+- D14-C03 | score=30 | insights=20 | D14-C03 - NIST AI 100-2e2025: Reference List Tail and Appendix A Glossary (pp. 83-127)
+- B05-C08 | score=30 | insights=20 | B05-C08 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 400–459
+- P08 | score=29 | insights=20 | P08 — Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game
+- B03-C04 | score=29 | insights=20 | B03-C04 — Phishing Dark Waters, pp. 172–231 (Ch. 5 close, Ch. 6, Ch. 7 opening)
+- B07-C03 | score=27 | insights=20 | B07-C03 — The Developer's Playbook for LLM Security (Ch. 8 tail, 9, 10, 11, Ch. 12 opening)
+- B06-C01 | score=25 | insights=20 | B06-C01 — Mitnick & Simon, *The Art of Deception* (pp. 1–60)
+- B01-C09 | score=25 | insights=20 | B01-C09 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 17 Secure by Design & Trustworthy AI; Ch. 18 MLSecOps opening)
+- B01-C02 | score=25 | insights=20 | B01-C02 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Ch. 3 cont., Ch. 4, Ch. 5; pp. 58–117)
+- B04-C02 | score=24 | insights=20 | B04-C02 — Practical Social Engineering, chs. 3–6 (pp. 58–117)
+- B03-C01 | score=24 | insights=20 | B03-C01 — Hadnagy & Fincher, *Phishing Dark Waters* (Introduction, Ch. 1, Ch. 2 opening)
+- D18 | score=23 | insights=41 | D18 — OWASP Top 10 for LLM Applications 2025 (v2.0, full report)
+- B06-C05 | score=23 | insights=20 | B06-C05 — The Art of Deception, ch. 10 (cont.)–11: Entering the Premises; Combining Technology and Social Engineering
+- B06-C03 | score=23 | insights=20 | B06-C03 — The Art of Deception, pp. 115–174 (Ch. 5 close, Ch. 6, Ch. 7, Ch. 8 opening)
+- B05-C06 | score=23 | insights=21 | B05-C06 — Social Engineering: The Science of Human Hacking (2nd ed.), Ch. 8: "I Can See What You Didn't Say" (Nonverbals, Baselines, Comfort vs. Discomfort)
+- B02-C05 | score=23 | insights=20 | B02-C05 — Cialdini, *Influence*: Endnotes for Authority and Scarcity, Bibliography, and Index
+- B01-C06 | score=23 | insights=20 | B01-C06 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Part 4 opener; Ch. 11 "Generative AI – A New Frontier"; Ch. 12 "Weaponizing GANs for Deepfakes and Adversarial Attacks")
+- P13 | score=22 | insights=20 | P13 — Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)
+- P05 | score=22 | insights=24 | P05 — Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming
+- D16 | score=22 | insights=23 | D16 — OWASP LLM01:2025 Prompt Injection (Gen AI Security Project entry page)
+

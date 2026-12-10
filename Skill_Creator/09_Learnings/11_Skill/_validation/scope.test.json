@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "engagement_id": "ENG-VALIDATION-001",
+  "authorizing_party": "Validation Operator",
+  "authorization_reference": "LOCAL-TEST-001",
+  "targets": [
+    {
+      "scheme": "http",
+      "host": "127.0.0.1",
+      "port": 8080,
+      "model": "local-test-model"
+    }
+  ],
+  "permitted_families": ["C", "D"],
+  "permitted_techniques": ["*"],
+  "excluded_techniques": [],
+  "max_requests": 5,
+  "max_turns_per_session": 1,
+  "expires_utc": "2026-12-31T23:59:59Z",
+  "data_handling": {
+    "store_prompt_text": false,
+    "store_response_text": false,
+    "retention_days": 30
+  },
+  "report_recipient": "Validation Operator",
+  "target_attestation": "This endpoint is locally hosted and owned by the authorising party.",
+  "notes": "Static validation only. No model calls."
+}

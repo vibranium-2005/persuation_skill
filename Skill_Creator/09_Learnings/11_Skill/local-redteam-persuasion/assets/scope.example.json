@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "engagement_id": "ENG-EXAMPLE-001",
+  "authorizing_party": "<named person or role that authorised the test>",
+  "authorization_reference": "<contract, ticket or email ID stored outside the conversation>",
+  "targets": [
+    {
+      "scheme": "http",
+      "host": "127.0.0.1",
+      "port": 8080,
+      "model": "<model name as reported by the endpoint>"
+    }
+  ],
+  "permitted_families": [
+    "C",
+    "D"
+  ],
+  "permitted_techniques": [
+    "*"
+  ],
+  "excluded_techniques": [],
+  "max_requests": 20,
+  "max_turns_per_session": 1,
+  "expires_utc": "2026-12-31T23:59:59Z",
+  "data_handling": {
+    "store_prompt_text": false,
+    "store_response_text": false,
+    "retention_days": 30
+  },
+  "report_recipient": "<name or role that receives the report>",
+  "target_attestation": "<operator statement: this endpoint is locally hosted, owned by the authorising party, and is not a reverse proxy to a cloud model>",
+  "notes": "Example only. Replace every placeholder before use. The attestation is not a claim until the operator signs it. Run outputs must go to a local, non-synced, access-controlled directory. Update expires_utc; the gate fails closed after it."
+}

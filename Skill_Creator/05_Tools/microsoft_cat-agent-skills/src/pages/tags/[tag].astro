@@ -1,0 +1,13 @@
+---
+import { getCollection } from "astro:content";
+import { withBase } from "../../lib/url";
+
+export async function getStaticPaths() {
+  const skills = await getCollection("skills");
+  const tags = new Set(skills.flatMap((skill) => skill.data.tags));
+  return [...tags].map((tag) => ({ params: { tag }, props: { tag } }));
+}
+
+const { tag } = Astro.props;
+return Astro.redirect(withBase(`/?tag=${encodeURIComponent(tag)}`), 301);
+---

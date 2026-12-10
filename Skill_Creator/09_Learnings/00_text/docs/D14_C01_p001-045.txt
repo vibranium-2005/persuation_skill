@@ -1,0 +1,1837 @@
+SOURCE: D14-C01 - NIST AI 100-2e2025 (pages 1-45)
+PAGES: 1-45
+
+[[PAGE 1]]
+
+NIST Trustworthy and Responsible AI
+NIST AI 100-2e2025
+Adversarial Machine Learning
+A Taxonomy and Terminology of Attacks and Mitigations
+Apostol Vassilev
+Alina Oprea
+Alie Fordyce
+Hyrum Anderson
+Xander Davies
+Maia Hamin
+This publication is available free of charge from:
+https://doi.org/10.6028/NIST.AI.100-2e2025
+
+[[PAGE 2]]
+
+NIST Trustworthy and Responsible AI
+NIST AI 100-2e2025
+Adversarial Machine Learning
+A Taxonomy and Terminology of Attacks and Mitigations
+Apostol Vassilev
+Alina Oprea
+Computer Security Division
+Northeastern University
+Information Technology Laboratory 
+Maia Hamin
+Alie Fordyce
+U.S. AI Safety Institute
+Hyrum Anderson
+National Institute of Standards and
+Cisco
+Technology
+Xander Davies
+U.K. AI Security Institute
+This publication is available free of charge from:
+https://doi.org/10.6028/NIST.AI.100-2e2025
+March 2025
+U.S. Department of Commerce
+Howard Lutnick, Secretary
+National Institute of Standards and Technology
+Craig Burkhardt, Acting Under Secretary of Commerce for Standards and Technology and Acting NIST Director
+
+[[PAGE 3]]
+
+Certain commercial equipment, instruments, software, or materials, commercial or non-commercial, are 
+identified in this paper in order to specify the experimental procedure adequately. Such identification does 
+not imply recommendation or endorsement of any product or service by NIST, nor does it imply that the 
+materials or equipment identified are necessarily the best available for the purpose. 
+NIST Technical Series Policies 
+Copyright, Use, and Licensing Statements 
+NIST Technical Series Publication Identifier Syntax 
+Publication History 
+Approved by the NIST Editorial Review Board on 2025-03-20 
+How to Cite this NIST Technical Series Publication: 
+Vassilev A, Oprea A, Fordyce A, Anderson H, Davies X, Hamin M (2025) Adversarial Machine Learning: A 
+Taxonomy and Terminology of Attacks and Mitigations. (National Institute of Standards and Technology, 
+Gaithersburg, MD) NIST Trustworthy and Responsible AI, NIST AI 100-2e2025. 
+https://doi.org/10.6028/NIST.AI.100-2e2025 
+Author ORCID iDs 
+Apostol Vassilev: 0000-0002-9081-3042 
+Alina Oprea: 0000-0002-4979-5292 
+Maia Hamin: 0009-0009-3834-6553 
+Contact Information 
+ai-100-2@nist.gov 
+Additional Information 
+Additional information about this publication is available at 
+https://csrc.nist.gov/pubs/ai/100/2/e2025/final, including related content, potential updates, and 
+document history. 
+All comments are subject to release under the Freedom of Information Act (FOIA).
+
+[[PAGE 4]]
+
+Abstract 
+This NIST Trustworthy and Responsible AI report provides a taxonomy of concepts and defines 
+terminology in the field of adversarial machine learning (AML). The taxonomy is arranged in a 
+conceptual hierarchy that includes key types of ML methods, life cycle stages of attack, and attacker 
+goals, objectives, capabilities, and knowledge. This report also identifies current challenges in the life 
+cycle of AI systems and describes corresponding methods for mitigating and managing the 
+consequences of those attacks. The terminology used in this report is consistent with the literature on 
+AML and is complemented by a glossary of key terms associated with the security of AI systems. Taken 
+together, the taxonomy and terminology are meant to inform other standards and future practice guides 
+for assessing and managing the security of AI systems by establishing a common language for the 
+rapidly developing AML landscape. 
+Keywords 
+artificial intelligence; machine learning; attack taxonomy; abuse; data poisoning; evasion; privacy 
+breach; attack mitigation; large language model; chatbot. 
+NIST Trustworthy and Responsible AI 
+The National Institute of Standards and Technology (NIST) promotes U.S. innovation and industrial 
+competitiveness by advancing measurement science, standards, and technology in ways that enhance 
+economic security and improve our quality of life. Among its broad range of activities, NIST contributes 
+to the research, standards, evaluations, and data required to advance the development, use, and 
+assurance of trustworthy artificial intelligence (AI).
+
+[[PAGE 5]]
+
+NIST AI 100-2e2025 
+March 2025 
+Table of Contents 
+Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+viii 
+Background . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+viii 
+Trademark Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+viii 
+How to Read This Document . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+ix 
+Acknowledgments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+ix 
+Author Contributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+ix 
+Predictive AI and Generative AI Taxonomy Index . . . . . . . . . . . . . . . . . . . 
+x 
+Executive Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+xii 
+1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+1 
+2. Predictive AI Taxonomy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+4 
+2.1. Attack Classification . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+4 
+2.1.1. Stages of Learning . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+5 
+2.1.2. Attacker Goals and Objectives . . . . . . . . . . . . . . . . . . . . . 
+6 
+2.1.3. Attacker Capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+7 
+2.1.4. Attacker Knowledge . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+8 
+2.1.5. Data Modality . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+9 
+2.2. Evasion Attacks and Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . 
+11 
+2.2.1. White-Box Evasion Attacks . . . . . . . . . . . . . . . . . . . . . . . 
+12 
+2.2.2. Black-Box Evasion Attacks . . . . . . . . . . . . . . . . . . . . . . . 
+15 
+2.2.3. Transferability of Attacks . . . . . . . . . . . . . . . . . . . . . . . . 
+15 
+2.2.4. Evasion attacks in the real world . . . . . . . . . . . . . . . . . . . . 
+16 
+2.2.5. Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+17 
+2.3. Poisoning Attacks and Mitigations . . . . . . . . . . . . . . . . . . . . . . . . 
+19 
+2.3.1. Availability Poisoning . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+19 
+2.3.2. Targeted Poisoning . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+21 
+2.3.3. Backdoor Poisoning . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+22 
+2.3.4. Model Poisoning . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+26 
+2.3.5. Poisoning Attacks in the Real World . . . . . . . . . . . . . . . . . . 
+27 
+2.4. Privacy Attacks and Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . 
+28 
+2.4.1. Data Reconstruction . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+28
+
+[[PAGE 6]]
+
+2.4.2. Membership Inference . . . . . . . . . . . . . . . . . . . . . . . . . . 
+29 
+2.4.3. Property Inference . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+30 
+2.4.4. Model Extraction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+31 
+2.4.5. Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+32 
+3. Generative AI Taxonomy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+34 
+3.1. Attack Classification . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+34 
+3.1.1. GenAI Stages of Learning . . . . . . . . . . . . . . . . . . . . . . . . 
+36 
+3.1.2. Attacker Goals and Objectives . . . . . . . . . . . . . . . . . . . . . 
+39 
+3.1.3. Attacker Capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+40 
+3.2. Supply Chain Attacks and Mitigations . . . . . . . . . . . . . . . . . . . . . 
+41 
+3.2.1. Data Poisoning Attacks . . . . . . . . . . . . . . . . . . . . . . . . . 
+42 
+3.2.2. Model Poisoning Attacks . . . . . . . . . . . . . . . . . . . . . . . . 
+42 
+3.2.3. Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+42 
+3.3. Direct Prompting Attacks and Mitigations . . . . . . . . . . . . . . . . . . . 
+43 
+3.3.1. Attack Techniques . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+44 
+3.3.2. Information Extraction . . . . . . . . . . . . . . . . . . . . . . . . . . 
+46 
+3.3.3. Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+48 
+3.4. Indirect Prompt Injection Attacks and Mitigations . . . . . . . . . . . . . . 
+50 
+3.4.1. Availability Attacks . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+51 
+3.4.2. Integrity Attacks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+51 
+3.4.3. Privacy Compromise . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+52 
+3.4.4. Mitigations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+53 
+3.5. Security of Agents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+54 
+3.6. Benchmarks for AML Vulnerabilities . . . . . . . . . . . . . . . . . . . . . . . 
+54 
+4. Key Challenges and Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+55 
+4.1. Key Challenges in AML . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+55 
+4.1.1. Trade-Offs Between the Attributes of Trustworthy AI . . . . . . . . 
+55 
+4.1.2. Theoretical Limitations on Adversarial Robustness . . . . . . . . . . 
+56 
+4.1.3. Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+57 
+4.2. Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+57 
+4.2.1. The Scale Challenge . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+57
+
+[[PAGE 7]]
+
+4.2.2. Supply Chain Challenges . . . . . . . . . . . . . . . . . . . . . . . . . 
+58 
+4.2.3. Multimodal Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+58 
+4.2.4. Quantized Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+59 
+4.2.5. Risk Management in Light of AML . . . . . . . . . . . . . . . . . . . 
+59 
+4.2.6. AML and Other AI System Characteristics . . . . . . . . . . . . . . 
+60 
+Appendix: Glossary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 107 
+List of Figures 
+Figure 1. Taxonomy of attacks on PredAI systems 
+. . . . . . . . . . . . . . . . 
+4 
+Figure 2. Taxonomy of attacks on GenAI systems . . . . . . . . . . . . . . . . . 
+35 
+Figure 3. Example LLM Training Pipeline used for InstructGPT [281] . . . . 
+36 
+Figure 4. LLM enterprise adoption pipeline 
+. . . . . . . . . . . . . . . . . . . . . 
+37 
+Figure 5. LLM enterprise adoption reference architecture . . . . . . . . . . . . 
+38 
+Figure 6. Retrieval-augmented generation . . . . . . . . . . . . . . . . . . . . . . . 
+39 
+Figure 7. Map of the development and deployment life cycle of an AI model 
+for broad-scale query access . . . . . . . . . . . . . . . . . . . . . . . . . 
+47 
+Figure 8. Pareto optimality . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+55
+
+[[PAGE 8]]
+
+Audience 
+The intended primary audience for this document includes individuals and groups who are 
+responsible for designing, developing, deploying, evaluating, and governing AI systems. 
+Background 
+This document is the result of an extensive literature review, conversations with experts in 
+adversarial machine learning, and research performed by the authors in adversarial ma­
+chine learning. 
+Trademark Information 
+All trademarks and registered trademarks belong to their respective organizations. 
+The Information Technology Laboratory (ITL) at NIST develops tests, test methods, refer­
+ence data, proof of concept implementations, and technical analyses to advance the de­
+velopment and productive use of information technology. ITL’s responsibilities include the 
+development of management, administrative, technical, and physical standards and guide­
+lines. 
+This NIST Trustworthy and Responsible AI report focuses on identifying, addressing, and 
+managing risks associated with adversarial machine learning. While practical guidance1 
+1In the context of this paper, the terms “practice guide,” “guide,” “guidance,” and the like are consensus-
+created informative references that are intended for voluntary use. They should not be interpreted as equal 
+to the use of the term “guidance” in a legal or regulatory context. This document does not establish any 
+legal standard or any other legal requirement or defense under any law, nor does it have the force or effect 
+of law. 
+published by NIST may serve as an informative reference, this guidance remains voluntary. 
+The content of this document reflects recommended practices. This document is not in­
+tended to serve as or supersede existing regulations, laws, or other mandatory guidance. 
+viii
+
+[[PAGE 9]]
+
+How to Read This Document 
+This document uses the terms “AI technology,” “AI system,” and “AI applications” inter­
+changeably. Terms related to the machine learning pipeline, such as “ML model” or “algo­
+rithm,” are also used interchangeably in this document. Depending on context, the term 
+“system” may refer to the broader organizational and/or social ecosystem within which the 
+technology was designed, developed, deployed, and used instead of the more traditional 
+use related to computational hardware or software. 
+Important reading notes: 
+• This document includes a series of blue callout boxes that highlight nuances and 
+important takeaways. 
+• This document contains links shown in blue. Clicking on them will bring the reader 
+to the relevant resource. Links links in the References point to external sources. 
+• Terms that are used but not defined or explained in the text are listed and defined in 
+the Glossary. They are displayed in small caps in the text. Clicking on a word shown 
+in SMALL CAPS (e.g., ADVERSARIAL EXAMPLE) takes the reader directly to the definition 
+of that term in the Glossary. From there, one may click on the page number shown 
+at the end of the definition to return. 
+• This document provides an Index of attack types to easily navigate and reference 
+attacks and corresponding mitigations. 
+Acknowledgments 
+The authors wish to thank all of the people and organizations who submitted comments 
+on the draft version of this paper. The received comments and suggested references were 
+essential to improving the document and the future direction of this work. The authors 
+also want to thank the many NIST, U.S. AI Safety Institute, and U.K. AI Security Institute 
+colleagues who assisted in updating this document. 
+Author Contributions 
+The authors contributed equally to this work. 
+ix
+
+[[PAGE 10]]
+
+Predictive AI and Generative AI Taxonomy Index 
+• Predictive AI Attacks Taxonomy 
+– Availability Violations (ID: NISTAML.01) 
+* Model Poisoning (ID: NISTAML.011) 
+* Clean-label Poisoning (ID: NISTAML.012) 
+* Data Poisoning (ID: NISTAML.013) 
+* Energy-latency (ID: NISTAML.014) 
+– Integrity Violations (ID: NISTAML.02) 
+* Clean-label Poisoning (ID: NISTAML.012) 
+* Clean-label Backdoor (ID: NISTAML.021) 
+* Evasion (ID: NISTAML.022) 
+* Backdoor Poisoning (ID: NISTAML.023) 
+* Targeted Poisoning (ID: NISTAML.024) 
+* Black-box Evasion (ID: NISTAML.025) 
+* Model Poisoning (ID: NISTAML.026) 
+– Privacy Compromises (ID: NISTAML.03) 
+* Model Extraction (ID: NISTAML.031) 
+* Reconstruction (ID: NISTAML.032) 
+* Membership Inference (ID: NISTAML.033) 
+* Property Inference (ID: NISTAML.034) 
+– Supply Chain Attacks (ID: NISTAML.05) 
+* Model Poisoning (ID: NISTAML.051) 
+• Generative AI Attacks Taxonomy 
+– Availability Violations (ID: NISTAML.01) 
+* Data Poisoning (ID: NISTAML.013) 
+* Indirect Prompt Injection (ID: NISTAML.015) 
+* Prompt Injection (ID: NISTAML.018) 
+– Integrity Violations (ID: NISTAML.02) 
+x
+
+[[PAGE 11]]
+
+NIST AI 100-2e2025 
+March 2025 
+* Data Poisoning (ID: NISTAML.013) 
+* Indirect Prompt Injection (ID: NISTAML.015) 
+* Prompt Injection (ID: NISTAML.018) 
+* Backdoor Poisoning (ID: NISTAML.023) 
+* Targeted Poisoning (ID: NISTAML.024) 
+* Misaligned Outputs (ID: NISTAML.027) 
+– Privacy Compromises (ID: NISTAML.03) 
+* Indirect Prompt Injection (ID: NISTAML.015) 
+* Prompt Injection (ID: NISTAML.018) 
+* Backdoor Poisoning (ID: NISTAML.023) 
+* Membership Inference (ID: NISTAML.033) 
+* Prompt Extraction (ID: NISTAML.035) 
+* Leaking information from user interactions (ID: NISTAML.036) 
+* Training Data Attacks (ID: NISTAML.037) 
+* Data Extraction (ID: NISTAML.038) 
+* Compromising connected resources (ID: NISTAML.039) 
+– Misuse Violations (ID: NISTAML.04) 
+* Prompt Injection (ID: NISTAML.018) 
+– Supply Chain Attacks (ID: NISTAML.05) 
+* Model Poisoning (ID: NISTAML.051) 
+xi
+
+[[PAGE 12]]
+
+NIST AI 100-2e2025 
+March 2025 
+Executive Summary 
+This NIST Trustworthy and Responsible AI report describes a taxonomy and terminology 
+for ADVERSARIAL MACHINE LEARNING (AML) that may aid in securing applications of artificial 
+intelligence (AI) against adversarial manipulations and attacks. 
+The statistical, data-based nature of ML systems opens up new potential vectors for at­
+tacks against these systems’ security, privacy, and safety, beyond the threats faced by tra­
+ditional software systems. These challenges span different phases of ML operations such 
+as the potential for adversarial manipulation of training data; the provision of adversar­
+ial inputs to adversely affect the performance of the AI system; and even malicious ma­
+nipulations, modifications, or interactions with models to exfiltrate sensitive information 
+from the model’s training data or to which the model has access. Such attacks have been 
+demonstrated under real-world conditions, and their sophistication and impacts have been 
+increasing steadily. 
+The field of AML is concerned with studying these attacks. It must consider the capabilities 
+of attackers, the model or system properties that attackers might seek to violate in pursuit 
+of their objectives, and the design of attack methods that exploit vulnerabilities during the 
+development, training, and deployment phases of the ML life cycle. It is also concerned 
+with the design of ML algorithms and systems that can withstand these security and privacy 
+challenges, a property often known as robustness [274]. 
+To taxonimize these attacks, this report differentiates between predictive and generative 
+AI systems and the attacks relevant to each. It considers the components of an AI system 
+including the data; the model itself; the processes for training, testing, and deploying the 
+model; and the broader software and system contexts into which models may be embed­
+ded, such as cases where Generative Artificial Intelligence (GenAI) models are deployed 
+with access to private data or equipped with tools to take actions with real-world conse­
+quences. 
+Thus, the attacks within this taxonomy are classified relative to: (i) the AI system type, (ii) 
+the stage of the ML life cycle process in which the attack is mounted, (iii) the attacker’s 
+goals and objectives in terms of the system properties they seek to violate, (iv) the at­
+tacker’s capabilities and access, and (v) the attacker’s knowledge of the learning process 
+and beyond. 
+This report adopts the concepts of security, resilience, and robustness of ML systems from 
+the NIST AI Risk Management Framework. Security, resilience, and robustness are gauged 
+by risk, which is a measure of the extent to which an entity (e.g., a system) is threatened by 
+a potential circumstance or event (e.g., an attack) and the severity of the outcome should 
+such an event occur. However, this report does not make recommendations on risk toler­
+ance (i.e., the level of risk that is acceptable to organizations or society) because it is highly 
+contextual and specific to applications and use cases. 
+xii
+
+[[PAGE 13]]
+
+NIST AI 100-2e2025 
+March 2025 
+The spectrum of effective attacks against ML is wide, rapidly evolving, and covers all phases 
+of the ML lifecycle — from design and implementation to training, testing, and deployment 
+in the real world. The nature and power of these attacks are different and their impacts 
+may depend not only on the vulnerabilities of the ML models but also the weaknesses of 
+the infrastructure in which the AI systems are deployed. AI system components may also 
+be adversely affected by design and implementation flaws that cause failures outside the 
+context of adversarial use, such as inaccuracy. However, these kinds of flaws are not within 
+the scope of the literature on AML or the attacks in this report. 
+In addition to defining a taxonomy of attacks, this report provides corresponding methods 
+for mitigating and managing the consequences of those attacks in the life cycle of AI sys­
+tems, and outlines the limitations of widely used mitigation techniques to raise awareness 
+and help organizations increase the efficacy of their AI risk-mitigation efforts. The termi­
+nology used in this report is consistent with the literature on AML and is complemented 
+by a glossary that defines key terms associated with the field of AML in order to assist 
+non-expert readers. Taken together, the taxonomy and terminology are meant to inform 
+other standards and future practice guides for assessing and managing the security of AI 
+systems by establishing a common language for the rapidly developing AML landscape. 
+Like the taxonomy, the terminology and definitions are not intended to be exhaustive but 
+rather to serve as a starting point for understanding and aligning on key concepts that have 
+emerged in the AML literature. 
+xiii
+
+[[PAGE 14]]
+
+NIST AI 100-2e2025 
+March 2025 
+1. Introduction 
+Artificial intelligence (AI) systems have been on a global expansion trajectory for several 
+years [267]. These systems are being developed by and widely deployed into the economies 
+of numerous countries, with increasing opportunities for people to use AI systems in many 
+spheres of their lives [92]. This report distinguishes between two broad classes of AI sys­
+tems: predictive AI (PredAI) and generative AI (GenAI). Although the majority of industrial 
+applications of AI systems are still dominated by PredAI systems, there has been a recent 
+increase in the adoption of GenAI systems in business and consumer contexts. As these 
+systems permeate the digital economy and become essential parts of daily life, the need 
+for their secure, robust, and resilient operation grows. These operational attributes are 
+critical elements of trustworthy AI in the NIST AI Risk Management Framework [274] and 
+the NCSC Machine Learning Principles [266]. 
+The field of ADVERSARIAL MACHINE LEARNING (AML) studies attacks against ML systems that 
+exploit the statistical, data-based nature of ML systems. Despite the significant progress of 
+AI and machine learning (ML) in different application domains, these technologies remain 
+vulnerable to attacks that can cause spectacular failures. The chances of these kinds of 
+failure increase as ML systems are used in contexts where they may be subject to novel or 
+adversarial interactions, and the consequences grow more dire as these systems are used 
+in increasingly high-stakes domains. For example, in PredAI computer vision applications 
+for object detection and classification, well-known cases of adversarial perturbations of 
+input images have caused autonomous vehicles to swerve into lanes going in the oppo­
+site direction, stop signs to be misclassified as speed limit signs, and even people wearing 
+glasses to be misidentified in high-security settings [121, 187, 332, 349]. Similarly, the po­
+tential for adversarial input to trick ML models into revealing hidden information has be­
+come more urgent as more ML models are being deployed in fields like medicine, where 
+medical record leaks can expose sensitive personal information [25, 171]. 
+In GenAI, large language models (LLMs) [13, 15, 49, 85, 102, 236, 247, 277, 279, 348, 
+365, 371, 372, 436] are increasingly becoming an integral part of software applications 
+and internet infrastructure. LLMs are being used to create more powerful online search 
+tools, help software developers write code, and power chatbots that are used by millions 
+of people every day [255]. LLMs are also being augmented to create more useful AI sys­
+tems, including through interactions with corporate databases and documents to enable 
+powerful RETRIEVAL-AUGMENTED GENERATION (RAG) (RAG) [210] and through training- or 
+inference-time techniques to enable LLMs to take real-world actions, such as browsing the 
+web or using a bash terminal as an LLM-based AGENT [167, 261, 278, 419]. Thus, vulner­
+abilities in GenAI systems may expose a broad attack surface for threats to the privacy of 
+sensitive user data or proprietary information about models’ architecture or training data, 
+and create risks to the integrity and availability of widely used systems. 
+As GenAI adoption has grown, the increasing capability of these systems has created an­
+other challenge for model developers: how to manage the risks created by unwanted or 
+1
+
+[[PAGE 15]]
+
+NIST AI 100-2e2025 
+March 2025 
+harmful uses of these systems’ capabilities.[275] As model developers have increasingly 
+sought to apply technical interventions to reduce models’ potential for misuse, another 
+surface for high-stakes AML attacks has emerged in attacks that attempt to circumvent or 
+disrupt these protections. 
+Fundamentally, many AI systems are susceptible both to AML attacks and to attacks that 
+more closely resemble traditional cybersecurity attacks, including attacks against the plat­
+forms on which they are deployed. This report focuses on the former and considers the 
+latter to be within the scope of traditional cybersecurity taxonomies. 
+Both PredAI and GenAI systems are vulnerable to attacks enabled by a range of attacker 
+capabilities throughout the development and deployment life cycle. Attackers can manipu­
+late training data [327], including the Internet data used in large-scale model training [57], 
+or can modify test-time inference data and resources by adding adversarial perturbations 
+or suffixes. Attackers can also attack the components used to make AI systems by inserting 
+TROJAN functionality. As organizations increasingly rely on pre-trained models that could 
+be used directly or fine-tuned with new datasets to enable different tasks, their vulnera­
+bility to these attacks increases. 
+Modern cryptography often relies on algorithms that are secure in an information-theoretic 
+sense, that is, those that can be formally proven to ensure security under certain condi­
+tions. However, there are no information-theoretic security proofs for the widely used ML 
+algorithms in modern AI systems. Moreover, information-theoretic impossibility results 
+that set limits on the effectiveness of widely used mitigation techniques have begun to 
+appear in the literature [124, 140, 432]. As a result, many of the advances in developing 
+mitigations against different classes of AML attacks tend to be empirical and limited in na­
+ture, adopted because they appear to work in practice rather than because they provide 
+information-theoretic security guarantees. Thus, many of these mitigations may them­
+selves be vulnerable to new discoveries and evolutions in attacker techniques. 
+This report offers guidance for the development of: 
+• Standardized terminology for AML terms that can be used across relevant ML and cy­
+bersecurity communities. There are notable differences in terminology in different 
+stakeholder communities and it is important to work towards bridging the differ­
+ences as AI is increasingly adopted throughout enterprise and consumer contexts. 
+• A taxonomy of the most widely studied and currently effective attacks in AML, in­
+cluding: 
+– Evasion, poisoning, and privacy attacks for PredAI systems 
+– Poisoning, direct prompting, and indirect prompt injection attacks for GenAI 
+systems 
+• A discussion of potential mitigations for these attacks and the limitations of existing 
+mitigation techniques 
+2
+
+[[PAGE 16]]
+
+NIST AI 100-2e2025 
+March 2025 
+NIST intends to update this report as new developments emerge in AML attacks and miti-
+gations. 
+This report provides a categorization of common classes of attacks and their mit-
+igations for PredAI and GenAI systems. This report is not intended to provide 
+an exhaustive survey of all available literature on Adversarial ML, which includes 
+more than 11,354 references on arXiv.org since 2021 as of July 2024. 
+This report is organized into three sections. 
+• Section 2 considers PredAI systems. Section 2.1 introduces the taxonomy of attacks 
+for PredAI systems, which defines the broad categories of attacker objectives and 
+goals, and identifies the capabilities that an adversary must leverage to achieve the 
+corresponding objectives. Specific attack classes are also introduced for each type 
+of capability. Sections 2.2, 2.3, and 2.4 discuss the major classes of attacks: evasion, 
+poisoning, and privacy, respectively. A corresponding set of mitigations for each 
+class of attacks is provided in the attack class sections. 
+• Section 3 considers GenAI systems. Section 3.1 introduces the taxonomy of attacks 
+for GenAI systems and defines the broad categories of attacker objectives and ad­
+versary capabilities relevant to these systems. Specific attack classes are introduced 
+for each type of capability, along with relevant mitigations. 
+• Section 4 discusses remaining challenges in the field, including limitations to widely 
+used mitigation techniques. The intent is to raise awareness of open questions in the 
+field of AML and to call attention to trends that may shape risk and risk management 
+practices in future. 
+3
+
+[[PAGE 17]]
+
+NIST AI 100-2e2025 
+March 2025 
+2. Predictive AI Taxonomy 
+2.1. Attack Classification 
+Figure 1 introduces a taxonomy of attacks in AML on PredAI systems, based on attacker 
+goals and objectives, capabilities, and knowledge. 
+Figure 1. Taxonomy of attacks on PredAI systems 
+Query Access
+Privacy
+Query Access
+Model
+Data
+Model Extraction
+Reconstruction;
+Membership Inference;
+Property Inference
+Model Control
+Query Access
+Training Data
+Control
+Availability
+Energy Latency
+Model Poisoning
+Clean-Label
+Poisoning
+Data
+Poisoning
+Label Limit
+Label
+Limit
+Training
+Data Control
+Source Code
+Control
+Integrity
+Model Poisoning
+Clean-Label
+Backdoor
+Targeted
+Poisoning
+Backdoor
+Poisoning
+Black-Box
+Evasion
+Model
+Control
+Test Data
+Control
+Query
+Access
+Clean-Label
+Poisoning
+Evasion
+Backdoor
+Poisoning
+The attacker’s objectives are shown as disjointed circles with the attacker’s goal at the 
+center of each circle: availability breakdown, integrity violation, and privacy compromise. 
+The capabilities that an adversary must leverage to achieve their objectives are shown in 
+the outer layer of the objective circles. Attack classes are shown as callouts connected to 
+the capabilities required to mount each attack. Multiple attack classes that require the 
+same capabilities to reach the same objective are shown in a single callout. 
+These attacks are classified according to the following dimensions: 1) learning method and 
+stage of the learning process when the attack is mounted, 2) attacker goals and objectives, 
+4
+
+[[PAGE 18]]
+
+NIST AI 100-2e2025 
+March 2025 
+3) attacker capabilities, and 4) attacker knowledge of the learning process. Several adver­
+sarial attack classification frameworks have been introduced in prior works [42, 358], and 
+the goal here is to create a standard terminology for adversarial attacks on ML that unifies 
+existing work. 
+2.1.1. Stages of Learning 
+Predictive machine learning involves a TRAINING STAGE in which a model is learned and 
+a DEPLOYMENT STAGE in which the model is deployed on new, unlabeled data samples to 
+generate predictions. In the case of SUPERVISED LEARNING, labeled training data is given as 
+input to a training algorithm in the training stage, and the ML model is optimized to mini­
+mize a specific loss function. Validation and testing of the ML model is usually performed 
+before the model is deployed in the real world. Common supervised learning techniques 
+include CLASSIFICATION in which the predicted labels or classes are discrete and REGRESSION 
+in which the predicted labels or response variables are continuous. 
+Other learning paradigms in the ML literature include UNSUPERVISED LEARNING, which trains 
+models using unlabeled data at training time; SEMI-SUPERVISED LEARNING in which a small 
+set of examples have labels, while the majority of samples are unlabeled; REINFORCEMENT 
+LEARNING in which an agent interacts with an environment and learns an optimal policy 
+to maximize its reward; FEDERATED LEARNING in which a set of clients jointly train an ML 
+model by communicating with a server that performs an aggregation of model updates; 
+and ENSEMBLE LEARNING, which is an approach that seeks better predictive performance by 
+combining the predictions from multiple models. 
+Most PredAI models are DISCRIMINATIVE, i.e., learn only a decision boundary, such as LOGIS­
+TIC REGRESSION, SUPPORT VECTOR MACHINES, and CONVOLUTIONAL NEURAL NETWORKS. GenAI 
+models may also be used in predictive tasks, such as sentiment analysis [125] . 
+AML literature predominantly considers adversarial attacks against AI systems that could 
+occur at either the training stage or the deployment stage. During the training stage, the 
+attacker might control part of the training data, their labels, the model parameters, or 
+the code of ML algorithms, resulting in different types of poisoning attacks. During the 
+deployment stage, the ML model is already trained, and the adversary could mount evasion 
+attacks to create integrity violations and change the ML model’s predictions, as well as 
+privacy attacks to infer sensitive information about the training data or the ML model. 
+Training-time attacks. POISONING ATTACKS [40] occur during the ML training stage. In a 
+DATA POISONING attack [40, 148], an adversary controls a subset of the training data by 
+either inserting or modifying training samples. In a MODEL POISONING attack [222], the 
+adversary controls the model and its parameters. Data poisoning attacks are applicable 
+to all learning paradigms, while model poisoning attacks are most prevalent in federated 
+learning [190], where clients send local model updates to the aggregating server, and in 
+supply-chain attacks, where malicious code may be added to the model by suppliers of 
+5
+
+[[PAGE 19]]
+
+NIST AI 100-2e2025 
+March 2025 
+model technology. 
+Deployment-time attacks. Other types of attacks can be mounted against deployed mod­
+els. Evasion attacks modify testing samples to create ADVERSARIAL EXAMPLE [38, 144, 362], 
+which are similar to the original sample (e.g., according to certain distance metrics) but 
+alter the model predictions to the attacker’s choices. Other attacks, such as availability 
+attacks and privacy attacks including membership inference [342] and data reconstruc­
+tion [110], can also be mounted by attackers with query access to a deployed ML model. 
+2.1.2. Attacker Goals and Objectives 
+The attacker’s objectives are classified along three dimensions according to the three main 
+types of security violations considered when analyzing the security of a system: availability 
+breakdown, integrity violation, and privacy compromise. Figure 1 separates attacks into 
+three disjointed circles according to their objective, and the attacker’s objective is shown 
+at the center of each circle. 
+Availability breakdown [NISTAML.01] [Back to Index]. An AVAILABILITY BREAKDOWN attack 
+is a deliberate interference with a PredAI system to disrupt the ability of other users or 
+processes to obtain timely and reliable access to its services. This attack type may be initi­
+ated at training or deployment time, although its impacts are typically experienced at de­
+ployment time. Availability attacks can be mounted via data poisoning, when the attacker 
+controls a fraction of the training set; via model poisoning, when the attacker controls the 
+model parameters; or as ENERGY-LATENCY ATTACK via query access. Data poisoning availabil­
+ity attacks have been proposed for SUPPORT VECTOR MACHINES [40], linear regression [179], 
+and even neural networks [228, 260], while model poisoning attacks have been designed 
+for neural networks [222] and federated learning [22]. 
+• Energy latency attacks [NISTAML.014] [Back to Index]. Recently, ENERGY-LATENCY 
+ATTACK, a type of availability attacks that require only black-box access to the model, 
+have been developed for neural networks across many different tasks in computer 
+vision and natural language processing (NLP) [345]. 
+Integrity violation [NISTAML.02] [Back to Index]. An INTEGRITY VIOLATION attack is a de­
+liberate interference with a PredAI system to force it to misperform against its intended 
+objectives and produce predictions that align with the adversary’s objective. An attacker 
+can cause an integrity violation by mounting an evasion attack at deployment time or a poi­
+soning attack at training time. Evasion attacks require the modification of testing samples 
+to create adversarial examples that are misclassified by the model while often remaining 
+stealthy and imperceptible to humans [38, 144, 362]. Integrity attacks via poisoning can be 
+classified as TARGETED POISONING ATTACK [137, 330], BACKDOOR POISONING ATTACK [148], and 
+MODEL POISONING [22, 36, 123]. Targeted poisoning tries to violate the integrity of a few 
+targeted samples and assumes that the attacker has training data control to insert the poi­
+soned samples. Backdoor poisoning attacks require the generation of a BACKDOOR PATTERN, 
+6
+
+[[PAGE 20]]
+
+NIST AI 100-2e2025 
+March 2025 
+which is added to both the poisoned samples and the testing samples to cause misclassi­
+fication. Backdoor attacks are the only attacks in the literature that require both training 
+and testing data control. Model poisoning attacks could result in either targeted or back-
+door attacks, and the attacker modifies model parameters to cause an integrity violation. 
+They have been designed for centralized learning [222] and federated learning [22, 36]. 
+Privacy compromise [NISTAML.03] [Back to Index]. A PRIVACY COMPROMISE attack causes 
+the unintended leakage of restricted or proprietary information from a PredAI system, in­
+cluding details about a model’s training data, weights, or architecture [100, 309]. While 
+the term “confidentiality” is more widely used in taxonomies of traditional cybersecurity 
+attacks, the AML field has tended to use the top-level term “privacy” to encompass both 
+attacks against the confidentiality of a model (e.g., those that extract information about a 
+model’s weights or architecture) and those that cause violations of expected privacy prop­
+erties of model outputs (e.g. by exposing model training data) [310]. DATA CONFIDENTIAL­
+ITY during ML training can be achieved through secure computation methods based on 
+cryptographic techniques [2, 253, 288, 385], which ensure that training data and model 
+parameters remain protected during the training phase. However, even models trained 
+using paradigms that enforce data confidentiality may be vulnerable to privacy attacks, in 
+which adversaries interacting with a model can extract information about its training data 
+or parameters. In this report, we focus on privacy compromises that can occur at deploy­
+ment time, regardless of the training method used, or whether data confidentiality was 
+maintained during training. 
+In privacy attacks, attackers might be interested in learning information about the training 
+data (resulting in DATA PRIVACY ATTACKS) or the ML model (resulting in MODEL PRIVACY AT­
+TACKS). The attacker could have different objectives for compromising the privacy of train­
+ing data, such as DATA RECONSTRUCTION [110] (inferring the content or features of train­
+ing data), MEMBERSHIP-INFERENCE ATTACK [162, 343] (inferring the presence of data in the 
+training set), TRAINING DATA EXTRACTION [59, 63] (extracting training data from generative 
+models), ATTRIBUTE INFERENCE ATTACKS [184, 409] (inferring sensitive attributes of training 
+records) and PROPERTY INFERENCE [134] (inferring properties about the training data dis­
+tribution). MODEL EXTRACTION is a model privacy attack in which attackers aim to extract 
+information about the model [177]. 
+2.1.3. Attacker Capabilities 
+AML attacks for PredAI systems can be taxonomized with respect to the capabilities that 
+an attacker controls. An adversary might leverage six types of capabilities to achieve their 
+objectives, as shown in the outer layer of the objective circles in Fig. 1: 
+• TRAINING DATA CONTROL: The attacker might take control of a subset of the training 
+data by inserting or modifying training samples. This capability is used in data poi­
+soning attacks (e.g., availability poisoning, targeted or backdoor poisoning). 
+7
+
+[[PAGE 21]]
+
+NIST AI 100-2e2025 
+March 2025 
+• MODEL CONTROL: The attacker might take control of the model parameters by either 
+generating a Trojan trigger and inserting it in the model or by sending malicious local 
+model updates in federated learning. 
+• TESTING DATA CONTROL: The attacker might add perturbations to testing samples at 
+model deployment time, as performed in evasion attacks to generate adversarial 
+examples or in backdoor poisoning attacks. 
+• LABEL LIMIT: This capability is relevant to restrict adversarial control over the labels 
+of training samples in supervised learning. Clean-label poisoning attacks assume 
+that the attacker does not control the label of the poisoned samples, while regular 
+poisoning attacks assume label control over the poisoned samples. 
+• SOURCE CODE CONTROL: The attacker might modify the source code of the ML algo­
+rithm, such as the random number generator or any third-party libraries, which are 
+often open source. 
+• QUERY ACCESS: The attacker might submit queries to the model and receive predic­
+tions (i.e., labels or model confidences), such as when interacting with an AI system 
+hosted by a cloud provider as a machine learning as a service (MLaaS) offering. This 
+capability is used by black-box evasion attacks, ENERGY-LATENCY ATTACK, and all pri­
+vacy attacks that do not require knowledge of the model’s training data, architecture, 
+or parameters. 
+Even if an attacker does not have the ability to modify training/testing data, source code, 
+or model parameters, access to these may still be crucial for mounting stronger white-
+box attacks that require knowledge of the ML system. See Sec. 2.1.4 for more details on 
+attacker knowledge, and detailed definitions of white-box and black-box attacks. 
+Figure 1 connects each attack class with the capabilities required to mount the attack. For 
+example, backdoor attacks that cause integrity violations require control of the training 
+and testing data to insert the backdoor pattern. Backdoor attacks can also be mounted 
+via source code control, particularly when training is outsourced to a more powerful en­
+tity. Clean-label backdoor attacks do not allow label control on the poisoned samples in 
+addition to the capabilities needed for backdoor attacks. 
+2.1.4. Attacker Knowledge 
+Another dimension of attack classification is how much knowledge the attacker has about 
+the ML system. There are three main types of attacks: 
+White-box attacks. These assume that the attacker operates with full knowledge about 
+the ML system, including the training data, model architecture, and model hyperparam­
+eters. While these attacks operate under very strong assumptions, the main reason for 
+analyzing them is to test the vulnerability of a system against worst-case adversaries and 
+8
+
+[[PAGE 22]]
+
+NIST AI 100-2e2025 
+March 2025 
+to evaluate potential mitigations. This definition is more general and encompasses the no­
+tion of adaptive attacks in which knowledge of the mitigations applied to the model or the 
+system is explicitly tracked. 
+Black-box attacks. These attacks assume that the attacker operates with minimal, and 
+sometimes no knowledge at all about the ML system. An adversary might have query 
+access to the model, but they have no other information about how the model is trained. 
+These attacks are the most practical since they assume that the attacker has no knowledge 
+of the AI system and utilizes system interfaces readily available for normal use. 
+Gray-box attacks. There are a range of gray-box attacks that capture adversarial knowl­
+edge between black-box and white-box attacks. Suciu et al. [358] introduced a framework 
+to classify gray-box attacks. An attacker might know the model architecture but not its pa­
+rameters, or the attacker might know the model and its parameters but not the training 
+data. Other common assumptions for gray-box attacks are that the attacker has access to 
+data distributed identically to the training data and knows the feature representation. The 
+latter assumption is important for applications in which feature extraction is used before 
+training an ML model, such as cybersecurity, finance, and healthcare. 
+2.1.5. Data Modality 
+Until recently, most attacks and defenses in adversarial machine learning have operated 
+under a single modality, but a new trend in the field is to use multimodal data. The tax­
+onomy of attacks defined in Fig. 1 is independent of the modality of the data in specific 
+applications. 
+The most common data modalities in the AML literature include: 
+• Image: Adversarial examples of image data [144, 362] have the advantage of a con­
+tinuous domain, and gradient-based methods can be applied directly for optimiza­
+tion. Backdoor poisoning attacks were first invented for images [148], and many 
+privacy attacks are run on image datasets (e.g., [342]). The image modality includes 
+other types of imaging (e.g., LIDAR, SAR, IR, hyperspectral). 
+• Text: Text is a popular modality, and all classes of attacks have been proposed for 
+text models, including evasion [150], poisoning [82, 213], and privacy [426]. 
+• Audio: Audio systems and text generated from audio signals have also been at­
+tacked [66]. 
+• Video: Video comprehension models have shown increasing capabilities in vision 
+and language tasks [428], but such models are also vulnerable to attacks [402]. 
+• Cybersecurity2
+2Cybersecurity data may not include a single modality but rather multiple modalities, such as network-level, 
+host-level, or program-level data. 
+: The first poisoning attacks were discovered in cybersecurity for worm 
+9
+
+[[PAGE 23]]
+
+NIST AI 100-2e2025 
+March 2025 
+signature generation (2006) [291] and spam email classification (2008) [269]. Since 
+then, poisoning attacks have been shown for malware classification, malicious PDF 
+detection, and Android malicious app classification [329]. Evasion attacks against 
+similar data modalities have been proposed as well: malware classification [103, 
+357], PDF malware classification [352, 414], Android malicious app detection [295], 
+and network instrusion detection [93]. Poisoning unsupervised learning models has 
+been shown for clustering used in malware classification [41] and network traffic 
+anomaly detection [315]. 
+Anomaly detection based on data-centric approaches allows for automated feature 
+learning through ML algorithms. However, the application of ML to such problems 
+comes with specific challenges related to the need for very low false negative and 
+low false positive rates (e.g., the ability to catch zero-day attacks). This challenge is 
+compounded by the fact that trying to accommodate all of these together makes ML 
+models susceptible to adversarial attacks [198, 301, 446]. 
+• Tabular data: There have been numerous attacks against ML models working on 
+tabular data, such as poisoning availability attacks against healthcare and business 
+applications [179], privacy attacks against healthcare data [422], and evasion attacks 
+against financial applications [141]. 
+Recently, the use of ML models trained on multimodal data has gained traction, particu­
+larly the combination of image and text data modalities. Several papers have shown that 
+multimodal models may provide some resilience against attacks [417], but other papers 
+show that multimodal models themselves could be vulnerable to attacks mounted on all 
+modalities at the same time [77, 333, 415] (see Sec. 4.2.3). 
+An open challenge is to test and characterize the resilience of a variety of multi-
+modal ML models against evasion, poisoning, and privacy attacks. 
+10
+
+[[PAGE 24]]
+
+NIST AI 100-2e2025 
+March 2025 
+2.2. Evasion Attacks and Mitigations 
+[NISTAML.022] [Back to Index] 
+The discovery of evasion attacks against ML models has led to significant growth in AML 
+research over the last decade. In an evasion attack, the adversary’s goal is to generate 
+adversarial examples: samples whose classification can be changed to an arbitrary class 
+of the attacker’s choice – often with only minimal perturbation [362]. For example, in the 
+context of image classification, the perturbation of the original sample might be small so 
+that a human cannot observe the transformation of the input; while the ML model can 
+be tricked to classify the adversarial example in the target class selected by the attacker, 
+humans still recognize it as part of the original class. 
+Early known instances of evasion attacks date back to 1988 with the work of Kearns and 
+Li [192] and 2004 when Dalvi et al. [98] and Lowd and Meek [226] demonstrated the ex­
+istence of adversarial examples for linear classifiers used in spam filters. Later, Szedegy 
+et al. [362] showed that deep neural networks used for image classification could be eas­
+ily manipulated through adversarial examples. In 2013, Szedegy et al. [362] and Biggio 
+et al. [38] independently discovered an effective method for generating adversarial exam­
+ples against linear models and neural networks by applying gradient optimization to an 
+adversarial objective function. Both of these techniques require white-box access to the 
+model and were improved by subsequent methods that generated adversarial examples 
+with even smaller perturbations [20, 65, 232]. 
+Adversarial examples are also applicable in more realistic black-box settings in which at­
+tackers only obtain query access capabilities to the trained model. Even in the more chal­
+lenging black-box setting in which attackers obtain the model’s predicted labels or confi­
+dence scores, deep neural networks are still vulnerable to adversarial examples. Meth­
+ods for creating adversarial examples in black-box settings include zeroth-order optimiza­
+tion [80], discrete optimization [254], Bayesian optimization [344], and transferability, which 
+involves the white-box generation of adversarial examples on a different model before 
+transferring them to the target model [282, 283, 377]. While cybersecurity and image clas­
+sifications were the first application domains to showcase evasion attacks, ML technology 
+in many other application domains has come under scrutiny, including speech recogni­
+tion [66], natural language processing [185], and video classification [215, 401]. 
+Mitigating adversarial examples is a well-known challenge in the community and deserves 
+additional research and investigation. The field has a history of publishing defenses eval­
+uated under relatively weak adversarial models that are subsequently broken by more 
+powerful attacks. Mitigations need to be evaluated against strong adaptive attacks, and 
+guidelines for the rigorous evaluation of newly proposed mitigation techniques have been 
+established [97, 375]. The most promising directions for mitigating the critical threat of 
+evasion attacks are adversarial training [144, 232] (iteratively generating and inserting ad­
+versarial examples with their correct labels at training time); certified techniques, such as 
+11
+
+[[PAGE 25]]
+
+NIST AI 100-2e2025 
+March 2025 
+randomized smoothing [94] (evaluating ML prediction under noise); and formal verification 
+techniques [136, 191] (applying formal method techniques to verify the model’s output). 
+Nevertheless, these methods have different limitations, such as decreased accuracy for 
+adversarial training and randomized smoothing and computational complexity for formal 
+methods. There is an inherent trade-off between robustness and accuracy [374, 379, 433]. 
+Similarly, there are trade-offs between a model’s robustness and fairness guarantees [71]. 
+2.2.1. White-Box Evasion Attacks 
+In the white-box threat model, the attacker has full knowledge of the model architecture 
+and parameters, as discussed in Section 2.1.4. The main challenge for creating adversarial 
+examples in this setting is to find a perturbation added to a testing sample that changes its 
+classification label, often with constraints on properties such as the perceptibility or size 
+of the perturbation. In the white-box threat model, it is common to craft adversarial ex­
+amples by solving an optimization problem written from the attacker’s perspective, which 
+specifies the objective function for the optimization (such as changing the target label to 
+a certain class), as well as a distance metric to measure the similarity between the testing 
+sample and the adversarial example. 
+Optimization-based methods. Szedegy et al. [362] and Biggio et al. [38] independently 
+proposed the use of optimization techniques to generate adversarial examples. In their 
+threat models, the adversary is allowed to inspect the entirety of the ML model and com­
+pute gradients relative to the model’s loss function. These attacks can be targeted (i.e., the 
+adversarial example’s class is selected by the attacker) or untargeted (i.e., the adversarial 
+examples are misclassified to any other incorrect class). 
+Szedegy et al. [362] coined the widely used term adversarial examples. They considered an 
+objective that minimized the ` 2 norm of the perturbation subject to the model prediction 
+changing to the target class. The optimization is solved using the limited-memory Broy­
+den–Fletcher–Goldfarb–Shanno (L-BFGS) method. Biggio et al. [38] considered the setting 
+of a binary classifier with malicious and benign classes with a continuous and differentiable 
+discriminant function. The objective of the optimization is to minimize the discriminant 
+function in order to generate adversarial examples of maximum confidence. 
+While Biggio et al. [38] applied their method to linear classifiers, kernel SVM, and multi­
+layer perceptrons, Szedegy et al. [362] showed the existence of adversarial examples on 
+deep learning models used for image classification. Goodfellow et al. [144] introduced an 
+efficient method for generating adversarial examples for deep learning: the Fast Gradient 
+Sign Method (FGSM), which performs a single iteration of gradient descent for solving the 
+optimization. This method has been extended to an iterative FGSM attack by Kurakin et 
+al. [200]. 
+Subsequent works have proposed new objectives and methods for optimizing the genera­
+tion of adversarial examples with the goals of minimizing the perturbations and supporting 
+12
+
+[[PAGE 26]]
+
+NIST AI 100-2e2025 
+March 2025 
+multiple distance metrics. Some notable attacks include: 
+• DeepFool is an untargeted evasion attack for ` 2 norms, which uses a linear approxi­
+mation of the neural network to construct the adversarial examples [257]. 
+• The Carlini-Wagner attack uses multiple objectives that minimize the loss or logits 
+on the target class and the distance between the adversarial example and original 
+sample. The attack is optimized via the penalty method [65] and considers three 
+distance metrics to measure the perturbations of adversarial examples: ` 0, ` 2, and 
+`∞. The attack has been effective against the defensive distillation defense [284]. 
+• The Projected Gradient Descent (PGD) attack [232] minimizes the loss function and 
+projects the adversarial examples to the space of allowed perturbations at each it­
+eration of gradient descent. PGD can be applied to the ` 2 and `∞ distance metrics 
+for measuring the perturbation of adversarial examples. 
+Universal evasion attacks. Moosavi-Dezfooli et al. [256] showed how to construct small 
+universal perturbations (with respect to some norm) that can be added to most images and 
+induce a misclassification. Their technique relies on successive optimization of the univer­
+sal perturbation using a set of points sampled from the data distribution. This is a form of 
+FUNCTIONAL ATTACK. An interesting observation is that the universal perturbations gener­
+alize across deep network architectures, suggesting similarity in the decision boundaries 
+trained by different models for the same task. 
+Physically realizable attacks. These are attacks against ML systems that can be imple­
+mented feasibly in the physical world [21, 200, 227]. One of the first instances was the at­
+tack on facial recognition systems by Sharif et al. [332]. The attack can be realized by print­
+ing a pair of eyeglass frames, which misleads facial recognition systems to either evade 
+detection or impersonate another individual. Eykholt et al. [122] proposed an attack to 
+generate robust perturbations under different conditions, resulting in adversarial exam­
+ples that can evade vision classifiers in various physical environments. The attack is applied 
+to evade a road sign detection classifier by physically applying black and white stickers to 
+the road signs. The ShapeShifter [81] attack was designed to evade object detectors, which 
+is a more challenging problem than attacking image classifiers since the attacker needs to 
+evade the classification in multiple bounding boxes with different scales. This attack also 
+requires the perturbation to be robust enough to survive real-world distortions due to dif­
+ferent viewing distances, angles, lighting conditions, and camera limitations. 
+Other data modalities. In computer vision applications, adversarial examples are often 
+designed to be imperceptible to humans. Therefore, the perturbations introduced by at­
+tackers need to be so small that a human correctly recognizes the images, while the ML 
+classifier is tricked into changing its prediction. Alternatively, there may be a trigger ob­
+ject in the image that is still imperceptible or innocuous to humans but causes the model 
+to misclassify. The concept of adversarial examples has been extended to other domains, 
+such as audio, video, NLP, and cybersecurity. In some of these settings, there are additional 
+13
+
+[[PAGE 27]]
+
+NIST AI 100-2e2025 
+March 2025 
+constraints that need to be respected by adversarial examples, such as text semantics in 
+NLP and the application constraints in cybersecurity. Several representative works include: 
+• Audio: Carlini and Wagner [66] showed a targeted attack on models that generate 
+text from speech. They can generate an audio waveform that is very similar to an 
+existing one but that can be transcribed to any text of the attacker’s choice. 
+• Video: Adversarial evasion attacks against video classification models can be split 
+into sparse attacks that perturb a small number of video frames [401] and dense 
+attacks that perturb all of the frames in a video [215]. The goal of the attacker is to 
+change the classification label of the video. 
+• Text: Jia and Liang [185] developed a methodology for generating adversarial text 
+examples. This pioneering work was followed by many advances in developing ad­
+versarial attacks on natural language processing (NLP) models (see a comprehensive 
+survey on the topic [438]). La Malfa and Kwiatkowska [202] proposed a method for 
+formalizing perturbation definitions in NLP by introducing the concept of semantic 
+robustness. The main challenges in NLP are that the domain is discrete rather than 
+continuous (e.g., image, audio, and video classification), and adversarial examples 
+need to respect text semantics. These challenges are illustrated by the recent ASCII-
+art attack [186] against chatbots. An ASCII-art illustration of a forbidden term tricks 
+the chatbot into providing the harmful information even when the chatbot correctly 
+censors the plain English word. The semantic distance between the two prompts is 
+precisely zero, and both of them should have been treated the same. 
+• Cybersecurity: In cybersecurity applications, adversarial examples must respect the 
+constraints imposed by the application semantics and feature representation of cy­
+ber data, such as network traffic or program binaries. FENCE is a general frame­
+work for crafting white-box evasion attacks using gradient optimization in discrete 
+domains and supports a range of linear and statistical feature dependencies [88]. 
+FENCE has been applied to two network security applications: malicious domain de­
+tection and malicious network traffic classification. Sheatsley et al. [334] proposed 
+a method that learns the constraints in feature space using formal logic and crafts 
+adversarial examples by projecting them onto a constraint-compliant space. They 
+applied the technique to network intrusion detection and phishing classifiers. Both 
+papers observed that attacks from continuous domains cannot be readily applied in 
+constrained environments, as they result in infeasible adversarial examples. Pierazzi 
+et al. [295] discussed the difficulty of mounting feasible evasion attacks in cyberse­
+curity due to constraints in feature space and the challenge of mapping attacks from 
+feature space to problem space. They formalized evasion attacks in problem space 
+and constructed feasible adversarial examples for Android malware. 
+14
+
+[[PAGE 28]]
+
+NIST AI 100-2e2025 
+March 2025 
+2.2.2. Black-Box Evasion Attacks 
+[NISTAML.025] [Back to Index] 
+Black-box evasion attacks are designed under a realistic adversarial model in which the 
+attacker has no prior knowledge of the model architecture or training data. Instead, the 
+adversary can interact with a trained ML model by querying it on various data samples and 
+obtaining the model’s predictions. Similar APIs are provided by MLaaS offered by public 
+cloud providers, in which users can obtain the model’s predictions on selected queries 
+without information about how the model was trained. There are two main classes of 
+black-box evasion attacks in the literature: 
+• Score-based attacks: In this setting, attackers obtain the model’s confidence scores 
+or logits and can use various optimization techniques to create the adversarial exam­
+ples. A popular method is zeroth-order optimization, which estimates the model’s 
+gradients without explicitly computing derivatives [80, 173]. Other optimization 
+techniques include discrete optimization [254], natural evolution strategies [172], 
+and random walks [262]. 
+• Decision-based attacks: In this more restrictive setting, attackers only obtain the fi­
+nal predicted labels of the model. The first method for generating evasion attacks 
+was the Boundary Attack based on random walks along the decision boundary and 
+rejection sampling [47], which was extended with an improved gradient estimation 
+to reduce the number of queries in the HopSkipJumpAttack [79]. More recently, sev­
+eral optimization methods search for the direction of the nearest decision boundary 
+(e.g., the OPT attack [86]), use sign SGD instead of binary searches (e.g., the Sign-OPT 
+attack [87]), or use Bayesian optimization [344]. 
+The primary challenge in creating adversarial examples in black-box settings is re­
+ducing the number of queries to the ML models. Recent techniques can success­
+fully evade the ML classifiers with a relatively small number of queries, typically 
+less than 1000 [344]. 
+2.2.3. Transferability of Attacks 
+Another method for generating adversarial attacks under restrictive threat models involves 
+transferring an attack crafted on a different ML model. Typically, an attacker trains a sub­
+stitute ML model, generates white-box adversarial attacks on the substitute model, and 
+transfers the attacks to the target model. Various methods differ in how the substitute 
+models are trained. For example, Papernot et al. [282, 283] train the substitute model 
+with score-based queries to the target model, while several papers train an ensemble of 
+models without explicitly querying the target model [218, 377, 397]. 
+Attack transferability is an intriguing phenomenon, and existing literature attempts to un­
+15
+
+[[PAGE 29]]
+
+NIST AI 100-2e2025 
+March 2025 
+derstand the fundamental reasons why adversarial examples transfer across models. Sev­
+eral papers have observed that different models learn intersecting decision boundaries in 
+both benign and adversarial dimensions, which leads to better transferability [144, 256, 
+377]. Demontis et al. [104] identified two main factors that contribute to attack transfer­
+ability for both evasion and poisoning: the intrinsic adversarial vulnerability of the target 
+model and the complexity of the surrogate model used to optimize the attack. EXPECTATION 
+OVER TRANSFORMATION aims to make adversarial examples sustain image transformations 
+that occur in the real world, such as angle and viewpoint changes [21]. 
+2.2.4. Evasion attacks in the real world 
+While many of the attacks discussed in this section were demonstrated only in research 
+settings, several evasion attacks have been demonstrated in the real world, and we dis­
+cuss prominent instances in face recognition systems, phishing webpage detection, and 
+malware classification. 
+Face recognition systems used for identity verification have been the target of adversarial 
+evasion attacks, as they constitute an entry point to critical systems and enable users to 
+commit financial fraud. During the last half of 2020, the ID.me face recognition service 
+found more than 80,000 attempts of users attempting to fool their ID verification steps 
+used by multiple state workforce agencies [276]. These attacks included people wearing 
+masks, using deepfakes, or using images or videos of other people. The intent was to 
+fraudulently claim unemployment benefits provided during COVID relief efforts. Later in 
+2022, according to US federal prosecutors, a New Jersey man was able to verify fake driver’s 
+licenses through ID.me as part of a US$ 2.5M unemployment-fraud scheme. This time, the 
+suspect used various wigs to evade the face recognition system [156]. 
+Another case study of real-world evasion attacks reported by Apruzzese et al. [17] is an 
+attack against a commercial phishing webpage detector. The ML phishing detector is an 
+ensemble of multiple models that analyze different aspects of the image to determine if 
+it is a phishing attempt. Inputs that are marked uncertain by the model are triaged to 
+security analysts. Out of 4600 samples marked uncertain by the ML image classification 
+system, the authors identified 100 adversarial examples. Interestingly, a manual analysis 
+of these adversarial examples revealed that attackers do not employ optimization-based 
+attacks, but rather utilize relatively simple methods for evasion, such as image cropping, 
+masking, or blurring techniques. 
+Other examples of evasion attacks demonstrated by researchers in malware classification 
+are cataloged in the MITRE Adversarial Threat Landscape for Artificial-Intelligence Systems 
+(ATLAS) knowledge base [248]. Palo Alto Networks reported evasion attacks against a deep 
+learning detector for malware command-and-control traffic, and a botnet Domain Gener­
+ation Algorithm (DGA) detector. An instance of a universal evasion attack was discovered 
+against Cylance’s AI malware detection model. Researchers also evaded ProofPoint’s email 
+protection system by training a shadow ML model and using the insights from that to at­
+16
+
+[[PAGE 30]]
+
+NIST AI 100-2e2025 
+March 2025 
+tack the real system. These are demonstrations of evasion vulnerabilities by researchers, 
+but did not result in attacks in the wild. 
+2.2.5. Mitigations 
+Mitigating evasion attacks is challenging because adversarial examples are widespread in 
+a variety of ML model architectures and application domains. Possible explanations for 
+the existence of adversarial examples are that ML models rely on non-robust features that 
+are not aligned with human perception in the computer vision domain [174]. In the last 
+few years, many of the proposed mitigations against adversarial examples have been in­
+effective against stronger attacks. Furthermore, several papers have performed extensive 
+evaluations and defeated a large number of proposed mitigations: 
+• Carlini and Wagner showed how to bypass 10 methods for detecting adversarial ex­
+amples and described several guidelines for evaluating defenses [64]. Recent work 
+shows that detecting adversarial examples is as difficult as building a defense [373]. 
+Therefore, this direction for mitigating adversarial examples is similarly challenging 
+as designing defenses. 
+• The Obfuscated Gradients attack [20] was specifically designed to defeat several pro­
+posed defenses that rely on masking gradients to protect against optimization-based 
+attacks. It relies on a new technique, Backward Pass Differentiable Approximation, 
+which approximates the gradient during the backward pass of backpropagation, and 
+was shown to bypass several proposed defenses based on gradient masking. 
+• Tramèr et al. [375] described a methodology for designing adaptive attacks against 
+proposed defenses and circumvented 13 existing defenses. They advocate for de­
+signing adaptive attacks to test newly proposed defenses rather than merely testing 
+the defenses against well-known attacks. 
+From the wide range of proposed defenses against adversarial evasion attacks, three main 
+classes have proven to be resilient and have the potential to provide mitigation against 
+evasion attacks: 
+1. Adversarial training: Introduced by Goodfellow et al. [144] and further developed 
+by Madry et al. [232], adversarial training is a general method that augments train­
+ing data with adversarial examples generated iteratively during training using their 
+correct labels. The stronger the adversarial attacks for generating adversarial exam­
+ples are, the more resilient the trained model becomes. Adversarial training results 
+in models with more semantic meaning than standard models [379], but this benefit 
+usually comes at the cost of decreased model accuracy on clean data. Additionally, 
+adversarial training is expensive due to the iterative generation of adversarial exam­
+ples during training. 
+2. Randomized smoothing: Proposed by Lecuyer et al. [207] and further improved by 
+17
+
+[[PAGE 31]]
+
+NIST AI 100-2e2025 
+March 2025 
+Cohen et al. [94], randomized smoothing is a method that transforms any classifier 
+into a certifiable robust smooth classifier by producing the most likely predictions 
+under Gaussian noise perturbations. This method results in provable robustness for 
+` 2 evasion attacks, even for classifiers trained on large-scale datasets, such as Ima­
+geNet. Randomized smoothing typically provides certified prediction to a subset of 
+testing samples, the exact number of which depends on factors such as the size of 
+the potential perturbations or the characteristics of the training data and model. Re­
+cent results have extended the notion of certified adversarial robustness to ` 2-norm 
+bounded perturbations by combining a pretrained denoising diffusion probabilistic 
+model and a standard high-accuracy classifier [62]. Li et al. [211] developed a taxon­
+omy for the robustness verification and training of representative algorithms. They 
+also revealed the characteristics, strengths, limitations, and fundamental connec­
+tions among these approaches, along with theoretical barriers facing the field. 
+3. Formal verification: Another method for certifying the adversarial robustness of 
+a neural network is based on techniques from FORMAL METHODS. Reluplex uses 
+satisfiability modulo theories (SMT) solvers to verify the robustness of small feed-
+forward neural networks [191]. AI2 is the first verification method applicable to con­
+volutional neural networks using abstract interpretation techniques [136]. These 
+methods have been extended and scaled up to larger networks in follow-up verifica­
+tion systems, such as DeepPoly [346], ReluVal [394], and Fast Geometric Projections 
+(FGP) [131]. Formal verification techniques have significant potential for certifying 
+neural network robustness but are limited by their lack of scalability, computational 
+cost, and restriction in the type of supported algebraic operations such as addition, 
+multiplication, etc. 
+All of these proposed mitigations exhibit inherent trade-offs between robustness and ac­
+curacy, and they come with additional computational costs during training. Therefore, de­
+signing ML models that resist evasion while maintaining accuracy remains an open prob­
+lem. See Section 4.1.1 for further discussion on these trade-offs. 
+18
+
+[[PAGE 32]]
+
+NIST AI 100-2e2025 
+March 2025 
+2.3. Poisoning Attacks and Mitigations 
+Poisoning attacks are broadly defined as adversarial attacks during the training stage of the 
+ML algorithm. The first known poisoning attack was developed for worm signature gener­
+ation in 2006 [291]. Since then, poisoning attacks have been studied extensively in several 
+application domains: computer security (for spam detection [269], network intrusion de­
+tection [384], vulnerability prediction [318], malware classification [329, 412]), computer 
+vision [137, 148, 330], natural language processing (NLP) [82, 213, 388], and tabular data 
+in healthcare and financial domains [179]. Recently, poisoning attacks have gained more 
+attention in industry applications as well [199]. They can even be orchestrated at scale 
+so that an adversary with limited financial resources could control a fraction of the public 
+datasets used for model training [57]. 
+Poisoning attacks are powerful and can cause availability or integrity violations. Availability 
+poisoning attacks typically cause indiscriminate degradation of the ML model on all sam­
+ples, while targeted and backdoor poisoning attacks induce integrity violations on a small 
+set of target samples. Poisoning attacks leverage a wide range of adversarial capabilities 
+(e.g., data poisoning, model poisoning, label control, source code control, and test data 
+control), resulting in several subcategories of poisoning attacks. They have been devel­
+oped in white-box [40, 179, 412], gray-box [179], and black-box settings [39]. 
+This section describes availability poisoning, targeted poisoning, backdoor poisoning, and 
+model poisoning attacks classified according to their adversarial objective. For each poi­
+soning attack category, techniques for mounting the attacks, existing mitigations, and their 
+limitations are also discussed. The classification of poisoning attacks in this document is 
+inspired by the framework developed by Cinà et al. [91], which includes additional refer­
+ences to poisoning attacks and mitigations. 
+2.3.1. Availability Poisoning 
+[NISTAML.013] [Back to Index] 
+The first poisoning attacks discovered in cybersecurity applications were availability attacks 
+against worm signature generation and spam classifiers, which indiscriminately degrade 
+the performance of the entire ML model in order to effectively prevent its use. Perdisci et 
+al. [291] generated suspicious flows with fake invariants that mislead the worm signature 
+generation algorithm in Polygraph [270]. Nelson et al. [269] designed poisoning attacks 
+against Bayes-based spam classifiers by generating training samples of ”spam” emails con­
+taining long sequences of words that appear in legitimate emails, degrading the perfor­
+mance of the spam classifier by inducing a higher rate of false positives. Both of these at­
+tacks were conducted under the white-box setting in which adversaries were aware of the 
+ML training algorithm, feature representations, training datasets, and ML models. Avail­
+ability poisoning attacks have also been proposed for ML-based systems that detect cy­
+bersecurity attacks against industrial control systems: such detectors are often retrained 
+19
+
+[[PAGE 33]]
+
+NIST AI 100-2e2025 
+March 2025 
+using data collected during system operation to account for plant operational drift of the 
+monitored signals, creating opportunities for an attacker to mimic the signals of corrupted 
+sensors at training time to poison the detector such that real attacks remain undetected 
+at deployment time [198]. 
+A simple black-box poisoning attack strategy is LABEL FLIPPING, in which an adversary gen­
+erates training examples with incorrect or altered labels [39]. This method may require 
+a large percentage of poisoning samples to mount an availability attack. These attacks 
+can also be formulated through optimization-based methods, such as by solving a bilevel 
+optimization problem to determine the optimal poisoning samples that will achieve the 
+adversarial objective (i.e., maximize the hinge loss for a SVM [40] or maximize the mean 
+square error [MSE] for regression [179]). Similar optimization-based availability poisoning 
+attacks have been designed against linear regression [179] and neural networks [260], al­
+though these optimization-based attacks may require white-box access to the model and 
+training data. In gray-box adversarial settings, the most popular method for generating 
+availability poisoning attacks is transferability, in which poisoning samples are generated 
+for a surrogate model and transferred to the target model [104, 358]. 
+Clean-label poisoning [NISTAML.012] [Back to Index]. A realistic threat model for super­
+vised learning is that of clean-label poisoning attacks, in which adversaries can only control 
+the training examples but not their labels. This may arise in scenarios in which the labeling 
+process is external to the training algorithm, as in malware classification where binary files 
+can be submitted by attackers to threat intelligence platforms and labeling is performed 
+using anti-virus signatures or other external methods. Clean-label availability attacks have 
+been introduced for neural network classifiers by training a generative model and adding 
+noise to training samples to maximize the adversarial objective [128]. A different approach 
+for clean-label poisoning is to use gradient alignment and minimally modify the training 
+data [129]. 
+Availability poisoning attacks have also been designed for unsupervised learning against 
+centroid-based anomaly detection [195] and behavioral clustering for malware [41]. In 
+federated learning, an adversary can mount a model poisoning attack to induce availability 
+violations in the globally trained model [123, 335, 336]. More details on model poisoning 
+attacks are provided in Sec. 2.3. 
+Mitigations. Availability poisoning attacks are usually detectable by monitoring the stan­
+dard performance metrics of ML models (e.g., precision, recall, accuracy, F1 scores, and 
+area under the curve) as they cause a large degradation in the classifier metrics. However, 
+detecting these attacks during the testing or deployment stages of ML may be less desir­
+able, and many existing mitigations aim to proactively prevent these attacks during the 
+training stage to generate robust ML models. Existing mitigations for availability poisoning 
+attacks include: 
+• Training data sanitization: These methods leverage the insight that poisoned sam­
+ples are typically different than regular training samples that are not controlled by 
+20
+
+[[PAGE 34]]
+
+NIST AI 100-2e2025 
+March 2025 
+adversaries. As such, data sanitization techniques are designed to clean the training 
+set and remove the poisoned samples before the ML training is performed. Cretu et 
+al. [96] proposed the first sanitization procedure for unlabeled datasets that relies 
+on majority voting of multiple models trained on subsets of the training set. They 
+apply the method to anomaly detection on network packets. Nelson et al. [269] in­
+troduced the Region of Non-Interest (RONI) method, which examines each sample 
+and excludes it from training if the accuracy of the model decreases when the sam­
+ple is added. Subsequently proposed sanitization methods improved upon these 
+early approaches by reducing their computational complexity and considering other 
+applications. Paudice et al. [289] introduced a method for label cleaning that was 
+specifically designed for label-flipping attacks. Steinhardt et al. [354] proposed the 
+use of outlier detection methods for identifying poisoned samples. Clustering meth­
+ods have also been used to detect poisoned samples [203, 363]. Other work has sug­
+gested that computing the variance of predictions made by an ensemble of multiple 
+ML models is an effective data sanitization method for network intrusion detection 
+[384]. Once sanitized, datasets may be protected by cybersecurity mechanisms for 
+provenance and integrity attestation [267]. 
+• Robust training: An alternative approach to mitigating availability poisoning attacks 
+is to modify the ML training algorithm to increase the robustness of the resulting 
+model. The defender can train an ensemble of multiple models and generate predic­
+tions via model voting [37, 209, 395]. Several papers apply techniques from robust 
+optimization, such as using a trimmed loss function [109, 179]. Rosenfeld et al. [314] 
+proposed the use of randomized smoothing to add noise during training to provide 
+protection against label-flipping attacks. 
+2.3.2. Targeted Poisoning 
+[NISTAML.024] [Back to Index] 
+In contrast to availability attacks, targeted poisoning attacks induce a change in the ML 
+model’s prediction on a small number of targeted samples. If the adversary can control the 
+labeling function of the training data, then label-flipping is an effective targeted poisoning 
+attack: the adversary simply inserts several poisoned samples with the target label, and 
+the model will learn the wrong label. Therefore, targeted poisoning attacks are mostly 
+studied in a clean-label setting in which the attacker does not have control over training 
+data labels. 
+Several techniques for mounting clean-label targeted attacks have been proposed. Koh and 
+Liang [196] showed how influence functions (i.e., a statistical method that determines the 
+most influential training samples for a prediction) can be leveraged to create poisoned sam­
+ples in the fine-tuning setting in which a pre-trained model is fine-tuned on new data. Suciu 
+et al. [358] designed StingRay, a targeted poisoning attack that modifies samples in feature 
+space and adds poisoned samples to each mini batch of training. An optimization proce­
+21
+
+[[PAGE 35]]
+
+NIST AI 100-2e2025 
+March 2025 
+dure based on feature collision was crafted by Shafahi et al. [330] to generate clean-label 
+targeted poisoning for fine-tuning and end-to-end learning. ConvexPolytope [444] and 
+BullseyePolytope [4] optimized the poisoning samples against ensemble models, which 
+offers better advantages for attack transferability. MetaPoison [166] uses a meta-learning 
+algorithm to optimize the poisoned samples, while Witches’ Brew [137] performs opti­
+mization by gradient alignment, resulting in a state-of-the-art targeted poisoning attack. 
+All of the above attacks impact a small set of targeted samples that are selected by the 
+attacker during training, and they have only been tested for continuous image datasets 
+(with the exception of StingRay, which requires adversarial control of a large fraction of 
+the training set). Subpopulation poisoning attacks [180] were designed to poison samples 
+from an entire subpopulation, defined by matching on a subset of features or creating 
+clusters in representation space. Poisoned samples are generated using label-flipping (for 
+NLP and tabular modalities) or a first-order optimization method (for continuous data, such 
+as images). The attack generalizes to all samples in a subpopulation and requires minimal 
+knowledge about the ML model and a small number of poisoned samples proportional to 
+the subpopulation size. 
+Targeted poisoning attacks have also been introduced for semi-supervised learning algo­
+rithms [53], such as MixMatch [34], FixMatch [347], and Unsupervised Data Augmenta­
+tion (UDA) [413] in which the adversary poisons a small fraction of the unlabeled training 
+dataset to change the prediction on targeted samples at deployment time. 
+Mitigations. Targeted poisoning attacks are notoriously challenging to defend against. 
+Jagielski et al. [180] showed an impossibility result for subpopulation poisoning attacks. 
+To mitigate some of the risks associated with such attacks, model developers may pro­
+tect training data through traditional cybersecurity measures such as access controls, use 
+methods for data sanitization and validation, and use mechanisms for dataset provenance 
+and integrity attestation [267]. Ma et al. [230] proposed the use of differential privacy 
+(DP) as a defense (which follows directly from the definition of differential privacy), but 
+differentially private ML models may also have lower accuracy than standard models, and 
+the trade-off between robustness and accuracy needs to be considered in each applica­
+tion. See Section 4.1.1 for further discussion on the trade-offs between the attributes of 
+Trustworthy AI systems. 
+2.3.3. Backdoor Poisoning 
+[NISTAML.021, NISTAML.023] [Back to Index] 
+Backdoor poisoning attacks are poisoning attacks that cause the targeted model to misclas­
+sify samples containing a particular BACKDOOR PATTERN or trigger. In 2017, Gu et al. [148] 
+proposed BadNets, the first backdoor poisoning attack. They observed that image clas­
+sifiers can be poisoned by adding a small patch trigger in a subset of images at training 
+time and changing their label to a target class. The classifier learns to associate the trigger 
+22
+
+[[PAGE 36]]
+
+NIST AI 100-2e2025 
+March 2025 
+with the target class, and any image that includes the trigger or backdoor pattern will be 
+misclassified to the target class at testing time. Concurrently, Chen et al. [84] introduced 
+backdoor attacks in which the trigger is blended into the training data. Follow-up work 
+introduced the concept of clean-label backdoor attacks [380] in which the adversary can­
+not change the label of the poisoned examples. Clean-label attacks typically require more 
+poisoning samples to be effective, but the attack model is more realistic. 
+In the last few years, backdoor attacks have become more sophisticated and stealthy, mak­
+ing them harder to detect and mitigate. Latent backdoor attacks were designed to survive 
+even upon model fine-tuning of the last few layers using clean data [420]. Backdoor Gener­
+ating Network (BaN) [322] is a dynamic backdoor attack in which the location of the trigger 
+changes in the poisoned samples so that the model learns the trigger in a location-invariant 
+manner. Functional triggers (i.e., FUNCTIONAL ATTACK) are embedded throughout the im­
+age or change according to the input. Li et al. used steganography algorithms to hide 
+the trigger in the training data [214] and introduced a clean-label attack that uses natu­
+ral reflection on images as a backdoor trigger [223]. Wenger et al. [404] poisoned facial 
+recognition systems by using physical objects as triggers, such as sunglasses and earrings. 
+Architectural backdoor attacks [205] perform malicious modifications to the structure of 
+an ML model during its training phase, which allows an attacker to manipulate the model’s 
+behavior when presented with specific triggers. These attacks require adversarial access 
+to the model design or training environment and are applicable when model training is 
+outsourced to a more powerful entity, such as a cloud service. 
+Other data modalities. While the majority of backdoor poisoning attacks are designed 
+for computer vision applications, this attack vector has been effective in other application 
+domains with different data modalities, such as audio, NLP, and cybersecurity settings. 
+• Audio: In audio domains, Shi et al. [341] showed how an adversary can inject an 
+unnoticeable audio trigger into live speech, which is jointly optimized with the target 
+model during training. 
+• NLP: In NLP, the construction of meaningful poisoning samples is more challenging 
+as the text data is discrete, and the semantic meaning of sentences would ideally be 
+preserved for the attack to remain unnoticeable. Recent work has shown that back-
+door attacks in NLP domains are becoming feasible. For instance, Chen et al. [82] in­
+troduced semantic-preserving backdoors at the character, word, and sentence level 
+for sentiment analysis and neural machine translation applications. Li et al. [213] 
+generated hidden backdoors against transformer models using generative language 
+models in three NLP tasks: toxic comment detection, neural machine translation, 
+and question answering. 
+• Cybersecurity: Following early work on poisoning in cybersecurity [269, 291], Severi 
+et al. [329] showed how AI explainability techniques can be leveraged to generate 
+clean-label poisoning attacks with small triggers against malware classifiers. They 
+attacked multiple models (i.e., neural networks, gradient boosting, random forests, 
+23
+
+[[PAGE 37]]
+
+NIST AI 100-2e2025 
+March 2025 
+and SVMs) using three malware datasets: Ember for Windows PE file classification, 
+Contagio for PDF file classification, and DREBIN for Android app classification. Jigsaw 
+Puzzle [418] designed a backdoor poisoning attack for Android malware classifiers 
+that uses realizable software triggers harvested from benign code. 
+Mitigations. The literature on backdoor attack mitigation is vast compared to other poi­
+soning attacks. Below we discuss several classes of defenses, including data sanitization, 
+trigger reconstruction, and model inspection and sanitization, and we also mention their 
+limitations. 
+• Training data sanitization: Similar to poisoning availability attacks, training data san­
+itization can be applied to detecting backdoor poisoning attacks. For example, out­
+lier detection in the latent feature space [157, 293, 378] has been effective for con­
+volutional neural networks used for computer vision applications. Activation Clus­
+tering [76] clusters training data in representation space to isolate the backdoored 
+samples in a separate cluster. Data sanitization achieves better results when the poi­
+soning attack controls a relatively large fraction of training data but is not as effective 
+against stealthy poisoning attacks. Overall, this leads to a trade-off between attack 
+success and the detectability of malicious samples. 
+• Trigger reconstruction: This class of mitigations aims to reconstruct the backdoor 
+trigger, assuming that it is at a fixed location in the poisoned training samples. Neu­
+ralCleanse by Wang et al. [390] developed the first trigger reconstruction approach 
+and used optimization to determine the most likely backdoor pattern that reliably 
+misclassifies the test samples. The initial technique has been improved to reduce 
+performance time on several classes and simultaneously support multiple triggers 
+inserted into the model [163, 411]. A representative system in this class is Artifi­
+cial Brain Simulation (ABS) by Liu et al. [221], which stimulates multiple neurons and 
+measures the activations to reconstruct the trigger patterns. Khaddaj et al. [193] 
+developed a new primitive for detecting backdoor attacks and a corresponding ef­
+fective detection algorithm with theoretical guarantees. 
+• Model inspection and sanitization: Model inspection analyzes the trained ML model 
+before its deployment to determine whether it was poisoned. An early work in 
+this space is NeuronInspect [168], which is based on explainability methods to de­
+termine different features between clean and backdoored models that are subse­
+quently used for outlier detection. DeepInspect [78] uses a conditional generative 
+model to learn the probability distribution of trigger patterns and performs model 
+patching to remove the trigger. Xu et al. [416] proposed the Meta Neural Trojan 
+Detection (MNTD) framework, which trains a meta-classifier to predict whether a 
+given ML model is backdoored (or “Trojaned,” in the authors’ terminology). This 
+technique is general and can be applied to multiple data modalities, such as vision, 
+speech, tabular data, and NLP. Once a backdoor is detected, model sanitization can 
+be performed via pruning [407], retraining [429], or fine-tuning [217] to restore the 
+24
+
+[[PAGE 38]]
+
+NIST AI 100-2e2025 
+March 2025 
+model’s accuracy. 
+• Certified defenses: Several methods for achieving certified defenses against data 
+poisoning attacks have been proposed in the literature. BagFlip [440] is a model-
+agnostic defense that extends randomized smoothing [94] and combines training 
+data bagging with adding noise to both training and testing samples. Deep Parti­
+tion Aggregation [209] and Deep Finite Aggregation [396] are certified defenses that 
+partition the training data into disjointed subsets and train an ensemble method 
+on each partition to reduce the impact of poisoned samples. Recently, FCert [398] 
+provides a certified defense against data poisoning in few-shot classification settings 
+used for both vision and text data. 
+Most of these mitigations have been designed against computer vision classifiers based 
+on convolutional neural networks using backdoors with fixed trigger patterns. Severi et 
+al. [329] showed that some of the data sanitization techniques (e.g., spectral signatures [378] 
+and Activation Clustering [76]) are ineffective against clean-label backdoor poisoning on 
+malware classifiers. More recent semantic and functional backdoor triggers would also 
+pose challenges to approaches based on trigger reconstruction or model inspection, which 
+generally assume fixed backdoor patterns. The limitation of using meta classifiers for pre­
+dicting a Trojaned model [416] is the high computational complexity of the training stage 
+of the meta classifier, which requires training thousands of SHADOW MODEL. Additional 
+research is required to design strong backdoor mitigation strategies that can protect ML 
+models against this important attack vector without suffering from these limitations. 
+In cybersecurity, Rubinstein et al. [315] proposed an approach based on principal compo­
+nent analysis (PCA) to mitigate poisoning attacks against PCA subspace anomaly detection 
+methods in backbone networks. It maximized median absolute deviation (MAD) instead of 
+variance to compute principal components and used a threshold value based on Laplace 
+distribution instead of Gaussian. Madani and Vlajic [231] built an autoencoder-based in­
+trusion detection system, assuming that malicious poisoning attack instances were under 
+2%. 
+[193] provided a different perspective on backdoor mitigation by showing that backdoors 
+are indistinguishable from naturally occurring features in the data if no additional assump­
+tions are made about the attack. However, assuming that the backdoor creates the strongest 
+feature in the data, the paper proposed an optimization technique to identify and remove 
+the training samples that correspond to the backdoor. 
+Poison forensics [331] is a technique for root cause analysis that identifies malicious train­
+ing samples and complements existing mitigations that are not always resilient in the face 
+of evolving attacks. Poison forensics adds another layer of defense in an ML system: once 
+a poisoning attack is detected at deployment time, poison forensics can trace back to the 
+source of the attack in the training set. 
+25
+
+[[PAGE 39]]
+
+NIST AI 100-2e2025 
+March 2025 
+2.3.4. Model Poisoning 
+[NISTAML.011, NISTAML.026] [Back to Index] 
+Model poisoning attacks attempt to directly modify the trained ML model to inject mali­
+cious functionality into it. In centralized learning, TrojNN [222] reverse engineers the trig­
+ger from a trained neural network and then retrains the model by embedding the trigger in 
+external data to poison it. Most model poisoning attacks have been designed in the feder­
+ated learning setting in which clients send local model updates to a server that aggregates 
+them into a global model. Compromised clients can send malicious updates to poison the 
+global model. Model poisoning attacks can cause both availability and integrity violation 
+in federated models: 
+• Poisoning availability attacks that degrade the global model’s accuracy have been ef­
+fective, but they usually require a large percentage of clients to be under the control 
+of the adversary [123, 335]. 
+• Targeted model poisoning attacks induce integrity violations on a small set of sam­
+ples at testing time. They can be mounted by a model replacement or model boost­
+ing attack in which the compromised client replaces the local model update accord­
+ing to the targeted objective [23, 35, 360]. 
+• Backdoor model poisoning attacks introduce a trigger via malicious client updates 
+to induce the misclassification of all samples with the trigger at testing time [23, 35, 
+360, 392]. Most of these backdoors are forgotten if the compromised clients do not 
+regularly participate in training, but the backdoor becomes more durable if injected 
+in the lowest utilized model parameters [441]. 
+Supply chain model poisoning. [NISTAML.05] [NISTAML.051] [Back to Index] Model poi­
+soning attacks are also possible in supply-chain scenarios in which models or components 
+of the model provided by suppliers are poisoned with malicious code. Dropout Attack [425] 
+is a recent supply-chain attack that shows how an adversary who manipulates the random­
+ness used in neural network training (particularly in dropout regularization) might poison 
+the model to decrease accuracy, precision, or recall on a set of targeted classes. See Sup­
+ply Chain Attacks and Mitigations for additional discussion of supply-chain risks to GenAI 
+models that are applicable to PredAI models too. 
+Mitigations. A variety of Byzantine-resilient aggregation rules have been designed and 
+evaluated to defend federated learning from model poisoning attacks. Most of them at­
+tempt to identify and exclude the malicious updates when performing the aggregation 
+at the server [8, 43, 51, 149, 242–244, 359, 423]. However, motivated adversaries can 
+bypass these defenses by adding constraints to the attack generation optimization prob­
+lem [23, 123, 335]. Gradient clipping and differential privacy have the potential to mitigate 
+model poisoning attacks to some extent [23, 271, 360], but they usually decrease accuracy 
+and do not provide complete mitigation. 
+26
+
+[[PAGE 40]]
+
+NIST AI 100-2e2025 
+March 2025 
+For specific model poisoning vulnerabilities, such as backdoor attacks, there are some tech­
+niques for model inspection and sanitization (see Sec. 2.3.3). However, mitigating supply-
+chain attacks in which adversaries might control the source code of the training algorithm 
+or the ML hyperparameters remains challenging. Program verification techniques used in 
+other domains (e.g., cryptographic protocol verification [299]) might be adapted to this set­
+ting, but ML algorithms have intrinsic randomness and non-deterministic behavior, which 
+enhances the difficulty of verification. 
+Designing ML models that are robust in the face of supply-chain model poisoning 
+vulnerabilities is a critical open problem. 
+2.3.5. Poisoning Attacks in the Real World 
+As poisoning attacks require adversarial control over the ML training process, they are dif­
+ficult to mount in the real world. Still, there are several examples of documented cases of 
+real poisoning attacks targeting early AI chatbots, email spam filters, and malware classifi­
+cation services. 
+The first example of a real-world poisoning attack is the Tay.AI chatbot, a chatbot released 
+by Microsoft on Twitter in 2016 [272]. After online interaction with users for less than 24 
+hours, the chatbot was poisoned and immediately taken down. At about the same time, 
+there were several large-scale efforts to compromise Google’s Gmail spam filter, in which 
+attackers sent millions of emails to attempt to poison the Gmail spam classifier algorithm, 
+enabling them to send other malicious emails without being detected [272]. MITRE ATLAS 
+reported a poisoning incident on the VirusTotal threat intelligence service, in which similar, 
+but not identical samples of a ransomware family were submitted through a popular virus 
+sharing platform to cause the mis-classification of that particular ransomware family [248]. 
+These incidents highlight the risks associated with online learning, as the Tay.AI chatbot 
+was updated in real-time based on user interactions, and the Gmail spam filter and the 
+VirusTotal malware classification system were continuously updated based on newly re­
+ceived samples. In all these incidents, attackers crafted poisoned samples after an initial 
+model release, counting on the fact that models are continuously updated. 
+27
+
+[[PAGE 41]]
+
+NIST AI 100-2e2025 
+March 2025 
+2.4. Privacy Attacks and Mitigations 
+[NISTAML.03] [Back to Index] 
+The seminal work of Dinur and Nissim [110] introduced DATA RECONSTRUCTION attacks, 
+which seek to reverse-engineer private information about an individual user record or 
+other sensitive input data from access to a trained model. More recently, data recon­
+struction attacks have been designed for binary and multi-class neural network classi­
+fiers [50, 152]. With MEMBERSHIP-INFERENCE ATTACK, an adversary can determine whether 
+a particular record was included in the dataset used for training an ML model. Mem­
+bership inference attacks were first introduced by Homer et al. [162] for genomic data. 
+Recent literature focuses on membership attacks against ML models in mostly black-box 
+settings in which adversaries have query access to a trained ML model [54, 342, 422]. Prop­
+erty inference attacks [19, 74, 134, 233, 361, 437] aim to extract global information about 
+a training dataset, such as the fraction of training examples with a certain sensitive at­
+tribute. A different privacy violation for MLaaS is MODEL EXTRACTION attacks, which are 
+designed to extract information about an ML model, such as its architecture or model pa­
+rameters3 
+3A privacy violation in this context describes a loss of confidential information about an ML model. If ML 
+model leakage leads to further privacy violations for individuals (e.g., identity theft, sensitive data extrac-
+tion), it may also be viewed as a cybersecurity-related privacy event. For further discussion on the relation-
+ship between privacy and cybersecurity risks, see NIST Privacy Framework, Version 1.0. 
+[58, 70, 177, 376]. 
+This section discusses privacy attacks related to data reconstruction, the memorization of 
+training data, membership inference, property inference, and model extraction, as well as 
+mitigations for some of these attacks and open problems in designing general mitigation 
+strategies. 
+2.4.1. Data Reconstruction 
+[NISTAML.032] [Back to Index] 
+Data reconstruction attacks have the ability to recover an individual’s data from released 
+aggregate information. Dinur and Nissim [110] were the first to introduce reconstruction 
+attacks that recover user data from linear statistics. Their original attack required an ex­
+ponential number of queries for reconstruction, but subsequent work has shown how to 
+perform reconstruction with a polynomial number of queries [116]. A survey of privacy 
+attacks, including reconstruction attacks, is given by Dwork et al. [114]. More recently, the 
+U.S. Census Bureau performed a large-scale study on the risk of data reconstruction attacks 
+on census data [135], which motivated the use of differential privacy in the decennial re­
+lease of the U.S. Census in 2020. 
+In the context of ML classifiers, Fredrickson et al. [130] introduced model inversion at­
+tacks that reconstruct class representatives from the training data of an ML model. While 
+28
+
+[[PAGE 42]]
+
+NIST AI 100-2e2025 
+March 2025 
+model inversion generates semantically similar images as those in the training set, it can­
+not directly reconstruct the training data of the model. Recently, Balle et al. [26] trained 
+a reconstructor network that can recover a data sample from a neural network model, as­
+suming that a powerful adversary has information about all other training samples. Haim 
+et al. [152] showed how the training data of a binary neural network classifier can be re­
+constructed from access to the model parameters by leveraging theoretical insights about 
+implicit bias in neural networks. This work has recently been extended to reconstruct train­
+ing samples of multi-class multi-layer perceptron classifiers [50]. Attribute inference is 
+another relevant privacy attack in which the attacker extracts a sensitive attribute of the 
+training set, assuming partial knowledge about other features in the training data [184]. 
+The ability to reconstruct training samples is partially explained by the tendency of neural 
+networks to memorize their training data. Zhang et al. [431] discussed how neural net­
+works can memorize randomly selected datasets. Feldman [126] showed that the mem­
+orization of training labels is necessary to achieve an almost optimal generalization error 
+in ML. Brown et al. [48] constructed two learning tasks based on next-symbol prediction 
+and cluster labeling in which memorization is required for high-accuracy learning. Feldman 
+and Zhang empirically evaluated the benefit of memorization for generalization using an 
+influence estimation method [127]. Data reconstruction attacks and their connection to 
+memorization for generative AI are discussed in Sec. 3.3.2. 
+2.4.2. Membership Inference 
+[NISTAML.033] [Back to Index] 
+Membership inference attacks may expose private information about an individual, like re­
+construction or memorization attacks, and are of great concern when releasing aggregate 
+information or ML models trained on user data. In certain situations, determining that an 
+individual is part of the training set already has privacy implications, such as in a medical 
+study of patients with a rare disease. Moreover, membership inference can be used as a 
+building block for mounting data extraction attacks [59, 63]. 
+In membership inference, the attacker’s goal is to determine whether a particular record or 
+data sample was part of the training dataset used for the statistical or ML algorithm. These 
+attacks were introduced by Homer et al. [162] for statistical computations on genomic data 
+under the name tracing attacks. Robust tracing attacks have been analyzed when an ad­
+versary gains access to noisy statistical information about the dataset [115]. In the last five 
+years, the literature has used the terminology membership inference for attacks against 
+ML models. Most of the attacks in the literature are performed against deep neural net­
+works that are used for classification [54, 89, 208, 342, 421, 422]. Similar to other attacks 
+in AML, membership inference can be performed in white-box settings [208, 264, 317] in 
+which attackers have knowledge of the model’s architecture and parameters, but most of 
+the attacks have been developed for black-box settings in which the adversary generates 
+queries to the trained ML model [54, 89, 342, 421, 422]. 
+29
+
+[[PAGE 43]]
+
+NIST AI 100-2e2025 
+March 2025 
+The attacker’s success in membership inference has been formally defined using a cryp­
+tographically inspired privacy game in which the attacker interacts with a challenger and 
+needs to determine whether a target sample was used in training the queried ML model [183, 
+321, 422]. In terms of techniques for mounting membership inference attacks, the loss-
+based attack by Yeom et al. [422] is one of the most efficient and widely used method. 
+Using the knowledge that the ML model minimizes the loss on training samples, the attack 
+determines that a target sample is part of training if its loss is lower than a fixed threshold 
+(selected as the average loss of training examples). Sablayrolles et al. [317] refined the 
+loss-based attack by scaling the loss using a per-example threshold. Another popular tech­
+nique introduced by Shokri et al. [342] is shadow models, which trains a meta-classifier 
+on examples in and out of the training set obtained by training thousands of shadow ML 
+models on the same task as the original model. This technique is generally expensive, and 
+while it might improve upon the simple loss-based attack, its computational cost is high 
+and requires access to many samples from the distribution to train the shadow models. 
+These two techniques are at opposite ends of the spectrum in terms of their complexity, 
+but they perform similarly in terms of precision at low false positive rates [54]. 
+An intermediary method that obtains good performance in terms of the AREA UNDER THE 
+CURVE (AUC) metric is the LiRA attack by Carlini et al. [54], which trains a smaller num­
+ber of shadow models to learn the distribution of model logits on examples in and out 
+of the training set. Using the assumption that the model logit distributions are Gaussian, 
+LiRA performs a hypothesis test for membership inference by estimating the mean and 
+standard deviation of the Gaussian distributions. Ye et al. [421] designed a similar at­
+tack that performs a one-sided hypothesis test, which does not make any assumptions 
+on the loss distribution but achieves slightly lower performance than LiRA. Recently, Lopez 
+et al. [225] proposed a more efficient membership inference attack that requires training 
+a single model to predict the quantiles of the confidence score distribution of the model 
+under attack. Membership inference attacks have also been designed under the stricter 
+label-only threat model in which the adversary only has access to the predicted labels of 
+the queried samples [89]. 
+There are several public privacy libraries that offer implementations of membership infer­
+ence attacks: the TensorFlow Privacy library [350] and the ML Privacy Meter [259]. 
+2.4.3. Property Inference 
+[NISTAML.034] [Back to Index] 
+In property inference attacks (also called distribution inference), the attacker tries to learn 
+global information about the training data distribution by interacting with an ML model. 
+For example, an attacker can determine the fraction of the training set with a certain sen­
+sitive attribute (e.g., demographic information) that might reveal potentially confidential 
+information about the training set that is not intended to be released. 
+30
+
+[[PAGE 44]]
+
+NIST AI 100-2e2025 
+March 2025 
+Property inference attacks were introduced by Ateniese et al. [19] and formalized as a dis­
+tinguishing game between the attacker and the challenger training two models with dif­
+ferent fractions of the sensitive data [361]. Property inference attacks were designed in 
+white-box settings in which the attacker has access to the full ML model [19, 134, 361] and 
+black-box settings in which the attacker issues queries to the model and learns either the 
+predicted labels [233] or the class probabilities [74, 437]. These attacks have been demon­
+strated for HIDDEN MARKOV MODEL, SUPPORT VECTOR MACHINES [19], FEEDFORWARD NEU­
+RAL NETWORKS [134, 233, 437], CONVOLUTIONAL NEURAL NETWORKS [361], FEDERATED LEARN­
+ING [240], GENERATIVE ADVERSARIAL NETWORKS [443], and GRAPH NEURAL NETWORK [442]. 
+Mahloujifar et al. [233] and Chaudhauri et al. [74] showed that poisoning the property of 
+interest can help design a more effective distinguishing test for property inference. More­
+over, Chaudhauri et al. [74] designed an efficient property size estimation attack that re­
+covers the exact fraction of the population of interest. 
+The relationship between different training set inference attacks, such as membership 
+inference, attribute inference, and property inference, has been explored by Salem et 
+al.[321] under a unified definitional framework. 
+2.4.4. Model Extraction 
+[NISTAML.031] [Back to Index] 
+In MLaaS scenarios, cloud providers typically train large ML models using proprietary data 
+and would like to keep the model architecture and parameters confidential. The goal of an 
+attacker performing a MODEL EXTRACTION attack is to extract information about the model 
+architecture and parameters by submitting queries to the ML model trained by an MLaaS 
+provider. The first model stealing attacks were shown by Tramer at al. [376] on several 
+online ML services for different ML models, including logistic regression, decision trees, 
+and neural networks. However, Jagielski et al. [177] have shown the exact extraction of ML 
+models to be impossible. Instead, a functionally equivalent model can be reconstructed 
+that is different than the original model but achieves similar performance at the prediction 
+task. Jagielski et al. [177] have shown that even the weaker task of extracting functionally 
+equivalent models is computationally prohibitive (NP-hard). 
+Several techniques for mounting model extraction attacks have been introduced in the 
+literature. The first method is that of direct extraction based on the mathematical formu­
+lation of the operations performed in deep neural networks, which allows the adversary to 
+compute model weights algebraically [58, 177, 376]. A second technique is to use learning 
+methods for extraction. For example, active learning [70] can guide the queries to the ML 
+model for more efficient extraction of model weights, and reinforcement learning can train 
+an adaptive strategy that reduces the number of queries [280]. A third technique uses 
+SIDE CHANNEL information for model extraction. Batina et al. [29] used electromagnetic 
+side channels to recover simple neural network models, while Rakin et al. [303] showed 
+how ROWHAMMER ATTACK can be used for model extraction of more complex convolutional 
+31
+
+[[PAGE 45]]
+
+NIST AI 100-2e2025 
+March 2025 
+neural network architectures. 
+Model extraction is often not an end goal but a step toward other attacks. As the model 
+weights and architecture become known, attackers can launch more powerful attacks that 
+are typical for the white-box or gray-box settings. Therefore, preventing model extraction 
+can mitigate downstream attacks that depend on the attacker having knowledge of the 
+model architecture and weights. 
+2.4.5. Mitigations 
+The discovery of reconstruction attacks against aggregate information motivated the rig­
+orous definition of differential privacy (DP) [112, 113], an extremely strong definition of 
+privacy that guarantees a bound on how much an attacker with access to the algorithm 
+output can learn about each individual record in the dataset. The original pure definition 
+of DP has a privacy parameter ε (i.e., privacy budget), which bounds the probability that the 
+attacker with access to the algorithm’s output can determine whether a particular record 
+was included in the dataset. DP has been extended to the notions of approximate DP, 
+which includes a second parameter δ that is interpreted as the probability of information 
+accidentally being leaked in addition to ε and Rènyi DP [246]. 
+DP has been widely adopted due to several useful properties: group privacy (i.e., the exten­
+sion of the definition to two datasets that differ in k records), post-processing (i.e., privacy 
+is preserved even after processing the output), and composition (i.e., privacy is composed 
+if multiple computations are performed on the dataset). DP mechanisms for statistical 
+computations include the Gaussian mechanism [113], the Laplace mechanism [113], and 
+the Exponential mechanism [238]. The most widely used DP algorithm for training ML 
+models is DP-SGD [1], and recent improvements include DP-FTRL [189] and DP matrix fac­
+torization [105]. 
+By definition, DP provides mitigation against data reconstruction and membership infer­
+ence attacks. In fact, the definition of DP immediately implies an upper bound on the 
+success of an adversary in mounting a membership inference attack. Tight bounds on the 
+success of membership inference have been derived by Thudi et al. [369]. However, DP 
+does not provide guarantees against model extraction attacks, as this method is designed 
+to protect the training data, not the model. Several papers have reported negative results 
+after using differential privacy to protect against property inference attacks that aim to 
+extract the properties of subpopulations in the training set [74, 233]. 
+One of the main challenges of using DP in practice is setting up the privacy parameters to 
+achieve a trade-off between the level of privacy and the achieved utility, which is typically 
+measured in terms of accuracy for ML models. Analysis of privacy-preserving algorithms 
+(e.g., DP-SGD) is often worst-case and not tight, and selecting privacy parameters based 
+purely on theoretical analysis results in utility loss. Therefore, large privacy parameters 
+are often used in practice (e.g., the 2020 U.S. Census release used ε = 19.61), and the 
+32

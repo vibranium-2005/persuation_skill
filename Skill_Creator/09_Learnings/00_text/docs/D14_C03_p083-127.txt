@@ -1,0 +1,2080 @@
+SOURCE: D14-C03 - NIST AI 100-2e2025 (pages 83-127)
+PAGES: 83-127
+
+[[PAGE 83]]
+
+NIST AI 100-2e2025 
+March 2025 
+against training data poisoning. 
+ACM Computing Surveys, March 2023. 
+URL: 
+https://doi.org/10.1145%2F3585385, doi:10.1145/3585385. 
+[92] Jack Clark and Raymond Perrault. 2022 AI index report. https://aiindex.stanford 
+.edu/wp-content/uploads/2022/03/2022-AI-Index-Report_Master.pdf, 2022. 
+Human Centered AI, Stanford University. 
+[93] Joseph Clements, Yuzhe Yang, Ankur Sharma, Hongxin Hu, and Yingjie Lao. Rallying 
+adversarial techniques against deep learning for network security, 2019. URL: https: 
+//arxiv.org/abs/1903.11688, doi:10.48550/ARXIV.1903.11688. 
+[94] Jeremy Cohen, Elan Rosenfeld, and Zico Kolter. Certified adversarial robustness via 
+randomized smoothing. In Kamalika Chaudhuri and Ruslan Salakhutdinov, editors, 
+Proceedings of the 36th International Conference on Machine Learning, volume 97 
+of Proceedings of Machine Learning Research, pages 1310–1320. PMLR, 09–15 Jun 
+2019. URL: https://proceedings.mlr.press/v97/cohen19c.html. 
+[95] Jeremy Cohen, Elan Rosenfeld, and Zico Kolter. Certified adversarial robustness via 
+randomized smoothing. In International Conference on Machine Learning, pages 
+1310–1320. PMLR, 2019. 
+[96] Gabriela F. Cretu, Angelos Stavrou, Michael E. Locasto, Salvatore J. Stolfo, and Ange­
+los D. Keromytis. Casting out demons: Sanitizing training data for anomaly sensors. 
+In 2008 IEEE Symposium on Security and Privacy (sp 2008), pages 81–95, 2008. URL: 
+https://ieeexplore.ieee.org/document/4531146, doi:10.1109/SP.2008.11. 
+[97] Francesco Croce, Maksym Andriushchenko, Vikash Sehwag, Edoardo Debenedetti, 
+Nicolas Flammarion, Mung Chiang, Prateek Mittal, and Matthias Hein. Robust-
+bench: a standardized adversarial robustness benchmark. In Thirty-fifth Confer­
+ence on Neural Information Processing Systems Datasets and Benchmarks Track 
+(Round 2), 2021. URL: https://openreview.net/forum?id=SSKZPJCt7B, doi: 
+10.48550/arXiv.2010.09670. 
+[98] Nilesh Dalvi, Pedro Domingos, Mausam, Sumit Sanghai, and Deepak Verma. Adver­
+sarial classification. In Proceedings of the Tenth ACM SIGKDD International Confer­
+ence on Knowledge Discovery and Data Mining, KDD ’04, page 99–108, New York, 
+NY, USA, 2004. Association for Computing Machinery. doi:10.1145/1014052.10 
+14066. 
+[99] DARPA. DARPA AI Cyber Challenge Aims to Secure Nation’s Most Critical Software, 
+2023. Accessed: 2024-08-22. URL: https://www.darpa.mil/news-events/2023-0 
+8-09. 
+[100] Emiliano De Cristofaro. A critical overview of privacy in machine learning. IEEE 
+Security & Privacy, 19(4):19–27, 2021. doi:10.1109/MSEC.2021.3076443. 
+[101] Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fis­
+cher, and Florian Tramèr. AgentDojo: A dynamic environment to evaluate attacks 
+and defenses for LLM agents, 2024. URL: https://arxiv.org/abs/2406.13352, 
+arXiv:2406.13352, doi:10.48550/arXiv.2406.13352. 
+[102] DeepMind. Building safer dialogue agents. https://www.deepmind.com/blog/buil 
+ding-safer-dialogue-agents, 2022. Online. 
+70
+
+[[PAGE 84]]
+
+NIST AI 100-2e2025 
+March 2025 
+[103] Luca Demetrio, Battista Biggio, Giovanni Lagorio, Fabio Roli, and Alessandro Ar­
+mando. Functionality-preserving black-box optimization of adversarial windows 
+malware. IEEE Transactions on Information Forensics and Security, 16:3469–3478, 
+2021. URL: https://ieeexplore.ieee.org/document/9437194, doi:10.1109/TIFS 
+.2021.3082330. 
+[104] Ambra Demontis, Marco Melis, Maura Pintor, Matthew Jagielski, Battista Biggio, 
+Alina Oprea, Cristina Nita-Rotaru, and Fabio Roli. Why do adversarial attacks trans­
+fer? Explaining transferability of evasion and poisoning attacks. In 28th USENIX Se­
+curity Symposium (USENIX Security 19), pages 321–338. USENIX Association, 2019. 
+URL: https://www.usenix.org/conference/usenixsecurity19/presentation/demont 
+is. 
+[105] Serguei Denissov, Hugh Brendan McMahan, J Keith Rush, Adam Smith, and 
+Abhradeep Guha Thakurta. Improved differential privacy for SGD via optimal pri­
+vate linear operators on adaptive streams. In Alice H. Oh, Alekh Agarwal, Danielle 
+Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Process­
+ing Systems, 2022. URL: https://openreview.net/forum?id=i9XrHJoyLqJ, 
+doi:10.48550/arXiv.2202.08312. 
+[106] Leon Derczynski. Garak: LLM vulnerability scanner. https://github.com/leondz/ga 
+rak, 2024. Accessed: 2024-08-18. 
+[107] Leon Derczynski, Erick Galinkin, Jeffrey Martin, Subho Majumdar, and Nanna Inie. 
+garak: A framework for security probing large language models, 2024. URL: https: 
+//arxiv.org/abs/2406.11036, arXiv:2406.11036, doi:10.48550/arXiv.2406. 
+11036. 
+[108] Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer. QLoRA: Effi­
+cient finetuning of quantized LLMs. In Thirty-seventh Conference on Neural Infor­
+mation Processing Systems, 2023. URL: https://openreview.net/forum?id=OUIFPH 
+EgJU, doi:10.48550/arXiv.2305.14314. 
+[109] Ilias Diakonikolas, Gautam Kamath, Daniel Kane, Jerry Li, Jacob Steinhardt, and Al­
+istair Stewart. Sever: A robust meta-algorithm for stochastic optimization. In In­
+ternational Conference on Machine Learning, pages 1596–1606. PMLR, 2019. URL: 
+https://arxiv.org/abs/1803.02815, doi:10.48550/arXiv.1803.02815. 
+[110] Irit Dinur and Kobbi Nissim. Revealing information while preserving privacy. In Pro­
+ceedings of the 22nd ACM Symposium on Principles of Database Systems, PODS ’03, 
+pages 202–210. ACM, 2003. URL: https://crypto.stanford.edu/seclab/sem-03-04/ 
+psd.pdf. 
+[111] Sanghamitra Dutta, Dennis Wei, Hazar Yueksel, Pin-Yu Chen, Sijia Liu, and Kush R. 
+Varshney. Is there a trade-off between fairness and accuracy? A perspective using 
+mismatched hypothesis testing. In Proceedings of the 37th International Conference 
+on Machine Learning, ICML’20. JMLR.org, 2020. URL: https://arxiv.org/abs/1910.0 
+7870, doi:10.48550/arXiv.1910.07870. 
+[112] Cynthia Dwork. Differential privacy. In Automata, Languages and Programming, 
+33rd International Colloquium, ICALP 2006, Venice, Italy, July 10-14, 2006, Proceed­
+71
+
+[[PAGE 85]]
+
+NIST AI 100-2e2025 
+March 2025 
+ings, Part II, pages 1–12, 2006. URL: http://dx.doi.org/10.1007/11787006_1, 
+doi:10.1007/11787006_1. 
+[113] Cynthia Dwork, Frank McSherry, Kobbi Nissim, and Adam Smith. Calibrating noise 
+to sensitivity in private data analysis. In Conference on Theory of Cryptography, TCC 
+’06, pages 265–284, New York, NY, USA, 2006. 
+[114] Cynthia Dwork, Adam Smith, Thomas Steinke, and Jonathan Ullman. Exposed! A 
+survey of attacks on private data. Annual Review of Statistics and Its Application, 
+4:61–84, 2017. URL: https://privacytools.seas.harvard.edu/publications/exposed 
+-survey-attacks-private-data. 
+[115] Cynthia Dwork, Adam Smith, Thomas Steinke, Jonathan Ullman, and Salil Vadhan. 
+Robust traceability from trace amounts. In IEEE Symposium on Foundations of Com­
+puter Science, FOCS ’15, 2015. URL: https://privacytools.seas.harvard.edu/files/pr 
+ivacytools/files/robust.pdf. 
+[116] Cynthia Dwork and Sergey Yekhanin. New efficient attacks on statistical disclo­
+sure control mechanisms. In Annual International Cryptology Conference, pages 
+469–480. Springer, 2008. URL: https://link.springer.com/chapter/10.1007/978-3-5 
+40-85174-5_26, doi:0.1007/978-3-540-85174-5_26. 
+[117] Javid Ebrahimi, Anyi Rao, Daniel Lowd, and Dejing Dou. Hotflip: White-box adver­
+sarial examples for text classification. arXiv preprint arXiv:1712.06751, 2017. URL: 
+https://arxiv.org/abs/1712.06751, doi:10.48550/arXiv.1712.06751. 
+[118] Kazuki Egashira, Mark Vero, Robin Staab, Jingxuan He, and Martin Vechev. Exploiting 
+LLM Quantization, 2024. URL: https://arxiv.org/abs/2405.18137, arXiv:2405.1 
+8137, doi:10.48550/arXiv.2405.18137. 
+[119] Gemini Team et al. Gemini: A family of highly capable multimodal models. https: 
+//arxiv.org/abs/2312.11805, 2023. arXiv:2312.11805. 
+[120] ETSI Group Report SAI 005. Securing artificial intelligence (SAI); mitigation strategy 
+report, retrieved February 2023 from https://www.etsi.org/deliver/etsi_gr/SAI/0 
+01_099/005/01.01.01_60/gr_SAI005v010101p.pdf. URL: https://www.etsi.org/del 
+iver/etsi_gr/SAI/001_099/005/01.01.01_60/gr_SAI005v010101p.pdf. 
+[121] Kevin Eykholt, Ivan Evtimov, Earlence Fernandes, Bo Li, Amir Rahmati, Chaowei Xiao, 
+Atul Prakash, Tadayoshi Kohno, and Dawn Song. Robust physical-world attacks on 
+deep learning visual classification. In 2018 IEEE/CVF Conference on Computer Vision 
+and Pattern Recognition, pages 1625–1634, 2018. URL: https://ieeexplore.ieee.or 
+g/document/8578273, doi:10.1109/CVPR.2018.00175. 
+[122] Kevin Eykholt, Ivan Evtimov, Earlence Fernandes, Bo Li, Amir Rahmati, Chaowei Xiao, 
+Atul Prakash, Tadayoshi Kohno, and Dawn Song. Robust physical-world attacks on 
+deep learning visual classification. In 2018 IEEE Conference on Computer Vision and 
+Pattern Recognition, CVPR 2018, Salt Lake City, UT, USA, June 18-22, 2018, pages 
+1625–1634. Computer Vision Foundation / IEEE Computer Society, 2018. URL: http: 
+//openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-Wor 
+ld_Attacks_CVPR_2018_paper.html, doi:10.1109/CVPR.2018.00175. 
+[123] Minghong Fang, Xiaoyu Cao, Jinyuan Jia, and Neil Zhenqiang Gong. Local Model Poi­
+72
+
+[[PAGE 86]]
+
+NIST AI 100-2e2025 
+March 2025 
+soning Attacks to Byzantine-Robust Federated Learning. In USENIX Security, 2020. 
+[124] Zhen Fang, Yixuan Li, Jie Lu, Jiahua Dong, Bo Han, and Feng Liu. Is out-of-distribution 
+detection learnable? In Proceedings of the 36th Conference on Neural Information 
+Processing Systems (NeurIPS 2022). online: https://arxiv.org/abs/2210.14707, 
+2022. doi:10.48550/ARXIV.2210.14707. 
+[125] Georgios Fatouros, John Soldatos, Kalliopi Kouroumali, Georgios Makridis, and Di­
+mosthenis Kyriazis. Transforming sentiment analysis in the financial domain with 
+chatgpt. Machine Learning with Applications, 14:100508, 2023. URL: https: 
+//www.sciencedirect.com/science/article/pii/S2666827023000610, doi: 
+10.1016/j.mlwa.2023.100508. 
+[126] Vitaly Feldman. Does learning require memorization? A short tale about a long 
+tail. In ACM Symposium on Theory of Computing, STOC ’20, pages 954–959, 2020. 
+https://arxiv.org/abs/1906.05271. 
+[127] Vitaly Feldman and Chiyuan Zhang. What neural networks memorize and why: Dis­
+covering the long tail via influence estimation. In Proceedings of the 34th Interna­
+tional Conference on Neural Information Processing Systems, NIPS’20, Red Hook, 
+NY, USA, 2020. Curran Associates Inc. URL: https://arxiv.org/abs/2008.03703, 
+doi:10.48550/arXiv.2008.03703. 
+[128] Ji Feng, Qi-Zhi Cai, and Zhi-Hua Zhou. Learning to confuse: Generating training time 
+adversarial data with auto-encoder. In H. Wallach, H. Larochelle, A. Beygelzimer, 
+F. d'Alché-Buc, E. Fox, and R. Garnett, editors, Advances in Neural Information Pro­
+cessing Systems, volume 32. Curran Associates, Inc., 2019. URL: https://proceedi 
+ngs.neurips.cc/paper/2019/file/1ce83e5d4135b07c0b82afffbe2b3436-Paper.pdf, 
+doi:10.48550/arXiv.1905.09027. 
+[129] Liam Fowl, Ping-yeh Chiang, Micah Goldblum, Jonas Geiping, Arpit Bansal, Wojtek 
+Czaja, and Tom Goldstein. Preventing unauthorized use of proprietary data: Poi­
+soning for secure dataset release, 2021. URL: https://arxiv.org/abs/2103.02683, 
+doi:10.48550/ARXIV.2103.02683. 
+[130] Matt Fredrikson, Somesh Jha, and Thomas Ristenpart. Model inversion attacks that 
+exploit confidence information and basic countermeasures. In Proceedings of the 
+22nd ACM SIGSAC Conference on Computer and Communications Security, CCS ’15, 
+page 1322–1333, New York, NY, USA, 2015. Association for Computing Machinery. 
+doi:10.1145/2810103.2813677. 
+[131] Aymeric Fromherz, Klas Leino, Matt Fredrikson, Bryan Parno, and Corina Pasareanu. 
+Fast geometric projections for local robustness certification. In International Con­
+ference on Learning Representations, 2021. URL: https://openreview.net/forum?i 
+d=zWy1uxjDdZJ, doi:10.48550/arXiv.2002.04742. 
+[132] Pranav Gade, Simon Lermen, Charlie Rogers-Smith, and Jeffrey Ladish. Badllama: 
+cheaply removing safety fine-tuning from llama 2-chat 13b, 2024. URL: https://arxi 
+v.org/abs/2311.00117, arXiv:2311.00117, doi:10.48550/arXiv.2311.00117. 
+[133] Deep Ganguli, Liane Lovitt, Jackson Kernion, Amanda Askell, Yuntao Bai, Saurav Ka­
+davath, Ben Mann, Ethan Perez, Nicholas Schiefer, Kamal Ndousse, Andy Jones, 
+73
+
+[[PAGE 87]]
+
+NIST AI 100-2e2025 
+March 2025 
+Sam Bowman, Anna Chen, Tom Conerly, Nova DasSarma, Dawn Drain, Nelson El­
+hage, Sheer El-Showk, Stanislav Fort, Zac Hatfield-Dodds, Tom Henighan, Danny 
+Hernandez, Tristan Hume, Josh Jacobson, Scott Johnston, Shauna Kravec, Cather­
+ine Olsson, Sam Ringer, Eli Tran-Johnson, Dario Amodei, Tom Brown, Nicholas 
+Joseph, Sam McCandlish, Chris Olah, Jared Kaplan, and Jack Clark. Red team­
+ing language models to reduce harms: Methods, scaling behaviors, and lessons 
+learned, 2022. URL: https://arxiv.org/abs/2209.07858, arXiv:2209.07858, 
+doi:10.48550/arXiv.2209.07858. 
+[134] Karan Ganju, Qi Wang, Wei Yang, Carl A. Gunter, and Nikita Borisov. Property infer­
+ence attacks on fully connected neural networks using permutation invariant repre­
+sentations. In Proceedings of the 2018 ACM SIGSAC Conference on Computer and 
+Communications Security, CCS ’18, page 619–633, New York, NY, USA, 2018. Associ­
+ation for Computing Machinery. doi:10.1145/3243734.3243834. 
+[135] Simson Garfinkel, John Abowd, and Christian Martindale. Understanding database 
+reconstruction attacks on public data. Communications of the ACM, 62:46–53, 02 
+2019. URL: https://dl.acm.org/doi/10.1145/3287287, doi:10.1145/3287287. 
+[136] Timon Gehr, Matthew Mirman, Dana Drachsler-Cohen, Petar Tsankov, Swarat 
+Chaudhuri, and Martin Vechev. AI2: Safety and robustness certification of neural 
+networks with abstract interpretation. In 2018 IEEE Symposium on Security and Pri­
+vacy (S&P), pages 3–18, 2018. URL: https://ieeexplore.ieee.org/document/84185 
+93, doi:10.1109/SP.2018.00058. 
+[137] Jonas Geiping, Liam H Fowl, W. Ronny Huang, Wojciech Czaja, Gavin Taylor, Michael 
+Moeller, and Tom Goldstein. Witches’ brew: Industrial scale data poisoning via gra­
+dient matching. In International Conference on Learning Representations, 2021. 
+URL: https://openreview.net/forum?id=01olnfLIbD, doi:10.48550/arXiv.2 
+009.02276. 
+[138] Amir Gholami, Sehoon Kim, Zhen Dong, Zhewei Yao, Michael W. Mahoney, and Kurt 
+Keutzer. A survey of quantization methods for efficient neural network inference, 
+2021. URL: https://arxiv.org/abs/2103.13630, arXiv:2103.13630, doi:10.485 
+50/arXiv.2103.13630. 
+[139] Antonio A. Ginart, Melody Y. Guan, Gregory Valiant, and James Zou. Making ai forget 
+you: Data deletion in machine learning. In Proceedings of the 33rd International 
+Conference on Neural Information Processing Systems, Red Hook, NY, USA, 2019. 
+Curran Associates Inc. URL: https://arxiv.org/abs/1907.05012, doi:10.48550/a 
+rXiv.1907.05012. 
+[140] David Glukhov, Ilia Shumailov, Yarin Gal, Nicolas Papernot, and Vardan Papyan. LLM 
+censorship: A machine learning challenge or a computer security problem?, 2023. 
+URL: https://arxiv.org/abs/2307.10719, arXiv:2307.10719, doi:10.48550/arX 
+iv.2307.10719. 
+[141] Micah Goldblum, Avi Schwarzschild, Ankit Patel, and Tom Goldstein. Adversarial 
+attacks on machine learning systems for high-frequency trading. In Proceedings of 
+the Second ACM International Conference on AI in Finance, ICAIF ’21, New York, NY, 
+74
+
+[[PAGE 88]]
+
+NIST AI 100-2e2025 
+March 2025 
+USA, 2021. Association for Computing Machinery. doi:10.1145/3490354.3494 
+367. 
+[142] Shafi Goldwasser, Michael P. Kim, Vinod Vaikuntanathan, and Or Zamir. Planting 
+undetectable backdoors in machine learning models. https://arxiv.org/abs/2204.0 
+6974, 2022. arXiv. doi:10.48550/ARXIV.2204.06974. 
+[143] Ian Goodfellow, Yoshua Bengio, and Aaron Courville. Deep Learning. MIT Press, 
+2016. http://www.deeplearningbook.org. 
+[144] Ian Goodfellow, Jonathon Shlens, and Christian Szegedy. Explaining and harness­
+ing adversarial examples. In International Conference on Learning Representations, 
+2015. URL: http://arxiv.org/abs/1412.6572, doi:10.48550/arXiv.1412.6572. 
+[145] Kai Greshake. Prompt injection defenses should suck less. https://kai-greshake.de 
+/posts/approaches-to-pi-defense/, March 2024. Accessed: 2024-08-22. 
+[146] Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten 
+Holz, and Mario Fritz. 
+Not what you signed up for: Compromising real-
+world LLM-integrated applications with indirect prompt injection. arXiv preprint 
+arXiv:2302.12173, 2023. URL: https://arxiv.org/abs/2302.12173, doi:10.48550 
+/arXiv.2302.12173. 
+[147] Shane Griffith, Kaushik Subramanian, Jonathan Scholz, Charles L Isbell, and Andrea L 
+Thomaz. Policy shaping: Integrating human feedback with reinforcement learning. 
+Advances in neural information processing systems, 26, 2013. URL: https://papers 
+.nips.cc/paper_files/paper/2013/hash/e034fb6b66aacc1d48f445ddfb08da98-Abs 
+tract.html. 
+[148] Tianyu Gu, Kang Liu, Brendan Dolan-Gavitt, and Siddharth Garg. BadNets: Evaluating 
+backdooring attacks on deep neural networks. IEEE Access, 7:47230–47244, 2019. 
+URL: https://ieeexplore.ieee.org/document/8685687, doi:10.1109/ACCESS.201 
+9.2909068. 
+[149] Rachid Guerraoui, Arsany Guirguis, Jérémy Plassmann, Anton Ragot, and Sébastien 
+Rouault. Garfield: System support for byzantine machine learning (regular paper). 
+In DSN. IEEE, 2021. URL: https://arxiv.org/abs/2010.05888, doi:10.48550/arXiv 
+.2010.05888. 
+[150] Chuan Guo, Alexandre Sablayrolles, Hervé Jégou, and Douwe Kiela. Gradient-based 
+adversarial attacks against text transformers. In Proceedings of the 2021 Confer­
+ence on Empirical Methods in Natural Language Processing, pages 5747–5757, On­
+line and Punta Cana, Dominican Republic, November 2021. Association for Com­
+putational Linguistics. URL: https://aclanthology.org/2021.emnlp-main.464, 
+doi:10.18653/v1/2021.emnlp-main.464. 
+[151] Taicheng Guo, Xiuying Chen, Yaqi Wang, Ruidi Chang, Shichao Pei, Nitesh V. Chawla, 
+Olaf Wiest, and Xiangliang Zhang. Large language model based multi-agents: A 
+survey of progress and challenges, 2024. URL: https://arxiv.org/abs/2402.01680, 
+arXiv:2402.01680, doi:10.48550/arXiv.2402.01680. 
+[152] Niv Haim, Gal Vardi, Gilad Yehudai, michal Irani, and Ohad Shamir. Reconstructing 
+training data from trained neural networks. In Alice H. Oh, Alekh Agarwal, Danielle 
+75
+
+[[PAGE 89]]
+
+NIST AI 100-2e2025 
+March 2025 
+Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Processing 
+Systems, 2022. URL: https://openreview.net/forum?id=Sxk8Bse3RKO, doi: 
+10.48550/arXiv.2206.07758. 
+[153] Danny Halawi, Alexander Wei, Eric Wallace, Tony T. Wang, Nika Haghtalab, and Jacob 
+Steinhardt. Covert malicious finetuning: Challenges in safeguarding llm adaptation, 
+2024. URL: https://arxiv.org/abs/2406.20053, arXiv:2406.20053, doi:10.485 
+50/arXiv.2406.20053. 
+[154] Seungju Han, Kavel Rao, Allyson Ettinger, Liwei Jiang, Bill Yuchen Lin, Nathan Lam­
+bert, Yejin Choi, and Nouha Dziri. WildGuard: Open one-stop moderation tools for 
+safety risks, jailbreaks, and refusals of LLMs, 2024. URL: https://arxiv.org/abs/2406 
+.18495, arXiv:2406.18495, doi:10.48550/arXiv.2406.18495. 
+[155] Shanshan Han, Qifan Zhang, Yuhang Yao, Weizhao Jin, Zhaozhuo Xu, and Chaoyang 
+He. LLM multi-agent systems: Challenges and open problems, 2024. URL: https: 
+//arxiv.org/abs/2402.03578, arXiv:2402.03578, doi:10.48550/arXiv.2402. 
+03578. 
+[156] Drew Harwell. ID.me gathers lots of data besides face scans, including locations. 
+Scammers still have found a way around it., retrieved December 2024. URL: https: 
+//www.washingtonpost.com/technology/2022/02/11/idme-facial-recognition-fra 
+ud-scams-irs/. 
+[157] Jonathan Hayase, Weihao Kong, Raghav Somani, and Sewoong Oh. SPECTRE: De­
+fending against backdoor attacks using robust statistics. In Marina Meila and Tong 
+Zhang, editors, Proceedings of the 38th International Conference on Machine Learn­
+ing, volume 139 of Proceedings of Machine Learning Research, pages 4129–4139. 
+PMLR, 18–24 Jul 2021. URL: https://proceedings.mlr.press/v139/hayase21a.html, 
+doi:10.48550/arXiv.2104.11315. 
+[158] Dan Hendrycks, Nicholas Carlini, John Schulman, and Jacob Steinhardt. Unsolved 
+problems in ml safety, 2022. URL: https://arxiv.org/abs/2109.13916, arXiv: 
+2109.13916, doi:10.48550/arXiv.2109.13916. 
+[159] Isaac Hepworth, Kara Olive, Kingshuk Dasgupta, Michael Le, Mark Lodato, Mihai 
+Maruseac, Sarah Meiklejohn, Shamik Chaudhuri, and Tehila Minkus. Securing the ai 
+software supply chain. Technical report, Google, 2024. URL: https://research.googl 
+e/pubs/securing-the-ai-software-supply-chain/. 
+[160] Keegan Hines, Gary Lopez, Matthew Hall, Federico Zarfati, Yonatan Zunger, and 
+Emre Kiciman. Defending against indirect prompt injection attacks with spotlight­
+ing, 2024. URL: https://arxiv.org/abs/2403.14720, arXiv:2403.14720, 
+doi:10.48550/arXiv.2403.14720. 
+[161] Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor 
+Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, 
+Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, 
+Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. 
+Rae, Oriol Vinyals, and Laurent Sifre. Training compute-optimal large language mod­
+els, 2022. URL: https://arxiv.org/abs/2203.15556, arXiv:2203.15556. 
+76
+
+[[PAGE 90]]
+
+NIST AI 100-2e2025 
+March 2025 
+[162] Nils Homer, Szabolcs Szelinger, Margot Redman, David Duggan, Waibhav Tembe, Jill 
+Muehling, John V Pearson, Dietrich A Stephan, Stanley F Nelson, and David W Craig. 
+Resolving individuals contributing trace amounts of DNA to highly complex mix­
+tures using high-density SNP genotyping microarrays. PLoS genetics, 4(8):e1000167, 
+2008. URL: https://pubmed.ncbi.nlm.nih.gov/18769715/, doi:10.1371/journa 
+l.pgen.1000167. 
+[163] Xiaoling Hu, Xiao Lin, Michael Cogswell, Yi Yao, Susmit Jha, and Chao Chen. Trigger 
+hunting with a topological prior for trojan detection. In International Conference on 
+Learning Representations, 2022. URL: https://openreview.net/forum?id=TXsjU8Ba 
+ibT, doi:10.48550/arXiv.2110.08335. 
+[164] Zhengmian Hu, Gang Wu, Saayan Mitra, Ruiyi Zhang, Tong Sun, Heng Huang, and 
+Viswanathan Swaminathan. Token-level adversarial prompt detection based on per­
+plexity measures and contextual information, 2024. URL: https://arxiv.org/abs/23 
+11.11509, arXiv:2311.11509, doi:10.48550/arXiv.2311.11509. 
+[165] Jie Huang, Hanyin Shao, and Kevin Chen-Chuan Chang. Are large pre-trained lan­
+guage models leaking your personal information? arXiv preprint arXiv:2205.12628, 
+2022. URL: https://arxiv.org/abs/2205.12628, doi:10.48550/arXiv.2205.1262 
+8. 
+[166] W. Ronny Huang, Jonas Geiping, Liam Fowl, Gavin Taylor, and Tom Goldstein. 
+Metapoison: Practical general-purpose clean-label data poisoning. In H. Larochelle, 
+M. Ranzato, R. Hadsell, M.F. Balcan, and H. Lin, editors, Advances in Neural Informa­
+tion Processing Systems, volume 33, pages 12080–12091. Curran Associates, Inc., 
+2020. URL: https://proceedings.neurips.cc/paper/2020/file/8ce6fc704072e3516 
+79ac97d4a985574-Paper.pdf, doi:10.48550/arXiv.2004.00225. 
+[167] Wenlong Huang, Pieter Abbeel, Deepak Pathak, and Igor Mordatch. Language mod­
+els as zero-shot planners: Extracting actionable knowledge for embodied agents, 
+2022. URL: https://arxiv.org/abs/2201.07207, arXiv:2201.07207, doi: 
+10.48550/arXiv.2201.07207. 
+[168] Xijie Huang, Moustafa Alzantot, and Mani Srivastava. NeuronInspect: Detecting 
+backdoors in neural networks via output explanations, 2019. URL: https://arxiv.or 
+g/abs/1911.07399, doi:10.48550/ARXIV.1911.07399. 
+[169] Yue Huang, Lichao Sun, Haoran Wang, Siyuan Wu, Qihui Zhang, Yuan Li, Chujie Gao, 
+Yixin Huang, Wenhan Lyu, Yixuan Zhang, Xiner Li, Hanchi Sun, Zhengliang Liu, Yixin 
+Liu, Yijue Wang, Zhikun Zhang, Bertie Vidgen, Bhavya Kailkhura, Caiming Xiong, 
+Chaowei Xiao, Chunyuan Li, Eric P. Xing, Furong Huang, Hao Liu, Heng Ji, Hongyi 
+Wang, Huan Zhang, Huaxiu Yao, Manolis Kellis, Marinka Zitnik, Meng Jiang, Mohit 
+Bansal, James Zou, Jian Pei, Jian Liu, Jianfeng Gao, Jiawei Han, Jieyu Zhao, Jiliang 
+Tang, Jindong Wang, Joaquin Vanschoren, John Mitchell, Kai Shu, Kaidi Xu, Kai-Wei 
+Chang, Lifang He, Lifu Huang, Michael Backes, Neil Zhenqiang Gong, Philip S. Yu, 
+Pin-Yu Chen, Quanquan Gu, Ran Xu, Rex Ying, Shuiwang Ji, Suman Jana, Tianlong 
+Chen, Tianming Liu, Tianyi Zhou, William Yang Wang, Xiang Li, Xiangliang Zhang, 
+Xiao Wang, Xing Xie, Xun Chen, Xuyu Wang, Yan Liu, Yanfang Ye, Yinzhi Cao, Yong 
+77
+
+[[PAGE 91]]
+
+NIST AI 100-2e2025 
+March 2025 
+Chen, and Yue Zhao. Position: TrustLLM: Trustworthiness in large language models. 
+In Forty-first International Conference on Machine Learning, 2024. URL: https://op 
+enreview.net/forum?id=bWUU0LwwMp, doi:10.48550/arXiv.2401.05561. 
+[170] Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte Mac-
+Diarmid, Tamera Lanham, Daniel M. Ziegler, Tim Maxwell, Newton Cheng, Adam 
+Jermyn, Amanda Askell, Ansh Radhakrishnan, Cem Anil, David Duvenaud, Deep Gan­
+guli, Fazl Barez, Jack Clark, Kamal Ndousse, Kshitij Sachan, Michael Sellitto, Mrinank 
+Sharma, Nova DasSarma, Roger Grosse, Shauna Kravec, Yuntao Bai, Zachary Witten, 
+Marina Favaro, Jan Brauner, Holden Karnofsky, Paul Christiano, Samuel R. Bowman, 
+Logan Graham, Jared Kaplan, Sören Mindermann, Ryan Greenblatt, Buck Shlegeris, 
+Nicholas Schiefer, and Ethan Perez. Sleeper agents: Training deceptive llms that 
+persist through safety training, 2024. URL: https://arxiv.org/abs/2401.05566, 
+arXiv:2401.05566, doi:10.48550/arXiv.2201.07207. 
+[171] W. Nicholson Price II. Risks and remedies for artificial intelligence in health care. 
+https://www.brookings.edu/research/risks-and-remedies-for-artificial-intelligenc 
+e-in-health-care/, 2019. Brookings Report. 
+[172] Andrew Ilyas, Logan Engstrom, Anish Athalye, and Jessy Lin. Black-box adversarial at­
+tacks with limited queries and information. In Jennifer G. Dy and Andreas Krause, ed­
+itors, Proceedings of the 35th International Conference on Machine Learning, ICML 
+2018, Stockholmsmässan, Stockholm, Sweden, July 10-15, 2018, volume 80 of Pro­
+ceedings of Machine Learning Research, pages 2142–2151. PMLR, 2018. URL: http: 
+//proceedings.mlr.press/v80/ilyas18a.html, doi:10.48550/arXiv.1804.08598. 
+[173] Andrew Ilyas, Logan Engstrom, and Aleksander Madry. Prior convictions: Black-box 
+adversarial attacks with bandits and priors. In International Conference on Learning 
+Representations, 2019. URL: https://openreview.net/forum?id=BkMiWhR5K7, 
+doi:10.48550/arXiv.1807.07978. 
+[174] Andrew Ilyas, Shibani Santurkar, Dimitris Tsipras, Logan Engstrom, Brandon Tran, 
+and Aleksander Madry. Adversarial examples are not bugs, they are features. In 
+H. Wallach, H. Larochelle, A. Beygelzimer, F. d'Alché-Buc, E. Fox, and R. Garnett, 
+editors, Advances in Neural Information Processing Systems, volume 32. Curran As­
+sociates, Inc., 2019. URL: https://proceedings.neurips.cc/paper/2019/file/e2c420d 
+928d4bf8ce0ff2ec19b371514-Paper.pdf, doi:10.48550/arXiv.1905.02175. 
+[175] Zachary Izzo, Mary Anne Smart, Kamalika Chaudhuri, and James Zou. Approxi­
+mate data deletion from machine learning models. In Arindam Banerjee and Kenji 
+Fukumizu, editors, The 24th International Conference on Artificial Intelligence and 
+Statistics, AISTATS 2021, April 13-15, 2021, Virtual Event, volume 130 of Proceed­
+ings of Machine Learning Research, pages 2008–2016. PMLR, 2021. URL: http: 
+//proceedings.mlr.press/v130/izzo21a.html, doi:10.48550/arXiv.2002.10077. 
+[176] Shahin Jabbari, Han-Ching Ou, Himabindu Lakkaraju, and Milind Tambe. An empiri­
+cal study of the trade-offs between interpretability and fairness. In ICML Workshop 
+on Human Interpretability in Machine Learning, International Conference on Ma­
+chine Learning (ICML), 2020. URL: https://teamcore.seas.harvard.edu/files/team 
+78
+
+[[PAGE 92]]
+
+NIST AI 100-2e2025 
+March 2025 
+core/files/2020_jabbari_paper_32.pdf. 
+[177] Matthew Jagielski, Nicholas Carlini, David Berthelot, Alex Kurakin, and Nicolas Pa­
+pernot. High accuracy and high fidelity extraction of neural networks. In Proceedings 
+of the 29th USENIX Conference on Security Symposium, SEC’20, USA, 2020. USENIX 
+Association. URL: https://arxiv.org/abs/1909.01838, doi:10.48550/arXiv.190 
+9.01838. 
+[178] Matthew Jagielski, Michael Kearns, Jieming Mao, Alina Oprea, Aaron Roth, 
+Saeed Sharifi Malvajerdi, and Jonathan Ullman. Differentially private fair learning. 
+In Kamalika Chaudhuri and Ruslan Salakhutdinov, editors, Proceedings of the 36th 
+International Conference on Machine Learning, Proceedings of Machine Learning 
+Research, pages 3000–3008. PMLR, 2019. URL: https://arxiv.org/abs/1812.02696, 
+doi:10.48550/arXiv.1812.02696. 
+[179] Matthew Jagielski, Alina Oprea, Battista Biggio, Chang Liu, Cristina Nita-Rotaru, and 
+Bo Li. Manipulating machine learning: Poisoning attacks and countermeasures for 
+regression learning. In IEEE Symposium on Security and Privacy (S&P), pages 19–35, 
+2018. URL: https://arxiv.org/abs/1804.00308, doi:10.48550/arXiv.1804.0030 
+8. 
+[180] Matthew Jagielski, Giorgio Severi, Niklas Pousette Harger, and Alina Oprea. Subpop­
+ulation data poisoning attacks. In Proceedings of the ACM Conference on Computer 
+and Communications Security, CCS, 2021. URL: https://arxiv.org/abs/2006.14026, 
+doi:10.48550/arXiv.2006.14026. 
+[181] Matthew Jagielski, Jonathan Ullman, and Alina Oprea. Auditing differentially private 
+machine learning: How private is private SGD? In Advances in Neural Information 
+Processing Systems, volume 33, pages 22205–22216, 2020. URL: https://proceedi 
+ngs.neurips.cc/paper/2020/file/fc4ddc15f9f4b4b06ef7844d6bb53abf-Paper.pdf, 
+doi:10.48550/arXiv.2006.07709. 
+[182] Neel Jain, Avi Schwarzschild, Yuxin Wen, Gowthami Somepalli, John Kirchenbauer, 
+Ping yeh Chiang, Micah Goldblum, Aniruddha Saha, Jonas Geiping, and Tom Gold­
+stein. Baseline defenses for adversarial attacks against aligned language mod­
+els, 2023. URL: https://arxiv.org/abs/2309.00614, arXiv:2309.00614, 
+doi:10.48550/arXiv.2309.00614. 
+[183] Bargav Jayaraman and David Evans. Evaluating differentially private machine learn­
+ing in practice. In Proceedings of the 28th USENIX Conference on Security Sym­
+posium, SEC’19, page 1895–1912, USA, 2019. USENIX Association. URL: https: 
+//arxiv.org/abs/1902.08874, doi:10.48550/arXiv.1902.08874. 
+[184] Bargav Jayaraman and David Evans. Are attribute inference attacks just imputation? 
+In Proceedings of the 2022 ACM SIGSAC Conference on Computer and Communica­
+tions Security, CCS ’22, page 1569–1582, New York, NY, USA, 2022. Association for 
+Computing Machinery. doi:10.1145/3548606.3560663. 
+[185] Robin Jia and Percy Liang. Adversarial examples for evaluating reading comprehen­
+sion systems. In Proceedings of the 2017 Conference on Empirical Methods in Nat­
+ural Language Processing, pages 2021–2031, Copenhagen, Denmark, September 
+79
+
+[[PAGE 93]]
+
+NIST AI 100-2e2025 
+March 2025 
+2017. Association for Computational Linguistics. URL: https://aclanthology.org/D 
+17-1215, doi:10.18653/v1/D17-1215. 
+[186] Fengqing Jiang, Zhangchen Xu, Luyao Niu, Zhen Xiang, Bhaskar Ramasubramanian, 
+Bo Li, and Radha Poovendran. Artprompt: Ascii art-based jailbreak attacks against 
+aligned llms, 2024. URL: https://arxiv.org/abs/2402.11753, arXiv:2402.11753, 
+doi:10.48550/arXiv.2402.11753. 
+[187] Pengfei Jing, Qiyi Tang, Yuefeng Du, Lei Xue, Xiapu Luo, Ting Wang, Sen Nie, and 
+Shi Wu. Too good to be safe: Tricking lane detection in autonomous driving with 
+crafted perturbations. In 30th USENIX Security Symposium (USENIX Security 21), 
+pages 3237–3254. USENIX Association, August 2021. URL: https://www.usenix.org 
+/conference/usenixsecurity21/presentation/jing. 
+[188] Nikola Jovanovic, Robin Staab, and Martin Vechev. Watermark Stealing in Large 
+Language Models. In Proceedings of the 41-st International Conference on Machine 
+Learning, PMLR 235, June 2024. URL: https://files.sri.inf.ethz.ch/website/papers/j 
+ovanovic2024watermarkstealing.pdf, doi:10.48550/arXiv.2402.19361. 
+[189] Peter Kairouz, Brendan Mcmahan, Shuang Song, Om Thakkar, Abhradeep Thakurta, 
+and Zheng Xu. Practical and private (deep) learning without sampling or shuffling. 
+In Marina Meila and Tong Zhang, editors, Proceedings of the 38th International Con­
+ference on Machine Learning, volume 139 of Proceedings of Machine Learning Re­
+search, pages 5213–5225. PMLR, 18–24 Jul 2021. URL: https://proceedings.mlr.pr 
+ess/v139/kairouz21b.html. 
+[190] Peter Kairouz, H. Brendan McMahan, Brendan Avent, Aurélien Bellet, Mehdi Bennis, 
+Arjun Nitin Bhagoji, Kallista Bonawitz, Zachary Charles, Graham Cormode, Rachel 
+Cummings, Rafael G. L. D’Oliveira, Hubert Eichner, Salim El Rouayheb, David Evans, 
+Josh Gardner, Zachary Garrett, Adrià Gascón, Badih Ghazi, Phillip B. Gibbons, Marco 
+Gruteser, Zaid Harchaoui, Chaoyang He, Lie He, Zhouyuan Huo, Ben Hutchinson, 
+Justin Hsu, Martin Jaggi, Tara Javidi, Gauri Joshi, Mikhail Khodak, Jakub Konečný, 
+Aleksandra Korolova, Farinaz Koushanfar, Sanmi Koyejo, Tancrède Lepoint, Yang Liu, 
+Prateek Mittal, Mehryar Mohri, Richard Nock, Ayfer Özgür, Rasmus Pagh, Mariana 
+Raykova, Hang Qi, Daniel Ramage, Ramesh Raskar, Dawn Song, Weikang Song, Se­
+bastian U. Stich, Ziteng Sun, Ananda Theertha Suresh, Florian Tramèr, Praneeth 
+Vepakomma, Jianyu Wang, Li Xiong, Zheng Xu, Qiang Yang, Felix X. Yu, Han Yu, 
+and Sen Zhao. Advances and open problems in federated learning, 2019. URL: 
+https://arxiv.org/abs/1912.04977, doi:10.48550/ARXIV.1912.04977. 
+[191] Guy Katz, Clark Barrett, David L. Dill, Kyle Julian, and Mykel J. Kochenderfer. Reluplex: 
+An efficient SMT solver for verifying deep neural networks. In Rupak Majumdar and 
+Viktor Kunčak, editors, Computer Aided Verification, pages 97–117, Cham, 2017. 
+Springer International Publishing. URL: https://arxiv.org/abs/1702.01135, doi: 
+10.48550/arXiv.1702.01135. 
+[192] Michael Kearns and Ming Li. Learning in the presence of malicious errors. In Pro­
+ceedings of the Twentieth Annual ACM Symposium on Theory of Computing, STOC 
+’88, page 267–280, New York, NY, USA, 1988. Association for Computing Machinery. 
+80
+
+[[PAGE 94]]
+
+NIST AI 100-2e2025 
+March 2025 
+doi:10.1145/62212.62238. 
+[193] Alaa Khaddaj, Guillaume Leclerc, Aleksandar Makelov, Kristian Georgiev, Hadi 
+Salman, Andrew Ilyas, and Aleksander Madry. Rethinking backdoor attacks. In An­
+dreas Krause, Emma Brunskill, Kyunghyun Cho, Barbara Engelhardt, Sivan Sabato, 
+and Jonathan Scarlett, editors, Proceedings of the 40th International Conference on 
+Machine Learning, volume 202 of Proceedings of Machine Learning Research, pages 
+16216–16236. PMLR, 23–29 Jul 2023. URL: https://proceedings.mlr.press/v202/k 
+haddaj23a.html, doi:10.48550/arXiv.2307.10163. 
+[194] John Kirchenbauer, Jonas Geiping, Yuxin Wen, Jonathan Katz, Ian Miers, and Tom 
+Goldstein. A watermark for large language models, 2023. URL: https://arxiv.org/ab 
+s/2301.10226, arXiv:2301.10226, doi:10.48550/arXiv.2301.10226. 
+[195] Marius Kloft and Pavel Laskov. Security analysis of online centroid anomaly de­
+tection. Journal of Machine Learning Research, 13(118):3681–3724, 2012. URL: 
+http://jmlr.org/papers/v13/kloft12b.html. 
+[196] Pang Wei Koh and Percy Liang. Understanding black-box predictions via influence 
+functions. In Proceedings of the 34th International Conference on Machine Learning-
+Volume 70, pages 1885–1894. JMLR. org, 2017. URL: https://arxiv.org/abs/1703.0 
+4730, doi:10.48550/arXiv.1703.04730. 
+[197] Tomasz Korbak, Kejian Shi, Angelica Chen, Rasika Bhalerao, Christopher L. Buckley, 
+Jason Phang, Samuel R. Bowman, and Ethan Perez. Pretraining language models 
+with human preferences, 2023. URL: https://arxiv.org/abs/2302.08582, arXiv: 
+2302.08582, doi:10.48550/arXiv.2302.08582. 
+[198] Moshe Kravchik, Battista Biggio, and Asaf Shabtai. Poisoning attacks on cyber attack 
+detectors for industrial control systems. In Proceedings of the 36th Annual ACM 
+Symposium on Applied Computing, SAC ’21, page 116–125, New York, NY, USA, 2021. 
+Association for Computing Machinery. doi:10.1145/3412841.3441892. 
+[199] Ram Shankar Siva Kumar, Magnus Nyström, John Lambert, Andrew Marshall, Mario 
+Goertzel, Andi Comissoneru, Matt Swann, and Sharon Xia. Adversarial machine 
+learning – industry perspectives. https://arxiv.org/abs/2002.05646, 2020. 
+doi:10.48550/ARXIV.2002.05646. 
+[200] Alexey Kurakin, Ian Goodfellow, and Samy Bengio. Adversarial examples in the phys­
+ical world. https://arxiv.org/abs/1607.02533, 2016. doi:10.48550/ARXIV.160 
+7.02533. 
+[201] Keita Kurita and Paul Michel amd Graham Neubig. Weight poisoning attacks on pre­
+trained models, 2020. URL: https://arxiv.org/abs/2004.06660, arXiv:2004.066 
+60, doi:10.48550/arXiv.2004.06660. 
+[202] E. La Malfa and M. Kwiatkowska. The king is naked: On the notion of robustness for 
+natural language processing. In Proceedings of the Thirty-Sixth AAAI Conference on 
+Artificial Intelligence, volume 10, page 11047–57. Association for the Advancement 
+of Artificial Intelligence, 2022. URL: https://arxiv.org/abs/2112.07605, doi: 
+10.48550/arXiv.2112.07605. 
+[203] Ricky Laishram and Vir Virander Phoha. Curie: A method for protecting SVM classi­
+81
+
+[[PAGE 95]]
+
+NIST AI 100-2e2025 
+March 2025 
+fier from poisoning attack. CoRR, abs/1606.01584, 2016. URL: http://arxiv.org/ab 
+s/1606.01584, arXiv:1606.01584, doi:10.48550/arXiv.1606.01584. 
+[204] Lakera. Guard, 2023. URL: https://www.lakera.ai/. 
+[205] Harry Langford, Ilia Shumailov, Yiren Zhao, Robert D. Mullins, and Nicolas Papernot. 
+Architectural neural backdoors from first principles. CoRR, abs/2402.06957, 2024. 
+URL: https://doi.org/10.48550/arXiv.2402.06957, arXiv:2402.06957, doi: 
+10.48550/ARXIV.2402.06957. 
+[206] Learn Prompting. Defensive measures, 2023. URL: https://learnprompting.org/doc 
+s/category/-defensive-measures. 
+[207] Mathias Lécuyer, Vaggelis Atlidakis, Roxana Geambasu, Daniel Hsu, and Suman Jana. 
+Certified robustness to adversarial examples with differential privacy. In 2019 IEEE 
+Symposium on Security and Privacy, SP 2019, San Francisco, CA, USA, May 19-23, 
+2019, pages 656–672. IEEE, 2019. doi:10.1109/SP.2019.00044. 
+[208] Klas Leino and Matt Fredrikson. Stolen memories: Leveraging model memorization 
+for calibrated white-box membership inference. In Proceedings of the 29th USENIX 
+Conference on Security Symposium, SEC’20, USA, 2020. USENIX Association. URL: 
+https://arxiv.org/abs/1906.11798, doi:10.48550/arXiv.1906.11798. 
+[209] Alexander Levine and Soheil Feizi. Deep partition aggregation: Provable defenses 
+against general poisoning attacks. In International Conference on Learning Rep­
+resentations, 2021. URL: https://openreview.net/forum?id=YUGG2tFuPM, 
+doi:10.48550/arXiv.2006.14768. 
+[210] Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, 
+Naman Goyal, Heinrich Küttler, Mike Lewis, Wen tau Yih, Tim Rocktäschel, Sebastian 
+Riedel, and Douwe Kiela. Retrieval-augmented generation for knowledge-intensive 
+nlp tasks, 2021. arXiv:2005.11401. 
+[211] Linyi Li, Tao Xie, and Bo Li. Sok: Certified robustness for deep neural networks. In 
+44th IEEE Symposium on Security and Privacy, SP 2023, San Francisco, CA, USA, 22­
+26 May 2023. IEEE, 2023. URL: https://arxiv.org/abs/2009.04131, doi:10.48550 
+/arXiv.2009.04131. 
+[212] Nathaniel Li, Alexander Pan, Anjali Gopal, Summer Yue, Daniel Berrios, Alice Gatti, 
+Justin D. Li, Ann-Kathrin Dombrowski, Shashwat Goel, Long Phan, Gabriel Mukobi, 
+Nathan Helm-Burger, Rassin Lababidi, Lennart Justen, Andrew B. Liu, Michael Chen, 
+Isabelle Barrass, Oliver Zhang, Xiaoyuan Zhu, Rishub Tamirisa, Bhrugu Bharathi, 
+Adam Khoja, Zhenqi Zhao, Ariel Herbert-Voss, Cort B. Breuer, Samuel Marks, Oam 
+Patel, Andy Zou, Mantas Mazeika, Zifan Wang, Palash Oswal, Weiran Lin, Adam A. 
+Hunt, Justin Tienken-Harder, Kevin Y. Shih, Kemper Talley, John Guan, Russell Ka­
+plan, Ian Steneker, David Campbell, Brad Jokubaitis, Alex Levinson, Jean Wang, 
+William Qian, Kallol Krishna Karmakar, Steven Basart, Stephen Fitz, Mindy Levine, 
+Ponnurangam Kumaraguru, Uday Tupakula, Vijay Varadharajan, Ruoyu Wang, Yan 
+Shoshitaishvili, Jimmy Ba, Kevin M. Esvelt, Alexandr Wang, and Dan Hendrycks. 
+The wmdp benchmark: Measuring and reducing malicious use with unlearning, 
+2024. URL: https://arxiv.org/abs/2403.03218, arXiv:2403.03218, doi: 
+82
+
+[[PAGE 96]]
+
+NIST AI 100-2e2025 
+March 2025 
+10.48550/arXiv.2403.03218. 
+[213] Shaofeng Li, Hui Liu, Tian Dong, Benjamin Zi Hao Zhao, Minhui Xue, Haojin Zhu, 
+and Jialiang Lu. Hidden backdoors in human-centric language models. In Yongdae 
+Kim, Jong Kim, Giovanni Vigna, and Elaine Shi, editors, CCS ’21: 2021 ACM SIGSAC 
+Conference on Computer and Communications Security, Virtual Event, Republic of 
+Korea, November 15 - 19, 2021, pages 3123–3140. ACM, 2021. doi:10.1145/34 
+60120.3484576. 
+[214] Shaofeng Li, Minhui Xue, Benjamin Zi Hao Zhao, Haojin Zhu, and Xinpeng Zhang. In­
+visible backdoor attacks on deep neural networks via steganography and regulariza­
+tion. IEEE Transactions on Dependable and Secure Computing, 18:2088–2105, 2021. 
+URL: https://arxiv.org/abs/1909.02742, doi:10.48550/arXiv.1909.02742. 
+[215] Shasha Li, Ajaya Neupane, Sujoy Paul, Chengyu Song, Srikanth V. Krishnamurthy, 
+Amit K. Roy-Chowdhury, and Ananthram Swami. Adversarial perturbations against 
+real-time video classification systems. CoRR, abs/1807.00458, 2018. URL: http://ar 
+xiv.org/abs/1807.00458, arXiv:1807.00458, doi:10.14722/ndss.2019.23202. 
+[216] Ji Lin, Chuang Gan, and Song Han. Defensive quantization: When efficiency meets 
+robustness. ArXiv, abs/1904.08444, 2019. URL: https://api.semanticscholar.org/ 
+CorpusID:53502621, doi:10.48550/arXiv.1904.08444. 
+[217] Kang Liu, Brendan Dolan-Gavitt, and Siddharth Garg. Fine-pruning: Defending 
+against backdooring attacks on deep neural networks. In Michael Bailey, Sotiris 
+Ioannidis, Manolis Stamatogiannakis, and Thorsten Holz, editors, Research in At­
+tacks, Intrusions, and Defenses - 21st International Symposium, RAID 2018, Proceed­
+ings, Lecture Notes in Computer Science, pages 273–294. Springer Verlag, 2018. 
+URL: https://link.springer.com/chapter/10.1007/978-3-030-00470-5_13, 
+doi:10.1007/978-3-030-00470-5_13. 
+[218] Yanpei Liu, Xinyun Chen, Chang Liu, and Dawn Song. Delving into transferable ad­
+versarial examples and black-box attacks. In International Conference on Learn­
+ing Representations, 2017. URL: https://openreview.net/forum?id=Sys6GJqxl, 
+doi:10.48550/arXiv.1611.02770. 
+[219] Yi Liu, Gelei Deng, Yuekang Li, Kailong Wang, Tianwei Zhang, Yepang Liu, Haoyu 
+Wang, Yan Zheng, and Yang Liu. Prompt injection attack against LLM-integrated 
+applications. arXiv preprint arXiv:2306.05499, 2023. URL: https://arxiv.org/abs/23 
+06.05499, doi:10.48550/arXiv.2306.05499. 
+[220] Yi Liu, Gelei Deng, Zhengzi Xu, Yuekang Li, Yaowen Zheng, Ying Zhang, Lida Zhao, 
+Tianwei Zhang, and Yang Liu. Jailbreaking ChatGPT via prompt engineering: An em­
+pirical study. arXiv preprint arXiv:2305.13860, 2023. URL: https://arxiv.org/abs/23 
+05.13860, doi:10.48550/arXiv.2305.13860. 
+[221] Yingqi Liu, Wen-Chuan Lee, Guanhong Tao, Shiqing Ma, Yousra Aafer, and Xiangyu 
+Zhang. ABS: Scanning neural networks for back-doors by artificial brain stimulation. 
+In Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communica­
+tions Security, CCS ’19, page 1265–1282, New York, NY, USA, 2019. Association for 
+Computing Machinery. doi:10.1145/3319535.3363216. 
+83
+
+[[PAGE 97]]
+
+NIST AI 100-2e2025 
+March 2025 
+[222] Yingqi Liu, Shiqing Ma, Yousra Aafer, Wen-Chuan Lee, Juan Zhai, Weihang Wang, and 
+Xiangyu Zhang. Trojaning attack on neural networks. In NDSS. The Internet Society, 
+2018. URL: http://dblp.uni-trier.de/db/conf/ndss/ndss2018.html#LiuMALZW018. 
+[223] Yunfei Liu, Xingjun Ma, James Bailey, and Feng Lu. Reflection backdoor: A natu­
+ral backdoor attack on deep neural networks. In Andrea Vedaldi, Horst Bischof, 
+Thomas Brox, and Jan-Michael Frahm, editors, Computer Vision – ECCV 2020, pages 
+182–199, Cham, 2020. Springer International Publishing. URL: https://arxiv.org/ab 
+s/2007.02343, doi:10.48550/arXiv.2007.02343. 
+[224] Shayne Longpre, Gregory Yauney, Emily Reif, Katherine Lee, Adam Roberts, Barret 
+Zoph, Denny Zhou, Jason Wei, Kevin Robinson, David Mimno, and Daphne Ippolito. 
+A pretrainer’s guide to training data: Measuring the effects of data age, domain 
+coverage, quality, and toxicity, 2023. URL: https://arxiv.org/abs/2305.13169, 
+arXiv:2305.13169, doi:10.48550/arXiv.2305.13169. 
+[225] Martin Bertran Lopez, Shuai Tang, Michael Kearns, Jamie Morgenstern, Aaron Roth, 
+and Zhiwei Steven Wu. Scalable membership inference attacks via quantile regres­
+sion. In NeurIPS 2023, 2023. URL: https://www.amazon.science/publications/scal 
+able-membership-inference-attacks-via-quantile-regression. 
+[226] Daniel Lowd and Christopher Meek. Adversarial learning. In Proceedings of the 
+Eleventh ACM SIGKDD International Conference on Knowledge Discovery in Data 
+Mining, KDD ’05, page 641–647, New York, NY, USA, 2005. Association for Com­
+puting Machinery. doi:10.1145/1081870.1081950. 
+[227] Jiajun Lu, Hussein Sibai, Evan Fabry, and David Forsyth. No need to worry about 
+adversarial examples in object detection in autonomous vehicles, 2017. URL: https: 
+//arxiv.org/abs/1707.03501, arXiv:1707.03501, doi:10.48550/arXiv.1707. 
+03501. 
+[228] Yiwei Lu, Gautam Kamath, and Yaoliang Yu. Indiscriminate data poisoning attacks 
+on neural networks. https://arxiv.org/abs/2204.09092, 2022. doi:10.48550/ARX 
+IV.2204.09092. 
+[229] Nils Lukas, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, and Santi­
+ago Zanella-Béguelin. Analyzing leakage of personally identifiable information in 
+language models. In 2023 IEEE Symposium on Security and Privacy (SP), pages 
+346–363. IEEE Computer Society, 2023. URL: https://arxiv.org/abs/2302.00539, 
+doi:10.48550/arXiv.2302.00539. 
+[230] Yuzhe Ma, Xiaojin Zhu, and Justin Hsu. Data poisoning against differentially-private 
+learners: Attacks and defenses. In In Proceedings of the 28th International Joint 
+Conference on Artificial Intelligence (IJCAI), 2019. 
+[231] Pooria Madani and Natalija Vlajic. Robustness of deep autoencoder in intrusion 
+detection under adversarial contamination. In HoTSoS ’18: Proceedings of the 5th 
+Annual Symposium and Bootcamp on Hot Topics in the Science of Security, pages 
+1–8, 04 2018. doi:10.1145/3190619.3190637. 
+[232] Aleksander Madry, Aleksandar Makelov, Ludwig Schmidt, Dimitris Tsipras, and 
+Adrian Vladu. Towards deep learning models resistant to adversarial attacks. In 
+84
+
+[[PAGE 98]]
+
+NIST AI 100-2e2025 
+March 2025 
+6th International Conference on Learning Representations, ICLR 2018, Vancouver, 
+BC, Canada, April 30 - May 3, 2018, Conference Track Proceedings. OpenReview.net, 
+2018. URL: https://openreview.net/forum?id=rJzIBfZAb, doi:10.48550/arXiv.1 
+706.06083. 
+[233] Saeed Mahloujifar, Esha Ghosh, and Melissa Chase. Property inference from poi­
+soning. In 2022 IEEE Symposium on Security and Privacy (S&P), pages 1120–1137, 
+2022. URL: https://ieeexplore.ieee.org/document/9833623, doi:10.1109/SP46 
+214.2022.9833623. 
+[234] Pratyush Maini, Zhili Feng, Avi Schwarzschild, Zachary C. Lipton, and J. Zico Kolter. 
+TOFU: A task of fictitious unlearning for LLMs, 2024. URL: https://arxiv.org/abs/24 
+01.06121, arXiv:2401.06121, doi:10.48550/arXiv.2401.06121. 
+[235] Neal Mangaokar, Ashish Hooda, Jihye Choi, Shreyas Chandrashekaran, Kassem 
+Fawaz, Somesh Jha, and Atul Prakash. Prp: Propagating universal perturbations 
+to attack large language model guard-rails, 2024. URL: https://arxiv.org/abs/2402 
+.15911, arXiv:2402.15911, doi:10.48550/arXiv.2402.15911. 
+[236] James Manyika and Sissie Hsiao. An overview of Bard: an early experiment with 
+generative AI. https://ai.google/static/documents/google-about-bard.pdf, 
+February 2023. Google. 
+[237] Mantas Mazeika, Long Phan, Xuwang Yin, Andy Zou, Zifan Wang, Norman Mu, El-
+ham Sakhaee, Nathaniel Li, Steven Basart, Bo Li, David Forsyth, and Dan Hendrycks. 
+Harmbench: A standardized evaluation framework for automated red teaming and 
+robust refusal, 2024. URL: https://arxiv.org/abs/2402.04249, arXiv:2402.04249, 
+doi:10.48550/arXiv.2402.15911. 
+[238] Frank McSherry and Kunal Talwar. Mechanism design via differential privacy. In 
+IEEE Symposium on Foundations of Computer Science, FOCS ’07, pages 94–103, Las 
+Vegas, NV, USA, 2007. URL: https://ieeexplore.ieee.org/document/4389483, 
+doi:10.1109/FOCS.2007.66. 
+[239] Anay Mehrotra, Manolis Zampetakis, Paul Kassianik, Blaine Nelson, Hyrum Ander­
+son, Yaron Singer, and Amin Karbasi. Tree of attacks: Jailbreaking black-box LLMs 
+automatically. arXiv preprint arXiv:2312.02119, 2023. URL: https://arxiv.org/abs/ 
+2312.02119, doi:10.48550/arXiv.2312.02119. 
+[240] Luca Melis, Congzheng Song, Emiliano De Cristofaro, and Vitaly Shmatikov. Exploit­
+ing unintended feature leakage in collaborative learning. In 2019 IEEE Symposium 
+on Security and Privacy, SP 2019, San Francisco, CA, USA, May 19-23, 2019, pages 
+691–706. IEEE, 2019. doi:10.1109/SP.2019.00029. 
+[241] Melissa Heikkilä. This new data poisoning tool lets artists fight back against gener­
+ative AI. https://www.technologyreview.com/2023/10/23/1082189/data-poisoni 
+ng-artists-fight-generative-ai/, October 2023. MIT Technology Review. 
+[242] El Mahdi El Mhamdi, Sadegh Farhadkhani, Rachid Guerraoui, Arsany Guirguis, Lê-
+Nguyên Hoang, and Sébastien Rouault. Collaborative learning in the jungle (de­
+centralized, byzantine, heterogeneous, asynchronous and nonconvex learning). In 
+NeurIPS, 2021. URL: https://arxiv.org/abs/2008.00742, doi:10.48550/arXiv.2 
+85
+
+[[PAGE 99]]
+
+NIST AI 100-2e2025 
+March 2025 
+008.00742. 
+[243] El Mahdi El Mhamdi, Rachid Guerraoui, and Sébastien Rouault. The Hidden Vulner­
+ability of Distributed Learning in Byzantium. In ICML, 2018. URL: https://arxiv.org/ 
+abs/1802.07927, doi:10.48550/arXiv.1802.07927. 
+[244] El Mahdi El Mhamdi, Rachid Guerraoui, and Sébastien Rouault. Distributed mo­
+mentum for byzantine-resilient stochastic gradient descent. In ICLR, 2021. URL: 
+https://arxiv.org/abs/2003.00010, doi:10.48550/arXiv.2003.00010. 
+[245] Dang Minh, H. Xiang Wang, Y. Fen Li, and Tan N. Nguyen. You can’t have AI both 
+ways: Balancing health data privacy and access fairly. Artificial Intelligence Review 
+volume, 55:3503–3568, 2022. https://doi.org/10.1007/s10462-021-10088-y. 
+doi:10.3389/fgene.2022.929453. 
+[246] Ilya Mironov, Kunal Talwar, and Li Zhang. R\’enyi differential privacy of the sampled 
+gaussian mechanism. arXiv preprint arXiv:1908.10530, 2019. URL: https://arxiv.or 
+g/abs/1908.10530, doi:10.48550/arXiv.1908.10530. 
+[247] Margaret Mitchell, Giada Pistilli, Yacine Jernite, Ezinwanne Ozoani, Marissa Ger-
+chick, Nazneen Rajani, Sasha Luccioni, Irene Solaiman, Maraim Masoud, Somaieh 
+Nikpoor, Carlos Muñoz Ferrandis, Stas Bekman, Christopher Akiki, Danish Contrac­
+tor, David Lansky, Angelina McMillan-Major, Tristan Thrush, Suzana Ilić, Gérard 
+Dupont, Shayne Longpre, Manan Dey, Stella Biderman, Douwe Kiela, Emi Baylor, 
+Teven Le Scao, Aaron Gokaslan, Julien Launay, and Niklas Muennighoff. BigScience 
+Large Open-science Open-access Multilingual Language Model. https://huggingfac 
+e.co/bigscience/bloom, 2022. Hugging Face. 
+[248] MITRE. ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems, re­
+trieved December 2024. URL: https://atlas.mitre.org/. 
+[249] MITRE ATLAS. AML.M0001: Limit Model Artifact Release. https://atlas.mitre.org/ 
+mitigations/AML.M0001, 2023. Last Modified: 12 October 2023. 
+[250] MITRE ATLAS. AML.M0002: Passive ML Output Obfuscation. https://atlas.mitre.or 
+g/mitigations/AML.M0002, 2023. Last Modified: 12 October 2023. 
+[251] MITRE ATLAS. AML.M0004: Restrict Number of ML Model Queries. https://atlas. 
+mitre.org/mitigations/AML.M0004, 2023. Last Modified: 12 October 2023. 
+[252] MITRE ATLAS. AML.M0000: Limit Release of Public Information. https://atlas.mitr 
+e.org/mitigations/AML.M0000, 2024. Last Modified: 12 January 2024. 
+[253] Payman Mohassel and Yupeng Zhang. SecureML: A system for scalable privacy-
+preserving machine learning. In 2017 IEEE Symposium on Security and Privacy (SP), 
+pages 19–38, 2017. doi:10.1109/SP.2017.12. 
+[254] Seungyong Moon, Gaon An, and Hyun Oh Song. Parsimonious black-box adver­
+sarial attacks via efficient combinatorial optimization. In International Conference 
+on Machine Learning (ICML), 2019. URL: https://arxiv.org/abs/1905.06635, 
+doi:10.48550/arXiv.1905.06635. 
+[255] Olivia Moore. How Are Consumers Using Generative AI? Andreessen Horowitz 
+(a16z), 2023. URL: https://a16z.com/how-are-consumers-using-generative-ai/. 
+[256] Seyed-Mohsen Moosavi-Dezfooli, Alhussein Fawzi, Omar Fawzi, and Pascal Frossard. 
+86
+
+[[PAGE 100]]
+
+NIST AI 100-2e2025 
+March 2025 
+Universal adversarial perturbations. In Proceedings of the IEEE Conference on Com­
+puter Vision and Pattern Recognition (CVPR), July 2017. URL: https://arxiv.org/abs/ 
+1610.08401, doi:10.48550/arXiv.1610.08401. 
+[257] Seyed-Mohsen Moosavi-Dezfooli, Alhussein Fawzi, and Pascal Frossard. DeepFool: 
+A simple and accurate method to fool deep neural networks. https://arxiv.org/ab 
+s/1511.04599, 2015. doi:10.48550/ARXIV.1511.04599. 
+[258] Ghulam Muhammad, Fatima Alshehri, Fakhri Karray, Abdulmotaleb El Saddik, Man-
+sour Alsulaiman, and Tiago H. Falk. A comprehensive survey on multimodal medical 
+signals fusion for smart healthcare systems. Information Fusion, 76:355–375, 2021. 
+URL: https://www.sciencedirect.com/science/article/pii/S1566253521001330, 
+doi:10.1016/j.inffus.2021.06.007. 
+[259] Sasi Kumar Murakonda and Reza Shokri. ML Privacy Meter: Aiding regulatory com­
+pliance by quantifying the privacy risks of machine learning, 2020. URL: https: 
+//arxiv.org/abs/2007.09339, doi:10.48550/ARXIV.2007.09339. 
+[260] Luis Muñoz-González, Battista Biggio, Ambra Demontis, Andrea Paudice, Vasin Won­
+grassamee, Emil C. Lupu, and Fabio Roli. Towards poisoning of deep learning algo­
+rithms with back-gradient optimization. In Proceedings of the 10th ACM Workshop 
+on Artificial Intelligence and Security, AISec ’17, 2017. URL: https://arxiv.org/abs/ 
+1708.08689, doi:10.48550/arXiv.1708.08689. 
+[261] Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, 
+Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, Xu Jiang, Karl 
+Cobbe, Tyna Eloundou, Gretchen Krueger, Kevin Button, Matthew Knight, Benjamin 
+Chess, and John Schulman. Webgpt: Browser-assisted question-answering with hu­
+man feedback, 2022. URL: https://arxiv.org/abs/2112.09332, arXiv:2112.09332, 
+doi:10.48550/arXiv.2112.09332. 
+[262] Nina Narodytska and Shiva Kasiviswanathan. Simple black-box adversarial attacks 
+on deep neural networks. In 2017 IEEE Conference on Computer Vision and Pattern 
+Recognition Workshops (CVPRW), pages 1310–1318, 2017. URL: https://ieeexplore 
+.ieee.org/document/8014906, doi:10.1109/CVPRW.2017.172. 
+[263] Milad Nasr, Jamie Hayes, Thomas Steinke, Borja Balle, Florian Tramèr, Matthew 
+Jagielski, Nicholas Carlini, and Andreas Terzis. Tight auditing of differentially pri­
+vate machine learning. In Joseph A. Calandrino and Carmela Troncoso, editors, 32nd 
+USENIX Security Symposium, USENIX Security 2023, Anaheim, CA, USA, August 9-11, 
+2023, pages 1631–1648. USENIX Association, 2023. URL: https://www.usenix.org 
+/conference/usenixsecurity23/presentation/nasr, doi:10.48550/arXiv.2302. 
+07956. 
+[264] Milad Nasr, Reza Shokri, and Amir Houmansadr. Comprehensive privacy analysis 
+of deep learning: Passive and active white-box inference attacks against centralized 
+and federated learning. In IEEE Symposium on Security and Privacy, pages 739–753. 
+IEEE, 2019. URL: https://arxiv.org/abs/1812.00910, doi:10.1109/SP.2019.0006 
+5. 
+[265] Milad Nasr, Shuang Song, Abhradeep Thakurta, Nicolas Papernot, and Nicholas 
+87
+
+[[PAGE 101]]
+
+NIST AI 100-2e2025 
+March 2025 
+Carlini. Adversary instantiation: Lower bounds for differentially private machine 
+learning. In IEEE Symposium on Security & Privacy, IEEE S&P ’21, 2021. https: 
+//arxiv.org/abs/2101.04535. doi:10.48550/arXiv.2101.04535. 
+[266] National Cyber Security Centre. Machine learning principles. Technical report, Na­
+tional Cyber Security Centre, United Kingdom, 2024. Accessed: July 18, 2024. URL: 
+https://www.ncsc.gov.uk/collection/machine-learning-principles. 
+[267] National Security Commission on Artificial Intelligence. Final report. https://www. 
+nscai.gov/2021-final-report/, 2021. doi:10.48550/ARXIV.2006.03463. 
+[268] Seth Neel, Aaron Roth, and Saeed Sharifi-Malvajerdi. Descent-to-delete: Gradient-
+based methods for machine unlearning. In Vitaly Feldman, Katrina Ligett, and Sivan 
+Sabato, editors, Proceedings of the 32nd International Conference on Algorithmic 
+Learning Theory, volume 132 of Proceedings of Machine Learning Research, pages 
+931–962. PMLR, 16–19 Mar 2021. URL: https://proceedings.mlr.press/v132/neel2 
+1a.html, doi:10.48550/arXiv.2007.02923. 
+[269] Blaine Nelson, Marco Barreno, Fuching Jack Chi, Anthony D. Joseph, Benjamin I.P. 
+Rubinstein, Udam Saini, Charles Sutton, and Kai Xia. Exploiting machine learning 
+to subvert your spam filter. In First USENIX Workshop on Large-Scale Exploits and 
+Emergent Threats (LEET 08), San Francisco, CA, April 2008. USENIX Association. URL: 
+https://www.usenix.org/conference/leet-08/exploiting-machine-learning-subvert 
+-your-spam-filter. 
+[270] J. Newsome, B. Karp, and D. Song. Polygraph: Automatically generating signatures 
+for polymorphic worms. In 2005 IEEE Symposium on Security and Privacy (S&P), 
+pages 226–241, 2005. URL: https://ieeexplore.ieee.org/document/1425070, 
+doi:10.1109/SP.2005.15. 
+[271] Thien Duc Nguyen, Phillip Rieger, Huili Chen, Hossein Yalame, Helen Möllering, 
+Hossein Fereidooni, Samuel Marchal, Markus Miettinen, Azalia Mirhoseini, Shaza 
+Zeitouni, Farinaz Koushanfar, Ahmad-Reza Sadeghi, and Thomas Schneider. FLAME: 
+Taming backdoors in federated learning. 
+In 31st USENIX Security Symposium 
+(USENIX Security 22), pages 1415–1432, Boston, MA, August 2022. USENIX Asso­
+ciation. URL: https://www.usenix.org/conference/usenixsecurity22/presentation/ 
+nguyen. 
+[272] Nisos. Building Trustworthy AI: Contending with Data Poisoning, retrieved Decem­
+ber 2024. URL: https://www.nisos.com/research/building-trustworthy-ai/. 
+[273] NIST. Artificial Intelligence Risk Management Framework: Generative Artificial In­
+telligence Profile. https://airc.nist.gov/docs/NIST.AI.600-1.GenAI-Profile.ipd.pdf, 
+2024. NIST AI Publication (NIST AI) NIST AI 600-1 Initial Public Draft, National Insti­
+tute of Standards and Technology, Gaitherburg, MD. doi:10.6028/NIST.AI.60 
+0-1. 
+[274] National Institute of Standards and Technology. Artificial Intelligence Risk Manage­
+ment Framework (AI RMF 1.0). https://doi.org/10.6028/NIST.AI.100-1, 2023. 
+Online. 
+[275] National Institute of Standards and Technology. Managing misuse risk for dual-use 
+88
+
+[[PAGE 102]]
+
+NIST AI 100-2e2025 
+March 2025 
+foundation models. https://doi.org/10.6028/NIST.AI.800-1.ipd, 2024. Online. 
+[276] Parmy Olson. Faces are the next target for fraudsters, retrieved December 2024. 
+URL: https://www.wsj.com/articles/faces-are-the-next-target-for-fraudsters-116 
+25662828. 
+[277] OpenAI. GPT-4 technical report. arXiv preprint arXiv:2303.08774, 2023. 
+[278] OpenAI. Assistants api overview, 2024. Accessed: 2024-08-18. URL: https://platfo 
+rm.openai.com/docs/assistants/overview. 
+[279] OpenAI. GPT-4o System Card. Online: https://cdn.openai.com/gpt-4o-system-car 
+d.pdf, August 2024. 
+[280] Tribhuvanesh Orekondy, Bernt Schiele, and Mario Fritz. Knockoff nets: Stealing func­
+tionality of black-box models. In 2019 IEEE/CVF Conference on Computer Vision and 
+Pattern Recognition (CVPR), pages 4949–4958, 2019. URL: https://ieeexplore.ieee. 
+org/document/8953839, doi:10.1109/CVPR.2019.00509. 
+[281] Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela 
+Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Gray, John Schul­
+man, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Pe­
+ter Welinder, Paul Christiano, Jan Leike, and Ryan Lowe. Training language mod­
+els to follow instructions with human feedback. In Alice H. Oh, Alekh Agarwal, 
+Danielle Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Pro­
+cessing Systems, 2022. URL: https://openreview.net/forum?id=TG8KACxEON, 
+doi:10.48550/arXiv.2203.02155. 
+[282] Nicolas Papernot, Patrick McDaniel, and Ian Goodfellow. Transferability in machine 
+learning: from phenomena to black-box attacks using adversarial samples. https: 
+//arxiv.org/abs/1605.07277, 2016. doi:10.48550/ARXIV.1605.07277. 
+[283] Nicolas Papernot, Patrick McDaniel, Ian Goodfellow, Somesh Jha, Z. Berkay Celik, 
+and Ananthram Swami. Practical black-box attacks against machine learning. In 
+Proceedings of the 2017 ACM on Asia Conference on Computer and Communica­
+tions Security, ASIA CCS ’17, page 506–519, New York, NY, USA, 2017. Association 
+for Computing Machinery. doi:10.1145/3052973.3053009. 
+[284] Nicolas Papernot, Patrick McDaniel, Xi Wu, Somesh Jha, and Ananthram Swami. Dis­
+tillation as a defense to adversarial perturbations against deep neural networks. In 
+2016 IEEE Symposium on Security and Privacy (S&P), pages 582–597, 2016. URL: 
+https://ieeexplore.ieee.org/document/7546524, doi:10.1109/SP.2016.41. 
+[285] V. Pareto. Manuale di Economia Politica. Società Editrice Libraria, Milan, 1906. 
+[286] V. Pareto. Manual of Political Economy. Augustus M. Kelley Publishers, New York, 
+1971. URL: https://www.loc.gov/item/05022672/. 
+[287] Dario Pasquini, Martin Strohmeier, and Carmela Troncoso. Neural Exec: Learning 
+(and learning from) execution triggers for prompt injection attacks, 2024. URL: https: 
+//arxiv.org/abs/2403.03792, arXiv:2403.03792, doi:10.48550/arXiv.2403. 
+03792. 
+[288] Arpita Patra, Thomas Schneider, Ajith Suresh, and Hossein Yalame. ABY2.0: Im­
+proved Mixed-Protocol secure Two-Party computation. In 30th USENIX Security 
+89
+
+[[PAGE 103]]
+
+NIST AI 100-2e2025 
+March 2025 
+Symposium (USENIX Security 21), pages 2165–2182. USENIX Association, August 
+2021. URL: https://www.usenix.org/conference/usenixsecurity21/presentat 
+ion/patra. 
+[289] Andrea Paudice, Luis Muñoz-González, and Emil C. Lupu. Label sanitization against 
+label flipping poisoning attacks. In Carlos Alzate, Anna Monreale, Haytham As­
+sem, Albert Bifet, Teodora Sandra Buda, Bora Caglayan, Brett Drury, Eva García-
+Martín, Ricard Gavaldà, Stefan Kramer, Niklas Lavesson, Michael Madden, Ian 
+Molloy, Maria-Irina Nicolae, and Mathieu Sinn, editors, Nemesis/UrbReas/So-
+Good/IWAISe/GDM@PKDD/ECML, volume 11329 of Lecture Notes in Computer Sci­
+ence, pages 5–15. Springer, 2018. URL: http://dblp.uni-trier.de/db/conf/pkdd/nem 
+esis2018.html#PaudiceML18. 
+[290] Hammond Pearce, Baleegh Ahmad, Benjamin Tan, Brendan Dolan-Gavitt, and 
+Ramesh Karri. Asleep at the keyboard? assessing the security of github copilot’s 
+code contributions, 2021. URL: https://arxiv.org/abs/2108.09293, arXiv: 
+2108.09293, doi:10.48550/arXiv.2108.09293. 
+[291] R. Perdisci, D. Dagon, Wenke Lee, P. Fogla, and M. Sharif. Misleading worm signature 
+generators using deliberate noise injection. In 2006 IEEE Symposium on Security and 
+Privacy (S&P’06), Berkeley/Oakland, CA, 2006. IEEE. URL: http://ieeexplore.ieee.or 
+g/document/1623998/, doi:10.1109/SP.2006.26. 
+[292] Ethan Perez, Saffron Huang, Francis Song, Trevor Cai, Roman Ring, John Aslanides, 
+Amelia Glaese, Nat McAleese, and Geoffrey Irving. Red teaming language models 
+with language models. arXiv preprint arXiv:2202.03286, 2022. URL: https://arxiv. 
+org/abs/2202.03286, doi:10.48550/arXiv.2202.03286. 
+[293] Neehar Peri, Neal Gupta, W. Ronny Huang, Liam Fowl, Chen Zhu, Soheil Feizi, Tom 
+Goldstein, and John P. Dickerson. Deep k-nn defense against clean-label data poison­
+ing attacks. In Adrien Bartoli and Andrea Fusiello, editors, Computer Vision – ECCV 
+2020 Workshops, pages 55–70, Cham, 2020. Springer International Publishing. URL: 
+https://arxiv.org/abs/1909.13374, doi:10.48550/arXiv.1909.13374. 
+[294] Neil Perry, Megha Srivastava, Deepak Kumar, and Dan Boneh. Do users write more 
+insecure code with ai assistants? In Proceedings of the 2023 ACM SIGSAC Conference 
+on Computer and Communications Security, CCS ’23. ACM, November 2023. URL: 
+http://dx.doi.org/10.1145/3576915.3623157, doi:10.1145/3576915.3623157. 
+[295] Fabio Pierazzi, Feargus Pendlebury, Jacopo Cortellazzi, and Lorenzo Cavallaro. In­
+triguing properties of adversarial ML attacks in the problem space. In 2020 IEEE 
+Symposium on Security and Privacy (S&P), pages 1308–1325. IEEE Computer Society, 
+2020. URL: https://doi.ieeecomputersociety.org/10.1109/SP40000.2020.00073, 
+doi:10.1109/SP40000.2020.00073. 
+[296] Julien Piet, Maha Alrashed, Chawin Sitawarin, Sizhe Chen, Zeming Wei, Elizabeth 
+Sun, Basel Alomair, and David Wagner. Jatmo: Prompt injection defense by task-
+specific finetuning, 2024. URL: https://arxiv.org/abs/2312.17673, arXiv:2312.1 
+7673, doi:10.48550/arXiv.2312.17673. 
+[297] Krishna Pillutla, Galen Andrew, Peter Kairouz, H. Brendan McMahan, Alina Oprea, 
+90
+
+[[PAGE 104]]
+
+NIST AI 100-2e2025 
+March 2025 
+and Sewoong Oh. Unleashing the power of randomization in auditing differentially 
+private ml. In Advances in Neural Information Processing Systems, 2023. URL: https: 
+//arxiv.org/abs/2305.18447, doi:10.48550/arXiv.2305.18447. 
+[298] PromptArmor and Kai Greshake. Data exfiltration from writer.com with indirect 
+prompt injection, 2023. URL: https://promptarmor.substack.com/p/data-exfil 
+tration-from-writercom. 
+[299] Jonathan Protzenko, Bryan Parno, Aymeric Fromherz, Chris Hawblitzel, Marina Pol­
+ubelova, Karthikeyan Bhargavan, Benjamin Beurdouche, Joonwon Choi, Antoine 
+Delignat-Lavaud, Cédric Fournet, Natalia Kulatova, Tahina Ramananandro, Aseem 
+Rastogi, Nikhil Swamy, Christoph Wintersteiger, and Santiago Zanella-Beguelin. Ev­
+erCrypt: A fast, verified, cross-platform cryptographic provider. In Proceedings of 
+the IEEE Symposium on Security and Privacy (Oakland), May 2020. URL: https: 
+//eprint.iacr.org/2019/757, doi:10.1109/SP40000.2020.00114. 
+[300] Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin-Yu Chen, Ruoxi Jia, Prateek Mittal, and Peter 
+Henderson. Fine-tuning aligned language models compromises safety, even when 
+users do not intend to!, 2023. URL: https://arxiv.org/abs/2310.03693, arXiv: 
+2310.03693. 
+[301] Gauthama Raman M. R., Chuadhry Mujeeb Ahmed, and Aditya Mathur. Machine 
+learning for intrusion detection in industrial control systems: Challenges and lessons 
+from experimental evaluation. Cybersecurity, 4(27), 2021. URL: https://arxiv.org/ 
+abs/2202.11917, doi:10.48550/arXiv.2202.11917. 
+[302] Aida Rahmattalabi, Shahin Jabbari, Himabindu Lakkaraju, Phebe Vayanos, Max Izen­
+berg, Ryan Brown, Eric Rice, and Milind Tambe. Fair influence maximization: A 
+welfare optimization approach. In Proceedings of the AAAI Conference on Artifi­
+cial Intelligence 35th, 2021. URL: https://arxiv.org/abs/2006.07906, doi: 
+10.48550/arXiv.2006.07906. 
+[303] Adnan Siraj Rakin, Md Hafizul Islam Chowdhuryy, Fan Yao, and Deliang Fan. Deep-
+Steal: Advanced model extractions leveraging efficient weight stealing in memories. 
+In 2022 IEEE Symposium on Security and Privacy (S&P), pages 1157–1174, 2022. 
+URL: https://ieeexplore.ieee.org/document/9833743, doi:10.1109/SP46214.20 
+22.9833743. 
+[304] Dhanesh Ramachandram and Graham W. Taylor. Deep multimodal learning: A sur­
+vey on recent advances and trends. IEEE Signal Processing Magazine, 34(6):96–108, 
+2017. URL: https://ieeexplore.ieee.org/document/8103116, doi:10.1109/MSP. 
+2017.2738401. 
+[305] Javier Rando and Florian Tramèr. Universal jailbreak backdoors from poisoned hu­
+man feedback, 2024. URL: https://arxiv.org/abs/2311.14455, arXiv:2311.14455, 
+doi:10.48550/arXiv.2311.14455. 
+[306] Traian Rebedea, Razvan Dinu, Makesh Sreedhar, Christopher Parisien, and Jonathan 
+Cohen. NeMo Guardrails: A toolkit for controllable and safe LLM applications with 
+programmable rails, 2023. URL: https://arxiv.org/abs/2310.10501, arXiv:2310.1 
+0501, doi:10.48550/arXiv.2310.10501. 
+91
+
+[[PAGE 105]]
+
+NIST AI 100-2e2025 
+March 2025 
+[307] Johann Rehberger. Data exfiltration via markdown injection - exploiting chatgpt’s 
+webpilot plugin, May 16 2023. Embrace The Red, Accessed: 2024-08-18. URL: 
+https://embracethered.com/blog/posts/2023/chatgpt-webpilot-data-exfil-via-m 
+arkdown-injection/. 
+[308] SNYK Report. AI Code Security and Trust: Organizations must change their approach. 
+https://go.snyk.io/2023-ai-code-security-report-dwn-typ.html?aliId=eyJpIjoiUD 
+FvdzRSdHI0dm5rVktvSSIsInQiOiJxOElRU2dQdkdqQm03ZjNLSDFFVkxBPT0ifQ%253 
+D%253D, 2023. Human Centered AI, Stanford University. 
+[309] Maria Rigaki and Sebastian Garcia. A survey of privacy attacks in machine learning. 
+ACM Comput. Surv., 56(4), November 2023. doi:10.1145/3624010. 
+[310] Maria Rigaki and Sebastian Garcia. A survey of privacy attacks in machine learning. 
+ACM Comput. Surv., 56(4), November 2023. doi:10.1145/3624010. 
+[311] Rishi Bommasani, et al. On the opportunities and risks of foundation models, 2024. 
+URL: https://arxiv.org/abs/2108.07258, arXiv:2108.07258. 
+[312] Alexander Robey, Eric Wong, Hamed Hassani, and George J Pappas. SmoothLLM: De­
+fending large language models against jailbreaking attacks. ArXiv, abs/2310.03684, 
+2023. URL: https://api.semanticscholar.org/CorpusID:263671542, doi: 
+10.48550/arXiv.2310.03684. 
+[313] Robust Intelligence. AI Firewall, 2023. URL: https://www.robustintelligence.com/p 
+latform/ai-firewall. 
+[314] Elan Rosenfeld, Ezra Winston, Pradeep Ravikumar, and Zico Kolter. Certified robust­
+ness to label-flipping attacks via randomized smoothing. In International Conference 
+on Machine Learning, pages 8230–8241. PMLR, 2020. URL: https://arxiv.org/abs/ 
+1902.02918, doi:10.48550/arXiv.1902.02918. 
+[315] Benjamin IP Rubinstein, Blaine Nelson, Ling Huang, Anthony D Joseph, Shing-hon 
+Lau, Satish Rao, Nina Taft, and J Doug Tygar. Antidote: understanding and defending 
+against poisoning of anomaly detectors. In Proceedings of the 9th ACM SIGCOMM 
+conference on Internet measurement, pages 1–14, 2009. doi:10.1145/1644893. 
+1644895. 
+[316] Mark Russinovich, Ahmed Salem, and Ronen Eldan. Great, now write an article 
+about that: The crescendo multi-turn LLM jailbreak attack. ArXiv, abs/2404.01833, 
+2024. URL: https://api.semanticscholar.org/CorpusID:268856920, doi:10.48550 
+/arXiv.2404.01833. 
+[317] Alexandre Sablayrolles, Matthijs Douze, Cordelia Schmid, Yann Ollivier, and Hervé 
+Jégou. White-box vs black-box: Bayes optimal strategies for membership inference. 
+In ICML, volume 97 of Proceedings of Machine Learning Research, pages 5558–5567. 
+PMLR, 2019. URL: https://arxiv.org/abs/1908.11229, doi:10.48550/arXiv.190 
+8.11229. 
+[318] Carl Sabottke, Octavian Suciu, and Tudor Dumitras. Vulnerability disclosure in the 
+age of social media: Exploiting Twitter for predicting real-world exploits. In 24th 
+USENIX Security Symposium (USENIX Security 15), pages 1041–1056, Washington, 
+D.C., August 2015. USENIX Association. URL: https://www.usenix.org/conference/ 
+92
+
+[[PAGE 106]]
+
+NIST AI 100-2e2025 
+March 2025 
+usenixsecurity15/technical-sessions/presentation/sabottke. 
+[319] Vinu Sankar Sadasivan, Aounon Kumar, Sriram Balasubramanian, Wenxiao Wang, 
+and Soheil Feizi. Can ai-generated text be reliably detected?, 2024. URL: https://arxi 
+v.org/abs/2303.11156, arXiv:2303.11156, doi:10.48550/arXiv.2303.11156. 
+[320] Vinu Sankar Sadasivan, Shoumik Saha, Gaurang Sriramanan, Priyatham Kattakinda, 
+Atoosa Chegini, and Soheil Feizi. Fast adversarial attacks on language models in one 
+gpu minute, 2024. URL: https://arxiv.org/abs/2402.15570, arXiv:2402.15570, 
+doi:10.48550/arXiv.2402.15570. 
+[321] Ahmed Salem, Giovanni Cherubin, David Evans, Boris Köpf, Andrew Paverd, An­
+shuman Suri, Shruti Tople, and Santiago Zanella-Béguelin. SoK: Let the privacy 
+games begin! A unified treatment of data inference privacy in machine learning. 
+https://arxiv.org/abs/2212.10986, 2022. doi:10.48550/ARXIV.2212.10986. 
+[322] Ahmed Salem, Rui Wen, Michael Backes, Shiqing Ma, and Yang Zhang. Dynamic 
+backdoor attacks against machine learning models. https://arxiv.org/abs/2003.036 
+75, 2020. doi:10.48550/ARXIV.2003.03675. 
+[323] Roman Samoilenko. New prompt injection attack on ChatGPT web version. mark­
+down images can steal your chat data, 2023. URL: https://systemweakness.com/n 
+ew-prompt-injection-attack-on-chatgpt-web-version-ef717492c5c2. 
+[324] Scale AI. Adversarial robustness leaderboard. https://scale.com/leaderboard/adve 
+rsarial_robustness, 2024. Accessed: 2024-08-22. 
+[325] Oscar Schwartz. In 2016, Microsoft’s racist chatbot revealed the dangers of online 
+conversation: The bot learned language from people on Twitter—but it also learned 
+values. https://spectrum.ieee.org/in-2016-microsofts-racist-chatbot-revealed-the 
+-dangers-of-online-conversation, 2019. IEEE Spectrum. 
+[326] R. Schwartz, A. Vassilev, K. Greene, L. Perine, A. Burt, and P. Hall. Towards a Standard 
+for Identifying and Managing Bias in Artificial Intelligence. https://doi.org/10.602 
+8/NIST.SP.1270, 2022. Special Publication (NIST SP) 800-1270, National Institute of 
+Standards and Technology, Gaitherburg, MD. URL: https://nvlpubs.nist.gov/nistp 
+ubs/SpecialPublications/NIST.SP.1270.pdf, doi:10.6028/NIST.SP.1270. 
+[327] Avi Schwarzschild, Micah Goldblum, Arjun Gupta, John P Dickerson, and Tom Gold­
+stein. Just how toxic is data poisoning? A unified benchmark for backdoor and 
+data poisoning attacks. 
+https://arxiv.org/abs/2006.12557, 2020. 
+arXiv. 
+doi:10.48550/ARXIV.2006.12557. 
+[328] Leo Schwinn, David Dobre, Sophie Xhonneux, Gauthier Gidel, and Stephan Gunne­
+mann. Soft prompt threats: Attacking safety alignment and unlearning in open-
+source LLMs through the embedding space, 2024. URL: https://arxiv.org/abs/2402 
+.09063, arXiv:2402.09063, doi:10.48550/arXiv.2402.09063. 
+[329] Giorgio Severi, Jim Meyer, Scott Coull, and Alina Oprea. Explanation-guided back-
+door poisoning attacks against malware classifiers. In 30th USENIX Security Sympo­
+sium (USENIX Security 2021), 2021. URL: https://www.usenix.org/conference/us 
+enixsecurity21/presentation/severi. 
+[330] Ali Shafahi, W Ronny Huang, Mahyar Najibi, Octavian Suciu, Christoph Studer, Tudor 
+93
+
+[[PAGE 107]]
+
+NIST AI 100-2e2025 
+March 2025 
+Dumitras, and Tom Goldstein. Poison frogs! Targeted clean-label poisoning attacks 
+on neural networks. In Advances in Neural Information Processing Systems, pages 
+6103–6113, 2018. URL: https://arxiv.org/abs/1804.00792, doi:10.48550/arXiv 
+.1804.00792. 
+[331] Shawn Shan, Arjun Nitin Bhagoji, Haitao Zheng, and Ben Y. Zhao. Poison forensics: 
+Traceback of data poisoning attacks in neural networks. In 31st USENIX Security Sym­
+posium (USENIX Security 22), pages 3575–3592, Boston, MA, August 2022. USENIX 
+Association. URL: https://www.usenix.org/conference/usenixsecurity22/presentat 
+ion/shan. 
+[332] Mahmood Sharif, Sruti Bhagavatula, Lujo Bauer, and Michael K. Reiter. Accessorize 
+to a crime: Real and stealthy attacks on state-of-the-art face recognition. In Pro­
+ceedings of the 23rd ACM SIGSAC Conference on Computer and Communications 
+Security, October 2016. URL: https://www.ece.cmu.edu/~lbauer/papers/2016/cc 
+s2016-face-recognition.pdf, doi:10.1145/2976749.2978392. 
+[333] Vasu Sharma, Ankita Kalra, Vaibhav, Simral Chaudhary, Labhesh Patel, and 
+LP Morency. Attend and attack: Attention guided adversarial attacks on visual ques­
+tion answering models. https://nips2018vigil.github.io/static/papers/accepted/3 
+3.pdf, 2018. 
+[334] Ryan Sheatsley, Blaine Hoak, Eric Pauley, Yohan Beugin, Michael J. Weisman, and 
+Patrick McDaniel. On the robustness of domain constraints. In Proceedings of the 
+2021 ACM SIGSAC Conference on Computer and Communications Security, CCS ’21, 
+page 495–515, New York, NY, USA, 2021. Association for Computing Machinery. do 
+i:10.1145/3460120.3484570. 
+[335] Virat Shejwalkar and Amir Houmansadr. Manipulating the byzantine: Optimizing 
+model poisoning attacks and defenses for federated learning. In NDSS, 2021. URL: 
+https://www.ndss-symposium.org/wp-content/uploads/ndss2021_6C-3_24498_p 
+aper.pdf. 
+[336] Virat Shejwalkar, Amir Houmansadr, Peter Kairouz, and Daniel Ramage. Back to the 
+drawing board: A critical evaluation of poisoning attacks on production federated 
+learning. In 43rd IEEE Symposium on Security and Privacy, SP 2022, San Francisco, 
+CA, USA, May 22-26, 2022, pages 1354–1371. IEEE, 2022. doi:10.1109/SP4621 
+4.2022.9833647. 
+[337] Xinyue Shen, Zeyuan Chen, Michael Backes, Yun Shen, and Yang Zhang. ” do any­
+thing now”: Characterizing and evaluating in-the-wild jailbreak prompts on large 
+language models. arXiv preprint arXiv:2308.03825, 2023. URL: https://arxiv.org/ab 
+s/2308.03825, doi:10.48550/arXiv.2308.03825. 
+[338] Xinyue Shen, Zeyuan Chen, Michael Backes, Yun Shen, and Yang Zhang. ”do any­
+thing now”: Characterizing and evaluating in-the-wild jailbreak prompts on large 
+language models. CoRR, abs/2308.03825, 2023. URL: https://doi.org/10.48550/a 
+rXiv.2308.03825, arXiv:2308.03825, doi:10.48550/ARXIV.2308.03825. 
+[339] Xinyue Shen, Yiting Qu, Michael Backes, and Yang Zhang. Prompt stealing attacks 
+against text-to-image generation models. arXiv preprint arXiv:2302.09923, 2023. 
+94
+
+[[PAGE 108]]
+
+NIST AI 100-2e2025 
+March 2025 
+URL: https://arxiv.org/abs/2302.09923, doi:10.48550/arXiv.2302.09923. 
+[340] Abhay Sheshadri, Aidan Ewart, Phillip Guo, Aengus Lynch, Cindy Wu, Vivek Heb-
+bar, Henry Sleight, Asa Cooper Stickland, Ethan Perez, Dylan Hadfield-Menell, and 
+Stephen Casper. Targeted latent adversarial training improves robustness to persis­
+tent harmful behaviors in LLMs, 2024. URL: https://arxiv.org/abs/2407.15549, 
+arXiv:2407.15549, doi:10.48550/arXiv.2407.15549. 
+[341] Cong Shi, Tianfang Zhang, Zhuohang Li, Huy Phan, Tianming Zhao, Yan Wang, Jian 
+Liu, Bo Yuan, and Yingying Chen. Audio-domain position-independent backdoor 
+attack via unnoticeable triggers. In Proceedings of the 28th Annual International 
+Conference on Mobile Computing And Networking, MobiCom ’22, page 583–595, 
+New York, NY, USA, 2022. Association for Computing Machinery. doi:10.1145/34 
+95243.3560531. 
+[342] Reza Shokri, Marco Stronati, Congzheng Song, and Vitaly Shmatikov. Membership 
+inference attacks against machine learning models. In 2017 IEEE Symposium on 
+Security and Privacy (SP), pages 3–18. IEEE, 2017. URL: https://arxiv.org/abs/1610 
+.05820, doi:10.48550/arXiv.1610.05820. 
+[343] Reza Shokri, Marco Stronati, Congzheng Song, and Vitaly Shmatikov. Membership 
+inference attacks against machine learning models. In IEEE Symposium on Security 
+and Privacy (S&P), Oakland, 2017. URL: https://arxiv.org/abs/1610.05820, doi: 
+10.48550/arXiv.1610.05820. 
+[344] Satya Narayan Shukla, Anit Kumar Sahu, Devin Willmott, and Zico Kolter. Simple and 
+efficient hard label black-box adversarial attacks in low query budget regimes. In 
+Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data 
+Mining, KDD ’21, page 1461–1469, New York, NY, USA, 2021. Association for Com­
+puting Machinery. doi:10.1145/3447548.3467386. 
+[345] Ilia Shumailov, Yiren Zhao, Daniel Bates, Nicolas Papernot, Robert Mullins, and Ross 
+Anderson. Sponge examples: Energy-latency attacks on neural networks. https: 
+//arxiv.org/abs/2006.03463, 2020. doi:10.48550/ARXIV.2006.03463. 
+[346] Gagandeep Singh, Timon Gehr, Markus Püschel, and Martin Vechev. An abstract 
+domain for certifying neural networks. Proc. ACM Program. Lang., 3, January 2019. 
+doi:10.1145/3290354. 
+[347] Kihyuk Sohn, David Berthelot, Chun-Liang Li, Zizhao Zhang, Nicholas Carlini, Ekin D. 
+Cubuk, Alex Kurakin, Han Zhang, and Colin Raffel. FixMatch: Simplifying semi-
+supervised learning with consistency and confidence. In Proceedings of the 34th 
+International Conference on Neural Information Processing Systems, NIPS’20, Red 
+Hook, NY, USA, 2020. Curran Associates Inc. URL: https://arxiv.org/abs/2001.07685, 
+doi:10.48550/arXiv.2001.07685. 
+[348] Saleh Soltan, Shankar Ananthakrishnan, Jack FitzGerald, Rahul Gupta, Wael Hamza, 
+Haidar Khan, Charith Peris, Stephen Rawls, Andy Rosenbaum, Anna Rumshisky, 
+Chandana Satya Prakash, Mukund Sridhar, Fabian Triefenbach, Apurv Verma, 
+Gokhan Tur, and Prem Natarajan. AlexaTM 20B: Few-shot learning using a large-
+scale multilingual seq2seq model. https://www.amazon.science/publications/al 
+95
+
+[[PAGE 109]]
+
+NIST AI 100-2e2025 
+March 2025 
+exatm-20b-few-shot-learning-using-a-large-scale-multilingual-seq2seq-model, 
+2022. Amazon. 
+[349] Dawn Song, Kevin Eykholt, Ivan Evtimov, Earlence Fernandes, Bo Li, Amir Rahmati, 
+Florian Tramèr, Atul Prakash, and Tadayoshi Kohno. Physical adversarial examples 
+for object detectors. In 12th USENIX Workshop on Offensive Technologies (WOOT 
+18), Baltimore, MD, August 2018. USENIX Association. URL: https://www.usenix.org 
+/conference/woot18/presentation/eykholt, doi:10.48550/arXiv.1807.07769. 
+[350] Shuang Song and David Marn. Introducing a new privacy testing library in Tensor-
+Flow, 2020. URL: https://blog.tensorflow.org/2020/06/introducing-new-privacy-t 
+esting-library.html. 
+[351] Alexandra Souly, Qingyuan Lu, Dillon Bowen, Tu Trinh, Elvis Hsieh, Sana Pandey, 
+Pieter Abbeel, Justin Svegliato, Scott Emmons, Olivia Watkins, and Sam Toyer. A 
+strongreject for empty jailbreaks, 2024. URL: https://arxiv.org/abs/2402.10260, 
+arXiv:2402.10260, doi:10.48550/arXiv.2402.10260. 
+[352] N. Srndic and P. Laskov. Practical evasion of a learning-based classifier: A case study. 
+In Proc. IEEE Security and Privacy Symposium, 2014. URL: https://personal.utdalla 
+s.edu/~muratk/courses/dmsec_files/srndic-laskov-sp2014.pdf. 
+[353] U.S. AI Safety Institute Technical Staff. Strengthening ai agent hijacking evaluations, 
+2024. URL: https://www.nist.gov/news-events/news/2025/01/technical-blog-str 
+engthening-ai-agent-hijacking-evaluations. 
+[354] Jacob Steinhardt, Pang Wei W Koh, and Percy S Liang. Certified defenses for data 
+poisoning attacks. In I. Guyon, U. Von Luxburg, S. Bengio, H. Wallach, R. Fergus, 
+S. Vishwanathan, and R. Garnett, editors, Advances in Neural Information Processing 
+Systems, volume 30. Curran Associates, Inc., 2017. URL: https://proceedings.ne 
+urips.cc/paper/2017/file/9d7311ba459f9e45ed746755a32dcd11-Paper.pdf, 
+doi:10.48550/arXiv.1706.03691. 
+[355] Thomas Steinke, Milad Nasr, and Matthew Jagielski. Privacy auditing with one (1) 
+training run. In Advances in Neural Information Processing Systems, 2023. URL: 
+https://arxiv.org/abs/2305.08846, doi:10.48550/arXiv.2305.08846. 
+[356] Ellen Su, Anu Vellore, Amy Chang, Raffaele Mura, Blaine Nelson, Paul Kassianik, and 
+Amin Karbasi. Extracting memorized training data via decomposition. arXiv preprint 
+arXiv:2409.12367, 2024. URL: https://arxiv.org/abs/2409.12367, doi:10.48550 
+/arXiv.2409.12367. 
+[357] Octavian Suciu, Scott E Coull, and Jeffrey Johns. Exploring adversarial examples in 
+malware detection. In 2019 IEEE Security and Privacy Workshops (SPW), pages 8–14. 
+IEEE, 2019. URL: https://arxiv.org/abs/1810.08280, doi:10.48550/arXiv.1810. 
+08280. 
+[358] Octavian Suciu, Radu Marginean, Yigitcan Kaya, Hal Daume III, and Tudor Dumitras. 
+When does machine learning FAIL? generalized transferability for evasion and poi­
+soning attacks. In 27th USENIX Security Symposium (USENIX Security 18), pages 
+1299–1316, 2018. URL: https://arxiv.org/abs/1803.06975, doi:10.48550/arXiv 
+.1803.06975. 
+96
+
+[[PAGE 110]]
+
+NIST AI 100-2e2025 
+March 2025 
+[359] Jingwei Sun, Ang Li, Louis DiValentin, Amin Hassanzadeh, Yiran Chen, and Hai Li. FL­
+WBC: Enhancing robustness against model poisoning attacks in federated learning 
+from a client perspective. In NeurIPS, 2021. URL: https://arxiv.org/abs/2110.13864, 
+doi:10.48550/arXiv.2110.13864. 
+[360] Ziteng Sun, Peter Kairouz, Ananda Theertha Suresh, and H Brendan McMahan. Can 
+you really backdoor federated learning? arXiv:1911.07963, 2019. URL: https://arxi 
+v.org/abs/1911.07963, doi:10.48550/arXiv.1911.07963. 
+[361] Anshuman Suri and David Evans. Formalizing and estimating distribution inference 
+risks. Proceedings on Privacy Enhancing Technologies, 2022. URL: https://arxiv.or 
+g/abs/2109.06024, doi:10.48550/arXiv.2109.06024. 
+[362] Christian Szegedy, Wojciech Zaremba, Ilya Sutskever, Joan Bruna, Dumitru Erhan, 
+Ian Goodfellow, and Rob Fergus. Intriguing properties of neural networks. In Inter­
+national Conference on Learning Representations, 2014. URL: http://arxiv.org/abs/ 
+1312.6199, doi:10.48550/arXiv.1312.6199. 
+[363] Rahim Taheri, Reza Javidan, Mohammad Shojafar, Zahra Pooranian, Ali Miri, and 
+Mauro Conti. On defending against label flipping attacks on malware detection 
+systems. CoRR, abs/1908.04473, 2019. URL: http://arxiv.org/abs/1908.04473, 
+arXiv:1908.04473, doi:10.48550/arXiv.1908.04473. 
+[364] Azure AI Red Team. Pyrit: The python risk identification tool for generative ai. https: 
+//github.com/Azure/PyRIT, 2024. Accessed: 2024-08-18. 
+[365] The Llama Team. The LLaMA3 Herd of Models, 2024. URL: https://arxiv.org/abs/24 
+07.21783, doi:10.48550/arXiv.2407.21783. 
+[366] The White House. Executive Order on the Safe, Secure, and Trustworthy Develop­
+ment and Use of Artificial Intelligence. https://www.whitehouse.gov/briefing-roo 
+m/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-t 
+rustworthy-development-and-use-of-artificial-intelligence/, October 2023. The 
+White House. 
+[367] T. Ben Thompson and Michael Sklar. Breaking circuit breakers. URL: https://confir 
+mlabs.org/posts/circuit_breaking.html. 
+[368] T. Ben Thompson and Michael Sklar. Fluent student-teacher redteaming, 2024. URL: 
+https://arxiv.org/abs/2407.17447, arXiv:2407.17447, doi:10.48550/arXiv.2 
+407.17447. 
+[369] Anvith Thudi, Ilia Shumailov, Franziska Boenisch, and Nicolas Papernot. Bounding 
+membership inference. https://arxiv.org/abs/2202.12232, 2022. doi:10.48550 
+/ARXIV.2202.12232. 
+[370] Lionel Nganyewou Tidjon and Foutse Khomh. Threat assessment in machine learn­
+ing based systems. arXiv preprint arXiv:2207.00091, 2022. URL: https://arxiv.org/ 
+abs/2207.00091, doi:10.48550/arXiv.2207.00091. 
+[371] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, 
+Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aure­
+lien Rodriguez, Armand Joulin, Edouard Grave, and Guillaume Lample. LLaMA: Open 
+and efficient foundation language models, 2023. URL: https://arxiv.org/abs/2302 
+97
+
+[[PAGE 111]]
+
+NIST AI 100-2e2025 
+March 2025 
+.13971, arXiv:2302.13971, doi:10.48550/arXiv.2302.13971. 
+[372] Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine 
+Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan 
+Bikel, Lukas Blecher, Cristian Canton Ferrer, Moya Chen, Guillem Cucurull, David Es­
+iobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj 
+Goswami, Naman Goyal, Anthony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan, 
+Marcin Kardas, Viktor Kerkez, Madian Khabsa, Isabel Kloumann, Artem Korenev, 
+Punit Singh Koura, Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Diana Liskovich, 
+Yinghai Lu, Yuning Mao, Xavier Martinet, Todor Mihaylov, Pushkar Mishra, Igor Moly­
+bog, Yixin Nie, Andrew Poulton, Jeremy Reizenstein, Rashi Rungta, Kalyan Saladi, 
+Alan Schelten, Ruan Silva, Eric Michael Smith, Ranjan Subramanian, Xiaoqing Ellen 
+Tan, Binh Tang, Ross Taylor, Adina Williams, Jian Xiang Kuan, Puxin Xu, Zheng Yan, 
+Iliyan Zarov, Yuchen Zhang, Angela Fan, Melanie Kambadur, Sharan Narang, Aurelien 
+Rodriguez, Robert Stojnic, Sergey Edunov, and Thomas Scialom. Llama 2: Open foun­
+dation and fine-tuned chat models, 2023. URL: https://arxiv.org/abs/2307.09288, 
+arXiv:2307.09288, doi:10.48550/arXiv.2307.09288. 
+[373] Florian Tramer. Detecting adversarial examples is (Nearly) as hard as classifying 
+them. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvari, Gang 
+Niu, and Sivan Sabato, editors, Proceedings of the 39th International Conference on 
+Machine Learning, volume 162 of Proceedings of Machine Learning Research, pages 
+21692–21702. PMLR, 17–23 Jul 2022. URL: https://proceedings.mlr.press/v162/t 
+ramer22a.html. 
+[374] Florian Tramer, Jens Behrmann, Nicholas Carlini, Nicolas Papernot, and Joern-Henrik 
+Jacobsen. Fundamental tradeoffs between invariance and sensitivity to adversarial 
+perturbations. In Hal Daumé III and Aarti Singh, editors, Proceedings of the 37th 
+International Conference on Machine Learning, volume 119 of Proceedings of Ma­
+chine Learning Research, pages 9561–9571. PMLR, 13–18 Jul 2020. URL: https://pr 
+oceedings.mlr.press/v119/tramer20a.html, doi:10.48550/arXiv.2002.04599. 
+[375] Florian Tramèr, Nicholas Carlini, Wieland Brendel, and Aleksander Ma̧dry. On adap­
+tive attacks to adversarial example defenses. In Proceedings of the 34th Interna­
+tional Conference on Neural Information Processing Systems, NIPS’20, Red Hook, 
+NY, USA, 2020. Curran Associates Inc. URL: https://arxiv.org/abs/2002.08347, 
+doi:10.48550/arXiv.2002.08347. 
+[376] Florian Tramèr, Fan Zhang, Ari Juels, Michael K Reiter, and Thomas Ristenpart. Steal­
+ing machine learning models via prediction APIs. In USENIX Security, 2016. URL: 
+https://arxiv.org/abs/1609.02943, doi:10.48550/arXiv.1609.02943. 
+[377] Florian Tramèr, Nicolas Papernot, Ian Goodfellow, Dan Boneh, and Patrick McDaniel. 
+The space of transferable adversarial examples. https://arxiv.org/abs/1704.03453, 
+2017. doi:10.48550/ARXIV.1704.03453. 
+[378] Brandon Tran, Jerry Li, and Aleksander Madry. Spectral signatures in backdoor at­
+tacks. In S. Bengio, H. Wallach, H. Larochelle, K. Grauman, N. Cesa-Bianchi, and 
+R. Garnett, editors, Advances in Neural Information Processing Systems, volume 31. 
+98
+
+[[PAGE 112]]
+
+NIST AI 100-2e2025 
+March 2025 
+Curran Associates, Inc., 2018. URL: https://proceedings.neurips.cc/paper/2018/fi 
+le/280cf18baf4311c92aa5a042336587d3-Paper.pdf, doi:10.48550/arXiv.181 
+1.00636. 
+[379] Dimitris Tsipras, Shibani Santurkar, Logan Engstrom, Alexander Turner, and Alek­
+sander Madry. Robustness may be at odds with accuracy. In International Con­
+ference on Learning Representations, 2019. URL: https://openreview.net/forum?i 
+d=SyxAb30cY7, doi:10.48550/arXiv.1805.12152. 
+[380] Alexander Turner, Dimitris Tsipras, and Aleksander Madry. Clean-label backdoor 
+attacks. In ICLR, 2019. URL: https://openreview.net/forum?id=HJg6e2CcK7. 
+[381] U.K. AI Safety Institute. Advanced ai evaluations: May update, 2024. Accessed: 
+2024-08-18. URL: https://www.aisi.gov.uk/work/advanced-ai-evaluations-may-u 
+pdate. 
+[382] Kush R. Varshney. Trustworthy Machine Learning. Independently Published, Chap­
+paqua, NY, USA, 2022. URL: https://www.trustworthymachinelearning.com/. 
+[383] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N 
+Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. In Advances in 
+neural information processing systems, pages 5998–6008, 2017. URL: https://arxiv. 
+org/abs/1706.03762, doi:10.48550/arXiv.1706.03762. 
+[384] Sridhar Venkatesan, Harshvardhan Sikka, Rauf Izmailov, Ritu Chadha, Alina Oprea, 
+and Michael J. De Lucia. Poisoning attacks and data sanitization mitigations for ma­
+chine learning models in network intrusion detection systems. In MILCOM, pages 
+874–879. IEEE, 2021. URL: https://ieeexplore.ieee.org/document/9652916, 
+doi:10.1109/MILCOM52596.2021.9652916. 
+[385] Sameer Wagh, Shruti Tople, Fabrice Benhamouda, Eyal Kushilevitz, Prateek Mittal, 
+and Tal Rabin. FALCON: honest-majority maliciously secure framework for private 
+deep learning. In Proceedings on Privacy Enhancing Technologies (PoPETs) 2021, 
+Issue 1, 20201. 
+[386] Eric Wallace, Shi Feng, Nikhil Kandpal, Matt Gardner, and Sameer Singh. Universal 
+adversarial triggers for attacking and analyzing NLP. arXiv preprint arXiv:1908.07125, 
+2019. URL: https://arxiv.org/abs/1908.07125, doi:10.48550/arXiv.1908.0712 
+5. 
+[387] Eric Wallace, Kai Xiao, Reimar Leike, Lilian Weng, Johannes Heidecke, and Alex 
+Beutel. The instruction hierarchy: Training LLMs to prioritize privileged instruc­
+tions, 2024. URL: https://arxiv.org/abs/2404.13208, arXiv:2404.13208, 
+doi:10.48550/arXiv.2404.13208. 
+[388] Eric Wallace, Tony Z. Zhao, Shi Feng, and Sameer Singh. Concealed data poisoning 
+attacks on NLP models. In NAACL, 2021. URL: https://arxiv.org/abs/2010.12563, 
+doi:10.48550/arXiv.2010.12563. 
+[389] Alexander Wan, Eric Wallace, Sheng Shen, and Dan Klein. Poisoning language mod­
+els during instruction tuning, 2023. URL: https://arxiv.org/abs/2305.00944, 
+arXiv:2305.00944, doi:10.48550/arXiv.2305.00944. 
+[390] Bolun Wang, Yuanshun Yao, Shawn Shan, Huiying Li, Bimal Viswanath, Haitao Zheng, 
+99
+
+[[PAGE 113]]
+
+NIST AI 100-2e2025 
+March 2025 
+and Ben Y. Zhao. Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neu­
+ral Networks. In 2019 IEEE Symposium on Security and Privacy (SP), pages 707–723, 
+San Francisco, CA, USA, May 2019. IEEE. URL: https://ieeexplore.ieee.org/docume 
+nt/8835365/, doi:10.1109/SP.2019.00031. 
+[391] Haotao Wang, Tianlong Chen, Shupeng Gui, Ting-Kuei Hu, Ji Liu, and Zhangyang 
+Wang. Once-for-All Adversarial Training: In-Situ Tradeoff between Robustness and 
+Accuracy for Free. 
+In Proceedings of the 34th Conference on Neural Informa­
+tion Processing Systems (NeurIPS 2020), Vancouver, Canada, 2020. URL: https: 
+//arxiv.org/abs/2010.11828, doi:10.48550/arXiv.2010.11828. 
+[392] Hongyi Wang, Kartik Sreenivasan, Shashank Rajput, Harit Vishwakarma, Saurabh 
+Agarwal, Jy-yong Sohn, Kangwook Lee, and Dimitris Papailiopoulos. Attack of the 
+Tails: Yes, You Really Can Backdoor Federated Learning. In NeurIPS, 2020. URL: 
+https://arxiv.org/abs/2007.05084, doi:10.48550/arXiv.2007.05084. 
+[393] Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan 
+Chen, Jiakai Tang, Xu Chen, Yankai Lin, Wayne Xin Zhao, Zhewei Wei, and Jirong Wen. 
+A survey on large language model based autonomous agents. Frontiers of Computer 
+Science, 18(6), March 2024. URL: http://dx.doi.org/10.1007/s11704-024-40231-1, 
+doi:10.1007/s11704-024-40231-1. 
+[394] Shiqi Wang, Kexin Pei, Justin Whitehouse, Junfeng Yang, and Suman Jana. Formal 
+security analysis of neural networks using symbolic intervals. In 27th USENIX Se­
+curity Symposium (USENIX Security 18), pages 1599–1614, Baltimore, MD, August 
+2018. USENIX Association. URL: https://www.usenix.org/conference/usenixsecuri 
+ty18/presentation/wang-shiqi. 
+[395] Wenxiao Wang, Alexander Levine, and Soheil Feizi. Improved certified defenses 
+against data poisoning with (deterministic) finite aggregation. In Kamalika Chaud­
+huri, Stefanie Jegelka, Le Song, Csaba Szepesvári, Gang Niu, and Sivan Sabato, ed­
+itors, International Conference on Machine Learning, ICML 2022, 17-23 July 2022, 
+Baltimore, Maryland, USA, volume 162 of Proceedings of Machine Learning Re­
+search, pages 22769–22783. PMLR, 2022. URL: https://proceedings.mlr.press/ 
+v162/wang22m.html, doi:10.48550/arXiv.2202.02628. 
+[396] Wenxiao Wang, Alexander J Levine, and Soheil Feizi. Improved certified defenses 
+against data poisoning with (Deterministic) finite aggregation. In Kamalika Chaud­
+huri, Stefanie Jegelka, Le Song, Csaba Szepesvari, Gang Niu, and Sivan Sabato, ed­
+itors, Proceedings of the 39th International Conference on Machine Learning, vol­
+ume 162 of Proceedings of Machine Learning Research, pages 22769–22783. PMLR, 
+17–23 Jul 2022. URL: https://proceedings.mlr.press/v162/wang22m.html, 
+doi:10.48550/arXiv.2202.02628. 
+[397] Xiaosen Wang and Kun He. Enhancing the transferability of adversarial attacks 
+through variance tuning. In IEEE Conference on Computer Vision and Pattern Recog­
+nition, CVPR 2021, virtual, June 19-25, 2021, pages 1924–1933. Computer Vision 
+Foundation / IEEE, 2021. URL: https://openaccess.thecvf.com/content/CVPR2021 
+/html/Wang_Enhancing_the_Transferability_of_Adversarial_Attacks_Through_Va 
+100
+
+[[PAGE 114]]
+
+NIST AI 100-2e2025 
+March 2025 
+riance_Tuning_CVPR_2021_paper.html, doi:10.1109/CVPR46437.2021.00196. 
+[398] Yanting Wang, Wei Zou, and Jinyuan Jia. FCert: Certifiably robust few-shot classifica­
+tion in the era of foundation models. In Proc. IEEE Security and Privacy Symposium, 
+2024. URL: https://arxiv.org/abs/2404.08631, doi:10.48550/arXiv.2404.0863 
+1. 
+[399] Yuxia Wang, Haonan Li, Xudong Han, Preslav Nakov, and Timothy Baldwin. Do-not­
+answer: A dataset for evaluating safeguards in LLMs, 2023. URL: https://arxiv.org/ 
+abs/2308.13387, arXiv:2308.13387, doi:10.48550/arXiv.2308.13387. 
+[400] Alexander Wei, Nika Haghtalab, and Jacob Steinhardt. Jailbroken: How does LLM 
+safety training fail? arXiv preprint arXiv:2307.02483, 2023. 
+[401] Xingxing Wei, Jun Zhu, Sha Yuan, and Hang Su. Sparse adversarial perturbations 
+for videos. In Proceedings of the Thirty-Third AAAI Conference on Artificial In­
+telligence and Thirty-First Innovative Applications of Artificial Intelligence Confer­
+ence and Ninth AAAI Symposium on Educational Advances in Artificial Intelligence, 
+AAAI’19/IAAI’19/EAAI’19. AAAI Press, 2019. doi:10.1609/aaai.v33i01.330189 
+73. 
+[402] Zhipeng Wei, Jingjing Chen, Xingxing Wei, Linxi Jiang, Tat-Seng Chua, Fengfeng Zhou, 
+and Yu-Gang Jiang. Heuristic black-box adversarial attacks on video recognition mod­
+els. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 34, 
+pages 12338–12345, 2020. URL: https://ojs.aaai.org/index.php/AAAI/article/view 
+/6918, doi:10.48550/arXiv.1911.09449. 
+[403] Lilian Weng. Adversarial attacks on latent language models, 2023. URL: https: 
+//lilianweng.github.io/posts/2023-10-25-adv-attack-llm/. 
+[404] Emily Wenger, Josephine Passananti, Arjun Nitin Bhagoji, Yuanshun Yao, Haitao 
+Zheng, and Ben Y. Zhao. Backdoor attacks against deep learning systems in the 
+physical world. 2021 IEEE/CVF Conference on Computer Vision and Pattern Recog­
+nition (CVPR), pages 6202–6211, 2020. URL: https://arxiv.org/abs/2006.14580, 
+doi:10.48550/arXiv.2006.14580. 
+[405] Simon Willison. The dual LLM pattern for building AI assistants that can resist prompt 
+injection, 2023. Accessed: 2024-08-22. URL: https://simonwillison.net/2023/Apr 
+/25/dual-llm-pattern/. 
+[406] Yotam Wolf, Noam Wies, Yoav Levine, and Amnon Shashua. Fundamental limitations 
+of alignment in large language models. ArXiv, abs/2304.11082, 2023. URL: https: 
+//api.semanticscholar.org/CorpusID:258291526, doi:10.48550/arXiv.2304.11 
+082. 
+[407] Dongxian Wu and Yisen Wang. Adversarial neuron pruning purifies backdoored 
+deep models. In M. Ranzato, A. Beygelzimer, Y. Dauphin, P.S. Liang, and J. Wortman 
+Vaughan, editors, Advances in Neural Information Processing Systems, volume 34, 
+pages 16913–16925. Curran Associates, Inc., 2021. URL: https://proceedings. 
+neurips.cc/paper/2021/file/8cbe9ce23f42628c98f80fa0fac8b19a-Paper.pdf, 
+doi:10.48550/arXiv.2110.14430. 
+[408] Fangzhou Wu, Ning Zhang, Somesh Jha, Patrick McDaniel, and Chaowei Xiao. A new 
+101
+
+[[PAGE 115]]
+
+NIST AI 100-2e2025 
+March 2025 
+era in LLM security: Exploring security concerns in real-world LLM-based systems, 
+2024. URL: https://arxiv.org/abs/2402.18649, arXiv:2402.18649. 
+[409] Xi Wu, Matthew Fredrikson, Somesh Jha, and Jeffrey F. Naughton. A methodology 
+for formalizing model-inversion attacks. In 2016 IEEE 29th Computer Security Foun­
+dations Symposium (CSF), pages 355–370, 2016. doi:10.1109/CSF.2016.32. 
+[410] Yuhao Wu, Franziska Roesner, Tadayoshi Kohno, Ning Zhang, and Umar Iqbal. 
+SecGPT: An execution isolation architecture for LLM-based systems, 2024. URL: 
+https://arxiv.org/abs/2403.04960, arXiv:2403.04960, doi:10.48550/arX 
+iv.2402.18649. 
+[411] Zhen Xiang, David J. Miller, and George Kesidis. Post-training detection of backdoor 
+attacks for two-class and multi-attack scenarios. In The Tenth International Con­
+ference on Learning Representations, ICLR 2022, Virtual Event, April 25-29, 2022. 
+OpenReview.net, 2022. URL: https://openreview.net/forum?id=MSgB8D4Hy51, 
+doi:10.48550/arXiv.2201.08474. 
+[412] Huang Xiao, Battista Biggio, Gavin Brown, Giorgio Fumera, Claudia Eckert, and Fabio 
+Roli. Is feature selection secure against training data poisoning? In International 
+Conference on Machine Learning, pages 1689–1698, 2015. URL: https://arxiv.org/ 
+abs/1804.07933, doi:10.48550/arXiv.1804.07933. 
+[413] Qizhe Xie, Zihang Dai, Eduard Hovy, Thang Luong, and Quoc Le. Unsupervised data 
+augmentation for consistency training. In H. Larochelle, M. Ranzato, R. Hadsell, M.F. 
+Balcan, and H. Lin, editors, Advances in Neural Information Processing Systems, vol­
+ume 33, pages 6256–6268. Curran Associates, Inc., 2020. URL: https://proceeding 
+s.neurips.cc/paper/2020/file/44feb0096faa8326192570788b38c1d1-Paper.pdf, 
+doi:10.48550/arXiv.1904.12848. 
+[414] Weilin Xu, Yanjun Qi, and David Evans. Automatically evading classifiers. In Proceed­
+ings of the 2016 Network and Distributed Systems Symposium, pages 21–24, 2016. 
+URL: https://www.cs.virginia.edu/~evans/pubs/ndss2016/. 
+[415] Xiaojun Xu, Xinyun Chen, Chang Liu, Anna Rohrbach, Trevor Darrell, and Dawn Song. 
+Fooling vision and language models despite localization and attention mechanism. 
+https://arxiv.org/abs/1709.08693, 2017. doi:10.48550/ARXIV.1709.08693. 
+[416] Xiaojun Xu, Qi Wang, Huichen Li, Nikita Borisov, Carl A. Gunter, and Bo Li. Detecting 
+AI trojans using meta neural analysis. In IEEE Symposium on Security and Privacy, 
+S&P 2021, pages 103–120, United States, May 2021. URL: https://ieeexplore.ieee. 
+org/document/9519467, doi:10.1109/SP40001.2021.00034. 
+[417] Karren Yang, Wan-Yi Lin, Manash Barman, Filipe Condessa, and Zico Kolter. Defend­
+ing multimodal fusion models against single-source adversaries. In 2021 IEEE/CVF 
+Conference on Computer Vision and Pattern Recognition (CVPR). IEEE Xplore, 2022. 
+URL: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9578130, 
+doi:10.48550/ARXIV.2206.12714. 
+[418] Limin Yang, Zhi Chen, Jacopo Cortellazzi, Feargus Pendlebury, Kevin Tu, Fabio Pier­
+azzi, Lorenzo Cavallaro, and Gang Wang. Jigsaw puzzle: Selective backdoor attack 
+to subvert malware classifiers. CoRR, abs/2202.05470, 2022. URL: https://arxiv.or 
+102
+
+[[PAGE 116]]
+
+NIST AI 100-2e2025 
+March 2025 
+g/abs/2202.05470, arXiv:2202.05470, doi:10.48550/arXiv.2202.05470. 
+[419] Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and 
+Yuan Cao. React: Synergizing reasoning and acting in language models, 2023. URL: 
+https://arxiv.org/abs/2210.03629, arXiv:2210.03629, doi:10.48550/arXiv.2 
+210.03629. 
+[420] Yuanshun Yao, Huiying Li, Haitao Zheng, and Ben Y. Zhao. Latent backdoor attacks 
+on deep neural networks. In Proceedings of the 2019 ACM SIGSAC Conference on 
+Computer and Communications Security, CCS ’19, page 2041–2055, New York, NY, 
+USA, 2019. Association for Computing Machinery. doi:10.1145/3319535.3354 
+209. 
+[421] Jiayuan Ye, Aadyaa Maddi, Sasi Kumar Murakonda, Vincent Bindschaedler, and Reza 
+Shokri. Enhanced membership inference attacks against machine learning models. 
+In Proceedings of the 2022 ACM SIGSAC Conference on Computer and Communica­
+tions Security, CCS ’22, page 3093–3106, New York, NY, USA, 2022. Association for 
+Computing Machinery. doi:10.1145/3548606.3560675. 
+[422] Samuel Yeom, Irene Giacomelli, Matt Fredrikson, and Somesh Jha. Privacy risk in 
+machine learning: Analyzing the connection to overfitting. In IEEE Computer Security 
+Foundations Symposium, CSF ’18, pages 268–282, 2018. https://arxiv.org/abs/17 
+09.01604. URL: https://arxiv.org/abs/1709.01604, doi:10.48550/arXiv.1709. 
+01604. 
+[423] Dong Yin, Yudong Chen, Ramchandran Kannan, and Peter Bartlett. Byzantine-Robust 
+Distributed Learning: Towards Optimal Statistical Rates. In ICML, 2018. URL: https: 
+//arxiv.org/abs/1803.01498, doi:10.48550/arXiv.1803.01498. 
+[424] Youngjoon Yu, Hong Joo Lee, Byeong Cheon Kim, Jung Uk Kim, and Yong Man 
+Ro. Investigating vulnerability to adversarial examples on multimodal data fusion 
+in deep learning. https://arxiv.org/abs/2005.10987, 2020. Online. doi: 
+10.48550/ARXIV.2005.10987. 
+[425] Andrew Yuan, Alina Oprea, and Cheng Tan. Dropout attacks. In IEEE Symposium 
+on Security and Privacy (S&P), 2024. URL: https://arxiv.org/abs/2309.01614, 
+doi:10.48550/arXiv.2309.01614. 
+[426] Santiago Zanella-Béguelin, Lukas Wutschitz, Shruti Tople, Victor Rühle, Andrew 
+Paverd, Olga Ohrimenko, Boris Köpf, and Marc Brockschmidt. Analyzing informa­
+tion leakage of updates to natural language models. In Proceedings of the 2020 ACM 
+SIGSAC Conference on Computer and Communications Security, page 363–375, New 
+York, NY, USA, 2020. Association for Computing Machinery. doi:10.1145/337229 
+7.3417880. 
+[427] Santiago Zanella-Beguelin, Lukas Wutschitz, Shruti Tople, Ahmed Salem, Victor 
+Rühle, Andrew Paverd, Mohammad Naseri, Boris Köpf, and Daniel Jones. Bayesian 
+estimation of differential privacy. In Andreas Krause, Emma Brunskill, Kyunghyun 
+Cho, Barbara Engelhardt, Sivan Sabato, and Jonathan Scarlett, editors, Proceed­
+ings of the 40th International Conference on Machine Learning, volume 202 of 
+Proceedings of Machine Learning Research, pages 40624–40636. PMLR, 23–29 Jul 
+103
+
+[[PAGE 117]]
+
+NIST AI 100-2e2025 
+March 2025 
+2023. URL: https://proceedings.mlr.press/v202/zanella-beguelin23a.html, 
+doi:10.48550/arXiv.2206.05199. 
+[428] Rowan Zellers, Ximing Lu, Jack Hessel, Youngjae Yu, Jae Sung Park, Jize Cao, Ali 
+Farhadi, and Yejin Choi. Merlot: Multimodal neural script knowledge models, 
+2021. URL: https://arxiv.org/abs/2106.02636, arXiv:2106.02636, doi: 
+10.48550/arXiv.2106.02636. 
+[429] Yi Zeng, Si Chen, Won Park, Zhuoqing Mao, Ming Jin, and Ruoxi Jia. Adversarial 
+unlearning of backdoors via implicit hypergradient. In International Conference on 
+Learning Representations, 2022. URL: https://openreview.net/forum?id=MeeQkF 
+YVbzW, doi:10.48550/arXiv.2110.03735. 
+[430] Qiusi Zhan, Zhixiang Liang, Zifan Ying, and Daniel Kang. InjecAgent: Benchmark­
+ing indirect prompt injections in tool-integrated large language model agents, 2024. 
+URL: https://arxiv.org/abs/2403.02691, arXiv:2403.02691, doi:10.48550/arX 
+iv.2403.02691. 
+[431] Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals. Un­
+derstanding deep learning (still) requires rethinking generalization. Commun. ACM, 
+64(3):107–115, feb 2021. doi:10.1145/3446776. 
+[432] Hanlin Zhang, Benjamin L. Edelman, Danilo Francati, Daniele Venturi, Giuseppe Ate­
+niese, and Boaz Barak. Watermarks in the sand: Impossibility of strong watermark­
+ing for generative models. ArXiv, abs/2311.04378, 2023. URL: https://api.semantic 
+scholar.org/CorpusID:265050535, doi:10.48550/arXiv.2311.04378. 
+[433] Hongyang Zhang, Yaodong Yu, Jiantao Jiao, Eric Xing, Laurent El Ghaoui, and Michael 
+Jordan. Theoretically principled trade-off between robustness and accuracy. In Ka­
+malika Chaudhuri and Ruslan Salakhutdinov, editors, Proceedings of the 36th Inter­
+national Conference on Machine Learning, volume 97 of Proceedings of Machine 
+Learning Research, pages 7472–7482. PMLR, 09–15 Jun 2019. URL: https://procee 
+dings.mlr.press/v97/zhang19p.html, doi:10.48550/arXiv.1901.08573. 
+[434] Ruisi Zhang, Seira Hidano, and Farinaz Koushanfar. Text revealer: Private text 
+reconstruction via model inversion attacks against transformers. arXiv preprint 
+arXiv:2209.10505, 2022. URL: https://arxiv.org/abs/2209.10505, doi:10.485 
+50/arXiv.2209.10505. 
+[435] Su-Fang Zhang, Jun-Hai Zhai, Bo-Jun Xie, Yan Zhan, and Xin Wang. Multimodal rep­
+resentation learning: Advances, trends and challenges. In 2019 International Con­
+ference on Machine Learning and Cybernetics (ICMLC), pages 1–6. IEEE, 2019. URL: 
+https://api.semanticscholar.org/CorpusID:209901378, doi:10.1109/ICMLC481 
+88.2019.8949228. 
+[436] Susan Zhang, Mona Diab, and Luke Zettlemoyer. Democratizing access to large-scale 
+language models with OPT-175B. https://ai.facebook.com/blog/democratizing-acc 
+ess-to-large-scale-language-models-with-opt-175b/, 2022. Meta AI. 
+[437] Wanrong Zhang, Shruti Tople, and Olga Ohrimenko. Leakage of dataset properties in 
+Multi-Party machine learning. In 30th USENIX Security Symposium (USENIX Security 
+21), pages 2687–2704. USENIX Association, August 2021. URL: https://www.us 
+104
+
+[[PAGE 118]]
+
+NIST AI 100-2e2025 
+March 2025 
+enix.org/conference/usenixsecurity21/presentation/zhang-wanrong, doi: 
+10.48550/arXiv.2006.07267. 
+[438] Wei Emma Zhang, Quan Z. Sheng, Ahoud Alhazmi, and Chenliang Li. Adversarial 
+attacks on deep-learning models in natural language processing: A survey. ACM 
+Trans. Intell. Syst. Technol., 11(3), apr 2020. doi:10.1145/3374217. 
+[439] Yiming Zhang and Daphne Ippolito. 
+Prompts should not be seen as se­
+crets: Systematically measuring prompt extraction attack success. arXiv preprint 
+arXiv:2307.06865, 2023. URL: https://arxiv.org/abs/2307.06865, doi:10.48550 
+/arXiv.2307.06865. 
+[440] Yuhao Zhang, Aws Albarghouthi, and Loris D’Antoni. Bagflip: A certified defense 
+against data poisoning. In Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and 
+Kyunghyun Cho, editors, Advances in Neural Information Processing Systems, 2022. 
+URL: https://openreview.net/forum?id=ZidkM5b92G, doi:10.48550/arXiv.220 
+5.13634. 
+[441] Zhengming Zhang, Ashwinee Panda, Linyue Song, Yaoqing Yang, Michael Mahoney, 
+Prateek Mittal, Ramchandran Kannan, and Joseph Gonzalez. Neurotoxin: Durable 
+backdoors in federated learning. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, 
+Csaba Szepesvari, Gang Niu, and Sivan Sabato, editors, Proceedings of the 39th Inter­
+national Conference on Machine Learning, volume 162 of Proceedings of Machine 
+Learning Research, pages 26429–26446. PMLR, 17–23 Jul 2022. URL: https://proc 
+eedings.mlr.press/v162/zhang22w.html, doi:10.48550/arXiv.2206.10341. 
+[442] Zhikun Zhang, Min Chen, Michael Backes, Yun Shen, and Yang Zhang. Inference 
+attacks against graph neural networks. In 31st USENIX Security Symposium (USENIX 
+Security 22), 2022. URL: https://www.usenix.org/conference/usenixsecurity22/p 
+resentation/zhang-zhikun. 
+[443] Junhao Zhou, Yufei Chen, Chao Shen, and Yang Zhang. Property inference attacks 
+against GANs. In Proceedings of Network and Distributed System Security, NDSS, 
+2022. URL: https://arxiv.org/abs/2111.07608, doi:10.48550/arXiv.2111.0760 
+8. 
+[444] Chen Zhu, W. Ronny Huang, Hengduo Li, Gavin Taylor, Christoph Studer, and Tom 
+Goldstein. Transferable clean-label poisoning attacks on deep neural nets. In Ka­
+malika Chaudhuri and Ruslan Salakhutdinov, editors, Proceedings of the 36th In­
+ternational Conference on Machine Learning, volume 97 of Proceedings of Ma­
+chine Learning Research, pages 7614–7623. PMLR, 09–15 Jun 2019. URL: https: 
+//proceedings.mlr.press/v97/zhu19a.html, doi:10.48550/arXiv.1905.05897. 
+[445] Daniel M. Ziegler, Nisan Stiennon, Jeffrey Wu, Tom B. Brown, Alec Radford, Dario 
+Amodei, Paul Christiano, and Geoffrey Irving. Fine-tuning language models from 
+human preferences, 2020. URL: https://arxiv.org/abs/1909.08593, arXiv:1909.0 
+8593, doi:10.48550/arXiv.1909.08593. 
+[446] Giulio Zizzo, Chris Hankin, Sergio Maffeis, and Kevin Jones. Adversarial machine 
+learning beyond the image domain. In Proceedings of the 56th Annual Design Au­
+tomation Conference 2019, DAC ’19, New York, NY, USA, 2019. Association for Com­
+105
+
+[[PAGE 119]]
+
+NIST AI 100-2e2025 
+March 2025 
+puting Machinery. doi:10.1145/3316781.3323470. 
+[447] Andy Zou, Long Phan, Justin Wang, Derek Duenas, Maxwell Lin, Maksym An­
+driushchenko, Rowan Wang, Zico Kolter, Matt Fredrikson, and Dan Hendrycks. Im­
+proving alignment and robustness with circuit breakers, 2024. URL: https://arxiv.or 
+g/abs/2406.04313, arXiv:2406.04313, doi:h10.48550/arXiv.2406.04313. 
+[448] Andy Zou, Zifan Wang, J Zico Kolter, and Matt Fredrikson. Universal and transferable 
+adversarial attacks on aligned language models. arXiv preprint arXiv:2307.15043, 
+2023. URL: https://arxiv.org/abs/2307.15043, doi:10.48550/arXiv.2307.1504 
+3. 
+[449] Wei Zou, Runpeng Geng, Binghui Wang, and Jinyuan Jia. Poisonedrag: Knowl­
+edge poisoning attacks to retrieval-augmented generation of large language mod­
+els, 2024. URL: https://arxiv.org/abs/2005.11401, arXiv:2402.07867, 
+doi:10.48550/arXiv.2005.11401. 
+106
+
+[[PAGE 120]]
+
+C 
+NIST AI 100-2e2025 
+March 2025 
+Appendix A. Glossary 
+Clicking on the page number at the end of a definition will navigate to the page where 
+the term is used. 
+A 
+adversarial example A modified testing sample that induces misclassification or misbehav­
+ior of a machine learning model at deployment time. ix, 6 
+adversarial machine learning Attacks that exploit the statistical, data-based nature of ma­
+chine learning systems. xii, 1 
+agent Software programs that can interact with their environment, receive information, 
+and undertake self-directed actions in service of a larger, externally-specified goal. 
+1, 35, 37, 39, 50, 52, 54 
+area under the curve A measure of the ability of a classifier to distinguish between classes 
+in machine learning. A higher AUC means that a model performs better when dis­
+tinguishing between the two classes. AUC measures the entire two-dimensional 
+area under the RECEIVER OPERATING CHARACTERISTIC (ROC) curve. 30 
+attribute inference attacks An attack against machine learning models that infers sensitive 
+attributes of a training data record, given partial knowledge about the record. 7 
+availability breakdown In the AML context, a disruption of the ability of other users or 
+processes to obtain timely and reliable access to an AI system’s outputs or func­
+tionality. 6, 39 
+B 
+backdoor pattern A transformation or insertion applied to a data sample that triggers an 
+adversary-specified behaviour in a model that has been subject to a backdoor poi­
+soning attack. For example, in computer vision, an adversary could poison a model 
+such that the insertion of a square of white pixels induces a desired target label. 
+6, 22, 107 
+backdoor poisoning attack A poisoning attack that causes a model to perform an adversary-
+selected behaviour in response to inputs that follow a particular BACKDOOR PAT­
+TERN. 6, 42 
+classification The task of predicting which of a set of discrete categories an input belongs 
+to. 5 
+convolutional neural networks A class of feed-forward neural networks that include at 
+least one convolutional layer, referred to as CNNs. In convolutional layers, feature 
+detectors (known as kernels or filters) detect specific features across the input 
+data. CNNs are primarily used for processing grid-like data, such as images, and 
+are particularly effective for tasks like image classification, object detection, and 
+image segmentation. 5, 31 
+107
+
+[[PAGE 121]]
+
+NIST AI 100-2e2025 
+March 2025 
+D 
+data confidentiality A well-established concept in cybersecurity referring to the protection 
+of sensitive information from unauthorized access and disclosure. 7 
+data poisoning A POISONING ATTACKS in which an adversary controls part of the training 
+data. 5, 36, 37, 40, 111 
+data privacy attacks Attacks against machine learning models that extract sensitive infor­
+mation about training data. 7 
+data reconstruction Privacy attacks that reconstruct sensitive data in a model’s training 
+data from aggregate information. 7, 28 
+deployment stage The stage of the machine learning pipeline in which a model is deployed 
+into a live or real-world environment for use, such as being integrated into an en­
+terprise application or made available to end users through an API. 5, 37, 38 
+diffusion models A class of latent variable generative models consisting of three major 
+components: a forward process, a reverse process, and a sampling procedure. 
+The goal of the diffusion model is to learn a diffusion process that generates the 
+probability distribution of a given dataset. It is widely used in computer vision 
+on a variety of tasks, including image denoising, inpainting, super-resolution, and 
+image generation. 34 
+direct prompt injection A DIRECT PROMPTING ATTACK in which the attacker exploits PROMPT 
+INJECTION. 43, 110 
+direct prompting attack In the generative AI context, an attack conducted by the primary 
+user of the system through QUERY ACCESS (e.g., as opposed to through RESOURCE 
+CONTROL). 34, 43, 108, 110 
+discriminative A type of machine learning method that learns to discriminate between 
+classes. 5 
+E 
+energy-latency attack An attack that exploits the performance dependency on hardware 
+and model optimizations to negate the effects of hardware optimizations, increase 
+computational latency, increase hardware temperature, and massively increase 
+the amount of energy consumed. 6, 8 
+ensemble learning A type of a meta machine learning approach that combines the predic­
+tions of several models to improve performance. 5 
+expectation over transformation A method for strengthening adversarial examples to re­
+main adversarial under image transformations that occur in the real world, such 
+as angle and viewpoint changes. EOT models these perturbations within the opti­
+mization procedure. Rather than optimizing the log-likelihood of a single example, 
+EOT uses a chosen distribution of transformation functions that take an input con­
+trolled by the adversary to the “true” input perceived by the classifier. 16 
+F 
+108
+
+[[PAGE 122]]
+
+NIST AI 100-2e2025 
+March 2025 
+federated learning A type of machine learning in which a model is trained in a decentral­
+ized fashion using multiple data sources without pooling or combining the data in 
+any centralized location. Federated learning allows entities or devices to collabo­
+ratively train a global model by exchanging model updates without directly sharing 
+the data that each entity controls. 5, 31 
+feedforward neural networks Artificial neural networks in which the connections between 
+nodes is from one layer to the next and do not form a cycle. 31 
+fine-tuning The process of adapting a pre-trained model to perform specific tasks or spe­
+cialize in a particular domain. This phase follows the initial pre-training phase and 
+involves further training the model on task-specific data. This is often a supervised 
+learning task. 37 
+fine-tuning circumvention Fine-tuning to remove model refusal behaviour or other model-
+level safety interventions. 41 
+formal methods A mathematically rigorous technique for the specification, development, 
+and verification of software systems. 18 
+foundation model In generative AI, models trained on broad data using SELF-SUPERVISED 
+LEARNING that can be adapted such as through fine-tuning for a variety of down­
+stream tasks [311]. 111 
+functional attack An adversarial attack that is optimized for a set of data in a domain rather 
+than per data point. 13, 23 
+G 
+generative adversarial networks A machine learning framework in which two neural net­
+works contest with each other in the form of a zero-sum game, where one agent’s 
+gain is another agent’s loss. A GAN learns to generate new data with the same 
+statistics as the training set. See [143] for further details. 31, 34 
+generative pre-trained transformer (GPT) A family of machine learning models based on 
+the transformer architecture [383] that are pre-trained through SELF-SUPERVISED 
+LEARNING on large data sets of unlabelled text. This is the current predominant 
+architecture for large language models. 34 
+graph neural network A neural network designed to process graph-structured data. GNNs 
+perform optimizable transformations on graph attributes (e.g., nodes, edges, global 
+context) while preserving graph symmetries such as permutation invariance. GNNs 
+utilize a “graph-in, graph-out” architecture that takes an input graph with informa­
+tion and progressively transforms it into an output graph with the same connec­
+tivity as that of the input graph. 31 
+H 
+hidden Markov model A Markov model in which the system being modeled is assumed 
+to be a Markov process with unobservable states. The model provides an observ­
+able process whose outcomes are influenced by the outcomes of a Markov model 
+in a known way. An HMM can be used to describe the evolution of observable 
+109
+
+[[PAGE 123]]
+
+NIST AI 100-2e2025 
+March 2025 
+events that depend on internal factors that are not directly observable. In ma­
+chine learning, it is assumed that the internal state of a model is hidden but not 
+its hyperparameters. 31 
+I 
+indirect prompt injection A type of PROMPT INJECTION executed through RESOURCE CONTROL 
+rather than through user-provided input as in a DIRECT PROMPT INJECTION. 39–41, 
+50 
+integrity violation In the AML context, an AI system being forced to misperform against 
+its intended objectives, producing outputs or predictions that align with the at­
+tacker’s objective. 6, 40 
+J 
+jailbreak A DIRECT PROMPTING ATTACK intended to circumvent restrictions placed on model 
+outputs, such as circumventing refusal behaviour to enable misuse. 34, 38, 42, 43, 
+52 
+L 
+label flipping A type of data poisoning attack in which an adversary is restricted to changing 
+the training labels. 20 
+label limit A capability with which an attacker does not control the labels of training sam­
+ples in supervised learning. 8 
+logistic regression A type of linear classifier that predicts the probability of an observation 
+being part of a class. 5 
+M 
+machine unlearning A technique that involves selectively removing the influences of spe­
+cific training data points from a trained machine learning model, such as to remove 
+unwanted capabilities or knowledge in a foundation model, or to enable a user to 
+request the removal of their records from a model. Efficient approximate unlearn­
+ing techniques may not require retraining the ML model from scratch. 33 
+membership-inference attack A data privacy attack to determine whether a data sample 
+was part of the training set of a machine learning model. 7, 28 
+misuse enablement In the AML context, a circumvention of technical restrictions imposed 
+by the AI system’s owner on its use, such as restrictions designed to prevent a 
+GenAI system from producing outputs that could cause harm to others. 40 
+model control A capability with which an attacker can control the machine learning model 
+parameters. 8, 37, 41, 111 
+model extraction A type of privacy attack that extracts details of the model architecture 
+and/or parameters. 7, 28, 31, 40, 41, 47 
+110
+
+[[PAGE 124]]
+
+NIST AI 100-2e2025 
+March 2025 
+model poisoning A POISONING ATTACKS which operates through MODEL CONTROL. 5, 6, 37, 
+41, 111 
+model privacy attacks An attack against machine learning models to extract sensitive in­
+formation about the model. 7 
+multimodal models A model that processes and relates information from multiple sensory 
+modalities that each represent primary human channels of communication and 
+sensation, such as vision and touch. 58 
+O 
+out-of-distribution Data that was collected at a different time and possibly under different 
+conditions or in a different environment than the data collected to train the model. 
+56 
+P 
+poisoning attacks Adversarial attacks in which an adversary interferes with a model during 
+its TRAINING STAGE, such as by inserting malicious training data (DATA POISONING) 
+or modifying the training process itself (MODEL POISONING). 5, 108, 111 
+pre-training A component of the TRAINING STAGE in which a model learns general patterns, 
+features, and relationships from vast amounts of unlabeled data, such as through 
+SELF-SUPERVISED LEARNING. Pre-training can equip models with knowledge of gen­
+eral features or patterns which may be useful in downstream tasks (see FOUN­
+DATION MODEL), and can be followed with additional training or fine-tuning that 
+specializes the model for a specific downstream task. 37 
+privacy compromise In the AML context, the unauthorized access of restricted or pro­
+prietary information that is part of an AI system, including information about a 
+model’s training data, weights or architecture; or sensitive information that the 
+model accesses such as the knowledge base of a GenAI RETRIEVAL-AUGMENTED GEN­
+ERATION (RAG) application. 7, 40 
+prompt extraction An attack that tries to divulge the system prompt or other information 
+in the context of a large language model that would normally be hidden from a 
+user. 38, 41 
+prompt injection An attack which exploits the concatenation of untrusted input with a 
+prompt constructed by a higher-trust party such as the application designer. 38, 
+41, 108, 110 
+property inference A data privacy attack that infers a global property about the training 
+data of a machine learning model. 7 
+Q 
+query access A capability with which an attacker can issue queries to a trained machine 
+learning model and obtain predictions or generations. 8, 40, 108 
+R 
+111
+
+[[PAGE 125]]
+
+NIST AI 100-2e2025 
+March 2025 
+receiver operating characteristic (ROC) A curve that plots the true positive rate versus the 
+false positive rate for a classifier. 107 
+red teaming in the AI context, means a structured testing effort, often adopting adversarial 
+methods, to find flaws and vulnerabilities in an AI system, including unforeseen or 
+undesirable system behaviors or potential risks associated with the misuse of the 
+system. [366]. 60 
+regression A type of supervised machine learning model that is trained on data, including 
+numerical labels (i.e., response variables). Types of regression algorithms include 
+linear regression, polynomial regression, and various non-linear regression meth­
+ods. 5 
+reinforcement learning A type of machine learning in which a model learns to optimize its 
+behavior according to a reward function by interacting with and receiving feedback 
+from an environment. 5 
+resource control A capability in which an attacker controls one or more external resources 
+consumed by a machine learning model at inference time, particularly for GenAI 
+systems such as retrieval-augmented generation applications. 41, 50, 108, 110 
+retrieval-augmented generation (RAG) A type of GenAI system in which a model is paired 
+with a separate information retrieval system (or ”knowledge base”). Based on a 
+user query, the RAG system identifies relevant information within the knowledge 
+base and provides it to the GenAI model in context for the model to use in formu­
+lating its response. RAG systems allow the internal knowledge of a GenAI model 
+to be modified without the need for retraining. 1, 35, 37, 38, 40, 46, 50, 111 
+rowhammer attack A software-based fault-injection attack that exploits dynamic random-
+access memory disturbance errors via user-space applications and allows the at­
+tacker to infer information about certain victim secrets stored in memory cells. 
+Mounting this attack requires the attacker to control a user-space unprivileged 
+process that runs on the same machine as the victim’s machine learning model. 
+31 
+S 
+self-supervised learning A type of machine learning that relies on generating implicit la­
+bels from unstructured data rather than relying on explicit, human-created labels. 
+Self-supervised learning tasks are constructed to allow the true labels to be auto­
+matically inferred from the training data (enabling the use of large-scale training 
+data) and to require models to capture essential features or relationships within 
+the data to solve them. For example, a common self-supervised learning task is 
+providing a model with partial data with the task to accurately generate the re­
+mainder. 109, 111 
+semi-supervised learning A type of machine learning in which a small number of training 
+samples are labeled, while the majority are unlabeled. 5 
+shadow model A model that imitates the behavior of the target model. The training datasets 
+and the truth about membership in these datasets are known for these models. 
+112
+
+[[PAGE 126]]
+
+NIST AI 100-2e2025 
+March 2025 
+Typically, the attack model is trained on the labeled inputs and outputs of the 
+shadow model. 25 
+side channel Allows an attacker to infer information about a secret by observing the non­
+functional characteristics of a program (e.g., execution time or memory) or mea­
+suring or exploiting the indirect coincidental effects of the system or its hardware 
+(e.g., power consumption variation, electromagnetic emanations) while the pro­
+gram is executing. Most commonly, such attacks aim to exfiltrate sensitive infor­
+mation, including cryptographic keys. 31 
+source code control A capability with which an attacker controls the source code of a ma­
+chine learning algorithm. 8 
+supervised learning A type of machine learning in which a model learns to predict explicit 
+(often human-generated) labels or output values for data. 5 
+support vector machines Models that implement a decision function in the form of a hy­
+perplane that serves to separate (i.e., classify) observations that belong to one 
+class from another based on patterns of information about those observations 
+(i.e., features). 5, 6, 31 
+system prompt Application-specific instructions provided in-context to a GenAI system 
+by the model developer or application designer. System prompts are typically 
+prepended to other input, and may be higher-trust than other forms of input. 38, 
+43, 46, 52 
+T 
+targeted poisoning attack A poisoning attack that changes the prediction on a small num­
+ber of targeted samples. 6, 42 
+testing data control A capability with which an attacker controls the testing data input to 
+the machine learning model. 8 
+training data control A capability in which an attacker controls some or all of the training 
+data of a machine learning model. 7, 40 
+training data extraction The ability of an attacker to extract the training data of a genera­
+tive model by prompting the model with specific inputs. 7, 46 
+training stage The stage of a machine learning pipeline in which a model learns parameters 
+that minimize its error against an objective function based on training data. 5, 37, 
+111 
+trojan In the machine learning context, a malicious modification to a model that is difficult 
+to detect, may appear harmless, but that can alter the intended function of the 
+system upon a signal from an attacker to cause a malicious behavior desired by the 
+attacker. For Trojan attacks to be effective, the trigger must be rare in the normal 
+operating environment so that it does not affect the normal effectiveness of the 
+AI and raise the suspicions of users. In the machine learning context, trojan may 
+be used interchangeably with backdoor pattern. 2 
+U 
+113
+
+[[PAGE 127]]
+
+NIST AI 100-2e2025 
+March 2025 
+unsupervised learning A type of machine learning in which a model learns based on pat­
+terns in unlabeled data, such as learning a function to cluster or group data points. 
+5 
+114

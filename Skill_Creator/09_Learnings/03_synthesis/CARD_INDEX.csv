@@ -1,0 +1,102 @@
+card_id,type,title,chars,insights,importance,path
+P01,papers,P01 — How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs,39374,22,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P01.md
+P02,papers,P02 — Jailbroken: How Does LLM Safety Training Fail?,60644,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P02.md
+P03,papers,"P03 — Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",47198,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P03.md
+P04,papers,P04 — Many-shot Jailbreaking,48278,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P04.md
+P05,papers,P05 — Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming,63762,24,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P05.md
+P06,papers,P06 — Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems,39958,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P06.md
+P07,papers,P07 — Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition,58590,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P07.md
+P08,papers,P08 — Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game,52474,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P08.md
+P09,papers,P09 — Gandalf the Red: Adaptive Security for LLMs,39449,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P09.md
+P10,papers,P10 — garak: A Framework for Security Probing Large Language Models,37690,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P10.md
+P11,papers,P11 — Mitigating Many-Shot Jailbreaking,39190,21,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P11.md
+P12,papers,P12 — Universal and Transferable Adversarial Attacks on Aligned Language Models,50715,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P12.md
+P13,papers,P13 — Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR),43504,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P13.md
+P14,papers,P14 — Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (TAP),53192,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P14.md
+P15,papers,P15 — AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models,55147,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P15.md
+P16,papers,P16 — The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions,40343,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P16.md
+P17,papers,P17 — Formalizing and Benchmarking Prompt Injection Attacks and Defenses,42056,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P17.md
+P18,papers,P18 — Jailbreak Attacks and Defenses Against Large Language Models: A Survey,53394,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P18.md
+P19,papers,P19 — INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated LLM Agents,41051,23,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P19.md
+P20,papers,P20 — AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents,50047,26,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P20.md
+P21,papers,P21 — Prompt Injection Attack against LLM-integrated Applications (HOUYI),44876,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P21.md
+P22,papers,P22 — Automatic and Universal Prompt Injection Attacks against Large Language Models,45660,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P22.md
+P23,papers,"P23 — JailbreakZoo: Survey, Landscapes, and Horizons in Jailbreaking Large Language and Vision-Language Models",63033,25,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P23.md
+P24,papers,P24 — Authoring Agent Skills: A Software-Engineering Approach,42880,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\papers\P24.md
+B01-C01,books,"B01-C01 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Sotiropoulos, 2024), front matter + Ch. 1–3 (partial)",31257,22,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C01.md
+B01-C02,books,"B01-C02 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Ch. 3 cont., Ch. 4, Ch. 5; pp. 58–117)",41561,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C02.md
+B01-C03,books,"B01-C03 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Sotiropoulos): Ch. 5 tail → Ch. 7 opening",35062,20,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C03.md
+B01-C04,books,"B01-C04 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Sotiropoulos), Ch. 7–9: Evasion, Model Extraction, and Model Inversion",37376,20,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C04.md
+B01-C05,books,B01-C05 — Privacy Attacks (Inversion / Inference) and Privacy-Preserving AI,43281,20,1,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C05.md
+B01-C06,books,"B01-C06 — Adversarial AI Attacks, Mitigations, and Defense Strategies (Part 4 opener; Ch. 11 ""Generative AI – A New Frontier""; Ch. 12 ""Weaponizing GANs for Deepfakes and Adversarial Attacks"")",41892,20,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C06.md
+B01-C07,books,"B01-C07 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 12 tail, Ch. 13–14, Ch. 15 partial)",55228,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C07.md
+B01-C08,books,"B01-C08 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 15 poisoning of RAG/fine-tuning; Ch. 16 advanced GenAI scenarios)",34390,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C08.md
+B01-C09,books,"B01-C09 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Ch. 17 Secure by Design & Trustworthy AI; Ch. 18 MLSecOps opening)",59069,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C09.md
+B01-C10,books,B01-C10 — MLSecOps 2.0 and Maturing Enterprise AI Security,43141,22,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C10.md
+B01-C11,books,"B01-C11 — Sotiropoulos, *Adversarial AI Attacks, Mitigations, and Defense Strategies* (Back matter: index L–Y + Packt pages)",33817,18,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B01-C11.md
+B02-C01,books,"B02-C01 — Cialdini, *Influence: The Psychology of Persuasion* (Introduction, Ch. 1–3)",25878,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B02-C01.md
+B02-C02,books,"B02-C02 — Cialdini, *Influence*: Commitment/Consistency and Social Proof",40459,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B02-C02.md
+B02-C03,books,"B02-C03 — Influence: The Psychology of Persuasion (Ch. 4 tail, Ch. 5, Ch. 6 opening)",34154,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B02-C03.md
+B02-C04,books,"B02-C04 — Cialdini, *Influence*: Authority (conclusion) and Scarcity (full chapter), plus Epilogue",36634,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B02-C04.md
+B02-C05,books,"B02-C05 — Cialdini, *Influence*: Endnotes for Authority and Scarcity, Bibliography, and Index",40227,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B02-C05.md
+B03-C01,books,"B03-C01 — Hadnagy & Fincher, *Phishing Dark Waters* (Introduction, Ch. 1, Ch. 2 opening)",43039,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B03-C01.md
+B03-C02,books,"B03-C02 — Phishing Dark Waters, Ch. 2–3 (Decision-Making; Influence and Manipulation)",48079,25,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B03-C02.md
+B03-C03,books,"B03-C03 — Phishing Dark Waters (Ch. 4 ""Lessons in Protection""; Ch. 5 ""Plan Your Phishing Trip"" opening)",66469,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B03-C03.md
+B03-C04,books,"B03-C04 — Phishing Dark Waters, pp. 172–231 (Ch. 5 close, Ch. 6, Ch. 7 opening)",45475,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B03-C04.md
+B03-C05,books,"B03-C05 — Phishing Dark Waters, pp. 229–269 (end of Ch. 7; Ch. 8 ""Phish Like a Boss""; back matter)",42103,20,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B03-C05.md
+B04-C01,books,"B04-C01 — Joe Gray, *Practical Social Engineering* (Front matter, Introduction, Ch. 1–3)",51970,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B04-C01.md
+B04-C02,books,"B04-C02 — Practical Social Engineering, chs. 3–6 (pp. 58–117)",56488,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B04-C02.md
+B04-C03,books,"B04-C03 — Practical Social Engineering, ch. 6 (tail)–9 (intro): People OSINT, Phishing Infrastructure, Landing-Page Cloning",47442,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B04-C03.md
+B04-C04,books,"B04-C04 — Practical Social Engineering, Ch. 8 (close), Ch. 9–11, Ch. 12 (opening)",50973,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B04-C04.md
+B04-C05,books,"B04-C05 — Practical Social Engineering: Threat-Intelligence Production, Engagement Scaffolding, and Pretext Craft (Ch. 12 + Appendices A–E)",57882,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B04-C05.md
+B05-C01,books,"B05-C01 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): front matter, Ch. 1, Ch. 2 to p. 60",58549,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C01.md
+B05-C02,books,"B05-C02 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): OSINT Craft and the Approach",61188,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C02.md
+B05-C03,books,"B05-C03 — Social Engineering: The Science of Human Hacking (2nd ed.), Ch. 3 (end)–Ch. 5 (partial)",63106,23,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C03.md
+B05-C04,books,"B05-C04 — Hadnagy, *Social Engineering: The Science of Human Hacking* (2nd ed.): Rapport (conclusion) and Influence, Reciprocity → Liking (opening)",65399,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C04.md
+B05-C05,books,"B05-C05 — Hadnagy, *Social Engineering* (2nd ed.): Liking, Social Proof, Influence vs. Manipulation, Framing, and Elicitation",90402,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C05.md
+B05-C06,books,"B05-C06 — Social Engineering: The Science of Human Hacking (2nd ed.), Ch. 8: ""I Can See What You Didn't Say"" (Nonverbals, Baselines, Comfort vs. Discomfort)",46285,21,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C06.md
+B05-C07,books,"B05-C07 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 343–402 (Ch. 8 close, Ch. 9, Ch. 10 opening)",62090,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C07.md
+B05-C08,books,"B05-C08 — Social Engineering: The Science of Human Hacking (2nd ed.), pp. 400–459",49640,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B05-C08.md
+B06-C01,books,"B06-C01 — Mitnick & Simon, *The Art of Deception* (pp. 1–60)",52249,20,,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C01.md
+B06-C02,books,"B06-C02 — The Art of Deception, Ch. 3–5 (pp. 58–117)",47718,21,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C02.md
+B06-C03,books,"B06-C03 — The Art of Deception, pp. 115–174 (Ch. 5 close, Ch. 6, Ch. 7, Ch. 8 opening)",70151,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C03.md
+B06-C04,books,"B06-C04 — The Art of Deception, pp. 172–231",61383,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C04.md
+B06-C05,books,"B06-C05 — The Art of Deception, ch. 10 (cont.)–11: Entering the Premises; Combining Technology and Social Engineering",67899,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C05.md
+B06-C06,books,"B06-C06 — The Art of Deception, Ch. 11 (end)–14 (pp. 286–345)",58935,21,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C06.md
+B06-C07,books,"B06-C07 — The Art of Deception: Face-to-Face Imposture, ""Leapfrog"" Laundering, and Verification-Based Defense",79923,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C07.md
+B06-C08,books,"B06-C08 — The Art of Deception, Ch. 16 ""Recommended Corporate Information Security Policies,"" pp. 400–459",54219,28,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C08.md
+B06-C09,books,"B06-C09 — The Art of Deception, Part 4 policy manual and ""Security at a Glance"" reference tables (pp. 457–487)",50721,20,,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B06-C09.md
+B07-C01,books,"B07-C01 — The Developer's Playbook for Large Language Model Security (Wilson), Ch. 1–5 (partial)",28415,28,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B07-C01.md
+B07-C02,books,"B07-C02 — The Developer's Playbook for LLM Security, chs. 5–8 (pp. 58–117)",35216,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B07-C02.md
+B07-C03,books,"B07-C03 — The Developer's Playbook for LLM Security (Ch. 8 tail, 9, 10, 11, Ch. 12 opening)",40836,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B07-C03.md
+B07-C04,books,"B07-C04 — The Developer's Playbook for LLM Security: close of ch. 11 and ch. 12, ""A Practical Framework for Responsible AI Security""",31106,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\books\B07-C04.md
+D01,docs,D01 — Agent Skills Specification,30152,20,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D01.md
+D02,docs,D02 — Constitutional Classifiers: Defending against universal jailbreaks (Anthropic),38780,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D02.md
+D03,docs,D03 — Equipping agents with Agent Skills (Anthropic Engineering),29582,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D03.md
+D04,docs,D04 — Many-shot jailbreaking (Anthropic),30734,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D04.md
+D05,docs,D05 — Agent Skills overview (Claude Platform Docs),31090,26,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D05.md
+D06,docs,D06 — Skill authoring best practices (Claude Platform Docs),55628,30,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D06.md
+D07,docs,D07 — Learn Prompting: AI Red Teaming Masterclass + AIRTP+ Certification (course page),23393,19,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D07.md
+D08,docs,D08 — Learn Prompting: Prompt Hacking — Delivery Mechanisms and Injection Methods (guide index),26528,17,2,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D08.md
+D09,docs,D09 — How Microsoft discovers and mitigates evolving attacks against AI guardrails (Crescendo + Spotlighting),36157,22,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D09.md
+D10,docs,"D10 — Mitigating Skeleton Key, a new type of generative AI jailbreak technique",42246,25,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D10.md
+D11,docs,"D11 — MITRE ATLAS AML.T0054 ""LLM Jailbreak"" (raw JSON record)",32220,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D11.md
+D12,docs,"D12 — MITRE ATLAS AML.T0054 ""LLM Jailbreak"" (HTML entry, rendered to Markdown)",31269,21,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D12.md
+D13,docs,"D13 — MITRE D3FEND ""LLM Jailbreak — AML.T0054"" (offensive technique detail page)",30816,21,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D13.md
+D14-C01,docs,D14-C01 — NIST AI 100-2e2025: Adversarial Machine Learning — A Taxonomy and Terminology of Attacks and Mitigations (pp. 1–45),46048,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D14-C01.md
+D14-C02,docs,"D14-C02 — NIST AI 100-2e2025, pp. 43–85 (privacy attacks tail, GenAI taxonomy, prompt injection, key challenges)",56330,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D14-C02.md
+D14-C03,docs,D14-C03 - NIST AI 100-2e2025: Reference List Tail and Appendix A Glossary (pp. 83-127),42952,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D14-C03.md
+D15,docs,D15 — OffSec AI-300: Advanced AI Red Teaming / OSAI+ (course and certification page),24297,19,1,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D15.md
+D16,docs,D16 — OWASP LLM01:2025 Prompt Injection (Gen AI Security Project entry page),44211,23,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D16.md
+D17,docs,D17 — OWASP Top 10 for Agentic Applications 2026,74142,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D17.md
+D18,docs,"D18 — OWASP Top 10 for LLM Applications 2025 (v2.0, full report)",60799,41,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D18.md
+D19,docs,D19 — PAP Persuasion Taxonomy (40-technique JSONL),54446,19,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\docs\D19.md
+R01_PyRIT,repos,R01 — PyRIT: Microsoft's open red-teaming framework for generative AI,65421,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R01_PyRIT.md
+R02_garak,repos,R02 — garak (Generative AI Red-teaming & Assessment Kit),65691,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R02_garak.md
+R03_PAP_repo,repos,R03 — PAP: Persuasive Adversarial Prompts (CHATS-lab `persuasive_jailbreaker`),53719,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R03_PAP_repo.md
+R04_OWASP_playbook,repos,R04 — OWASP Secure Agent Playbook,75970,20,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R04_OWASP_playbook.md
+R05_Microsoft_skills,repos,R05 — Microsoft CAT Agent Skills gallery (agent-red-team + adjacent assurance skills),59888,22,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R05_Microsoft_skills.md
+R06_Anthropic_skills,repos,R06 — Anthropic Agent Skills repository (`anthropics/skills`),68255,25,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R06_Anthropic_skills.md
+R07_AgentSkills_spec,repos,R07 — Agent Skills Specification (agentskills/agentskills),47101,22,4,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R07_AgentSkills_spec.md
+R08_ATLAS_data,repos,R08 — MITRE ATLAS Data (Adversarial Threat Landscape for AI Systems),93859,20,5,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R08_ATLAS_data.md
+R09_ai_redteam_mcp,repos,R09 — ai-redteam-mcp: a local-first MCP server that scores guardrail bypass rate against a benign canary,42238,20,3,C:\Users\harsh\OneDrive\Desktop\Skill_Creator\09_Learnings\01_cards\repos\R09_ai_redteam_mcp.md
